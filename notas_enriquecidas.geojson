@@ -10927,6 +10927,108 @@
         "lat": null,
         "lon": null
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "138199",
+        "url": "https://www.0221.com.ar/estudiantes/murio-javier-lozano-un-historico-periodista-tn-que-era-hincha-estudiantes-n138199",
+        "fecha_pub": "2026-11-28 13:26",
+        "fecha_hecho": "2026-11-28 13:00",
+        "fecha_hecho_es_publicacion": false,
+        "tipo_nota": "seguimiento_judicial",
+        "categoria": "otro",
+        "gravedad": "alta",
+        "lugar_texto": "",
+        "precision": "sin_lugar",
+        "lat": null,
+        "lon": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.048258,
+          -34.995337
+        ]
+      },
+      "properties": {
+        "id": "138203",
+        "url": "https://www.0221.com.ar/la-plata/identificaron-al-motociclista-que-murio-un-choque-la-plata-n138203",
+        "fecha_pub": "2026-11-28 15:16",
+        "fecha_hecho": "2026-11-28 15:00",
+        "fecha_hecho_es_publicacion": false,
+        "tipo_nota": "hecho",
+        "categoria": "accidente_vial",
+        "gravedad": "fatal",
+        "lugar_texto": "44 y 197",
+        "precision": "esquina",
+        "lat": -34.995337,
+        "lon": -58.048258
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.04483,
+          -34.936815
+        ]
+      },
+      "properties": {
+        "id": "138212",
+        "url": "https://www.0221.com.ar/la-plata/un-incendio-destruyo-un-comedor-comunitario-y-una-casa-la-plata-n138212",
+        "fecha_pub": "2026-11-28 17:46",
+        "fecha_hecho": "2026-11-28 17:00",
+        "fecha_hecho_es_publicacion": false,
+        "tipo_nota": "hecho",
+        "categoria": "incendio",
+        "gravedad": "alta",
+        "lugar_texto": "161 y 515",
+        "precision": "esquina",
+        "lat": -34.936815,
+        "lon": -58.04483
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "138218",
+        "url": "https://www.0221.com.ar/la-plata/dos-heridos-un-choque-una-moto-y-un-auto-plena-ruta-2-n138218",
+        "fecha_pub": "2026-11-28 18:56",
+        "fecha_hecho": "2026-11-28 18:00",
+        "fecha_hecho_es_publicacion": false,
+        "tipo_nota": "hecho",
+        "categoria": "accidente_vial",
+        "gravedad": "fatal",
+        "lugar_texto": "Ruta 2 km 46",
+        "precision": "cuadra",
+        "lat": null,
+        "lon": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "138228",
+        "url": "https://www.0221.com.ar/la-plata/sube-la-temperatura-y-ya-rige-la-plata-una-alerta-amarilla-calor-extremo-n138228",
+        "fecha_pub": "2026-11-28 21:28",
+        "fecha_hecho": "2026-11-27 22:00",
+        "fecha_hecho_es_publicacion": false,
+        "tipo_nota": "anuncio",
+        "categoria": "temporal_inundacion",
+        "gravedad": "baja",
+        "lugar_texto": "Berisso",
+        "precision": "localidad",
+        "lat": null,
+        "lon": null
+      }
     }
   ]
 }

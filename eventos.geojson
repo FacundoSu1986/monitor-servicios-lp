@@ -14462,6 +14462,33 @@
     },
     {
       "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id_evento": "e138228",
+        "categoria": "temporal_inundacion",
+        "gravedad": "baja",
+        "fecha_hecho": "2026-11-27 22:00",
+        "lugar_texto": "Berisso",
+        "precision": "localidad",
+        "lat": null,
+        "lon": null,
+        "lat_aprox": -34.873,
+        "lon_aprox": -57.886,
+        "urls": [
+          "https://www.0221.com.ar/la-plata/sube-la-temperatura-y-ya-rige-la-plata-una-alerta-amarilla-calor-extremo-n138228"
+        ],
+        "ids_notas": [
+          "138228"
+        ],
+        "tipos_nota": [
+          "anuncio"
+        ],
+        "n_notas": 1,
+        "confianza": "baja"
+      }
+    },
+    {
+      "type": "Feature",
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -14481,16 +14508,18 @@
         "lat_aprox": null,
         "lon_aprox": null,
         "urls": [
-          "https://www.0221.com.ar/la-plata/un-motociclista-murio-la-plata-un-fuerte-accidente-transito-n138193"
+          "https://www.0221.com.ar/la-plata/un-motociclista-murio-la-plata-un-fuerte-accidente-transito-n138193",
+          "https://www.0221.com.ar/la-plata/identificaron-al-motociclista-que-murio-un-choque-la-plata-n138203"
         ],
         "ids_notas": [
-          "138193"
+          "138193",
+          "138203"
         ],
         "tipos_nota": [
           "hecho"
         ],
-        "n_notas": 1,
-        "confianza": "media"
+        "n_notas": 2,
+        "confianza": "alta"
       }
     },
     {
@@ -14518,6 +14547,93 @@
         ],
         "ids_notas": [
           "138181"
+        ],
+        "tipos_nota": [
+          "hecho"
+        ],
+        "n_notas": 1,
+        "confianza": "media"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id_evento": "e138199",
+        "categoria": "otro",
+        "gravedad": "alta",
+        "fecha_hecho": "2026-11-28 13:00",
+        "lugar_texto": "",
+        "precision": "sin_lugar",
+        "lat": null,
+        "lon": null,
+        "lat_aprox": null,
+        "lon_aprox": null,
+        "urls": [
+          "https://www.0221.com.ar/estudiantes/murio-javier-lozano-un-historico-periodista-tn-que-era-hincha-estudiantes-n138199"
+        ],
+        "ids_notas": [
+          "138199"
+        ],
+        "tipos_nota": [
+          "seguimiento_judicial"
+        ],
+        "n_notas": 1,
+        "confianza": "baja"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.04483,
+          -34.936815
+        ]
+      },
+      "properties": {
+        "id_evento": "e138212",
+        "categoria": "incendio",
+        "gravedad": "alta",
+        "fecha_hecho": "2026-11-28 17:00",
+        "lugar_texto": "161 y 515",
+        "precision": "esquina",
+        "lat": -34.936815,
+        "lon": -58.04483,
+        "lat_aprox": null,
+        "lon_aprox": null,
+        "urls": [
+          "https://www.0221.com.ar/la-plata/un-incendio-destruyo-un-comedor-comunitario-y-una-casa-la-plata-n138212"
+        ],
+        "ids_notas": [
+          "138212"
+        ],
+        "tipos_nota": [
+          "hecho"
+        ],
+        "n_notas": 1,
+        "confianza": "media"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id_evento": "e138218",
+        "categoria": "accidente_vial",
+        "gravedad": "fatal",
+        "fecha_hecho": "2026-11-28 18:00",
+        "lugar_texto": "Ruta 2 km 46",
+        "precision": "cuadra",
+        "lat": null,
+        "lon": null,
+        "lat_aprox": null,
+        "lon_aprox": null,
+        "urls": [
+          "https://www.0221.com.ar/la-plata/dos-heridos-un-choque-una-moto-y-un-auto-plena-ruta-2-n138218"
+        ],
+        "ids_notas": [
+          "138218"
         ],
         "tipos_nota": [
           "hecho"
