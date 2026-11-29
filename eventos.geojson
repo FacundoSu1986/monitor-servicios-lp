@@ -14644,6 +14644,93 @@
     },
     {
       "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id_evento": "e138200",
+        "categoria": "incendio",
+        "gravedad": "media",
+        "fecha_hecho": "2026-11-29 03:00",
+        "lugar_texto": "",
+        "precision": "sin_lugar",
+        "lat": null,
+        "lon": null,
+        "lat_aprox": null,
+        "lon_aprox": null,
+        "urls": [
+          "https://www.0221.com.ar/la-plata/la-justicia-ordeno-indemnizar-jubilados-la-plata-una-heladera-que-incendio-su-casa-n138200"
+        ],
+        "ids_notas": [
+          "138200"
+        ],
+        "tipos_nota": [
+          "seguimiento_judicial"
+        ],
+        "n_notas": 1,
+        "confianza": "baja"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id_evento": "e138234",
+        "categoria": "robo",
+        "gravedad": "arma_o_entradera",
+        "fecha_hecho": "2026-11-29 03:00",
+        "lugar_texto": "70 y 72",
+        "precision": "esquina",
+        "lat": null,
+        "lon": null,
+        "lat_aprox": null,
+        "lon_aprox": null,
+        "urls": [
+          "https://www.0221.com.ar/policiales/dramatico-robo-dos-jubilados-berisso-los-ataron-y-les-sacaron-8000-dolares-n138234"
+        ],
+        "ids_notas": [
+          "138234"
+        ],
+        "tipos_nota": [
+          "hecho"
+        ],
+        "n_notas": 1,
+        "confianza": "media"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.9482,
+          -34.94479
+        ]
+      },
+      "properties": {
+        "id_evento": "e138238",
+        "categoria": "incendio",
+        "gravedad": "media",
+        "fecha_hecho": "2026-11-29 03:00",
+        "lugar_texto": "24 entre 69 y 70",
+        "precision": "cuadra",
+        "lat": -34.94479,
+        "lon": -57.9482,
+        "lat_aprox": null,
+        "lon_aprox": null,
+        "urls": [
+          "https://www.0221.com.ar/policiales/tension-la-plata-un-incendio-desatado-un-supermercado-chino-n138238"
+        ],
+        "ids_notas": [
+          "138238"
+        ],
+        "tipos_nota": [
+          "hecho"
+        ],
+        "n_notas": 1,
+        "confianza": "media"
+      }
+    },
+    {
+      "type": "Feature",
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -14673,6 +14760,33 @@
         ],
         "n_notas": 1,
         "confianza": "media"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id_evento": "e138235",
+        "categoria": "corte_luz",
+        "gravedad": "puntual",
+        "fecha_hecho": "2026-11-29 09:00",
+        "lugar_texto": "Altos de San Lorenzo",
+        "precision": "localidad",
+        "lat": null,
+        "lon": null,
+        "lat_aprox": -34.965,
+        "lon_aprox": -57.93,
+        "urls": [
+          "https://www.0221.com.ar/la-plata/edelap-anuncio-posibles-cortes-luz-la-zona-centrica-y-norte-la-plata-obras-mantenimiento-n138235"
+        ],
+        "ids_notas": [
+          "138235"
+        ],
+        "tipos_nota": [
+          "anuncio"
+        ],
+        "n_notas": 1,
+        "confianza": "baja"
       }
     }
   ]

@@ -11029,6 +11029,84 @@
         "lat": null,
         "lon": null
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "138200",
+        "url": "https://www.0221.com.ar/la-plata/la-justicia-ordeno-indemnizar-jubilados-la-plata-una-heladera-que-incendio-su-casa-n138200",
+        "fecha_pub": "2026-11-29 07:47",
+        "fecha_hecho": "2026-11-29 03:00",
+        "fecha_hecho_es_publicacion": false,
+        "tipo_nota": "seguimiento_judicial",
+        "categoria": "incendio",
+        "gravedad": "media",
+        "lugar_texto": "",
+        "precision": "sin_lugar",
+        "lat": null,
+        "lon": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "138235",
+        "url": "https://www.0221.com.ar/la-plata/edelap-anuncio-posibles-cortes-luz-la-zona-centrica-y-norte-la-plata-obras-mantenimiento-n138235",
+        "fecha_pub": "2026-11-29 09:38",
+        "fecha_hecho": "2026-11-29 09:00",
+        "fecha_hecho_es_publicacion": false,
+        "tipo_nota": "anuncio",
+        "categoria": "corte_luz",
+        "gravedad": "puntual",
+        "lugar_texto": "Altos de San Lorenzo",
+        "precision": "localidad",
+        "lat": null,
+        "lon": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.9482,
+          -34.94479
+        ]
+      },
+      "properties": {
+        "id": "138238",
+        "url": "https://www.0221.com.ar/policiales/tension-la-plata-un-incendio-desatado-un-supermercado-chino-n138238",
+        "fecha_pub": "2026-11-29 10:50",
+        "fecha_hecho": "2026-11-29 03:00",
+        "fecha_hecho_es_publicacion": false,
+        "tipo_nota": "hecho",
+        "categoria": "incendio",
+        "gravedad": "media",
+        "lugar_texto": "24 entre 69 y 70",
+        "precision": "cuadra",
+        "lat": -34.94479,
+        "lon": -57.9482
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "138234",
+        "url": "https://www.0221.com.ar/policiales/dramatico-robo-dos-jubilados-berisso-los-ataron-y-les-sacaron-8000-dolares-n138234",
+        "fecha_pub": "2026-11-29 11:38",
+        "fecha_hecho": "2026-11-29 03:00",
+        "fecha_hecho_es_publicacion": false,
+        "tipo_nota": "hecho",
+        "categoria": "robo",
+        "gravedad": "arma_o_entradera",
+        "lugar_texto": "70 y 72",
+        "precision": "esquina",
+        "lat": null,
+        "lon": null
+      }
     }
   ]
 }
