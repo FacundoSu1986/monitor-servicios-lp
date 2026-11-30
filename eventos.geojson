@@ -14734,6 +14734,66 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -57.96311,
+          -34.915935
+        ]
+      },
+      "properties": {
+        "id_evento": "e138247",
+        "categoria": "robo",
+        "gravedad": "hurto",
+        "fecha_hecho": "2026-11-29 03:00",
+        "lugar_texto": "43 entre 13 y 14",
+        "precision": "cuadra",
+        "lat": -34.915935,
+        "lon": -57.96311,
+        "lat_aprox": null,
+        "lon_aprox": null,
+        "urls": [
+          "https://www.0221.com.ar/policiales/video-delincuentes-entraron-un-edificio-la-plata-y-robaron-dos-bicicletas-n138247"
+        ],
+        "ids_notas": [
+          "138247"
+        ],
+        "tipos_nota": [
+          "hecho"
+        ],
+        "n_notas": 1,
+        "confianza": "media"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id_evento": "e138249",
+        "categoria": "homicidio_balacera",
+        "gravedad": "fatal",
+        "fecha_hecho": "2026-11-29 03:00",
+        "lugar_texto": "Punta Lara",
+        "precision": "localidad",
+        "lat": null,
+        "lon": null,
+        "lat_aprox": -34.812,
+        "lon_aprox": -57.99,
+        "urls": [
+          "https://www.0221.com.ar/policiales/quema-cubiertas-y-corte-punta-lara-el-ataque-balazos-contra-un-policia-n138249"
+        ],
+        "ids_notas": [
+          "138249"
+        ],
+        "tipos_nota": [
+          "hecho"
+        ],
+        "n_notas": 1,
+        "confianza": "baja"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -57.97417,
           -34.929845
         ]
@@ -14787,6 +14847,39 @@
         ],
         "n_notas": 1,
         "confianza": "baja"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.05924,
+          -34.87153
+        ]
+      },
+      "properties": {
+        "id_evento": "e138246",
+        "categoria": "homicidio_balacera",
+        "gravedad": "fatal",
+        "fecha_hecho": "2026-11-29 17:00",
+        "lugar_texto": "17 entre 461 y 461",
+        "precision": "cuadra",
+        "lat": -34.87153,
+        "lon": -58.05924,
+        "lat_aprox": null,
+        "lon_aprox": null,
+        "urls": [
+          "https://www.0221.com.ar/policiales/un-joven-fue-baleado-el-abdomen-city-bell-y-los-vecinos-retuvieron-al-sospechoso-plena-calle-n138246"
+        ],
+        "ids_notas": [
+          "138246"
+        ],
+        "tipos_nota": [
+          "hecho"
+        ],
+        "n_notas": 1,
+        "confianza": "media"
       }
     }
   ]
