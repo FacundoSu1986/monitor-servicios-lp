@@ -11173,6 +11173,156 @@
         "lat": null,
         "lon": null
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "138264",
+        "url": "https://www.0221.com.ar/policiales/un-conductor-alcoholizado-atropello-berisso-una-joven-y-su-bebe-un-mes-n138264",
+        "fecha_pub": "2026-11-30 09:34",
+        "fecha_hecho": "2026-11-30 09:34",
+        "fecha_hecho_es_publicacion": true,
+        "tipo_nota": "hecho",
+        "categoria": "accidente_vial",
+        "gravedad": "heridos",
+        "lugar_texto": "91 entre 122 bis y 123",
+        "precision": "cuadra",
+        "lat": null,
+        "lon": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "138272",
+        "url": "https://www.0221.com.ar/policiales/circulaba-gran-velocidad-la-ruta-2-volco-y-el-test-alcoholemia-revelo-que-iba-borracho-n138272",
+        "fecha_pub": "2026-11-30 10:13",
+        "fecha_hecho": "2026-12-06 10:00",
+        "fecha_hecho_es_publicacion": false,
+        "tipo_nota": "hecho",
+        "categoria": "accidente_vial",
+        "gravedad": "danos",
+        "lugar_texto": "Ruta 2 km 45",
+        "precision": "cuadra",
+        "lat": null,
+        "lon": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.930228,
+          -34.920862
+        ]
+      },
+      "properties": {
+        "id": "138275",
+        "url": "https://www.0221.com.ar/policiales/video-motochorros-le-dispararon-la-plata-dos-hermanos-medio-un-violento-robo-n138275",
+        "fecha_pub": "2026-11-30 10:43",
+        "fecha_hecho": "2026-12-05 10:00",
+        "fecha_hecho_es_publicacion": false,
+        "tipo_nota": "hecho",
+        "categoria": "robo",
+        "gravedad": "arma_o_entradera",
+        "lugar_texto": "2 entre 65 y 66",
+        "precision": "cuadra",
+        "lat": -34.920862,
+        "lon": -57.930228
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "138278",
+        "url": "https://www.0221.com.ar/policiales/dos-hombres-intentaron-asesinar-tiros-un-joven-berisso-y-los-detuvieron-un-fuerte-choque-n138278",
+        "fecha_pub": "2026-11-30 13:21",
+        "fecha_hecho": "2026-11-30 13:21",
+        "fecha_hecho_es_publicacion": true,
+        "tipo_nota": "hecho",
+        "categoria": "accidente_vial",
+        "gravedad": "heridos",
+        "lugar_texto": "Berisso",
+        "precision": "localidad",
+        "lat": null,
+        "lon": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.9774,
+          -34.90267
+        ]
+      },
+      "properties": {
+        "id": "138304",
+        "url": "https://www.0221.com.ar/la-plata/un-corte-luz-afecta-vecinos-tolosa-medio-una-jornada-intenso-calor-la-plata-n138304",
+        "fecha_pub": "2026-11-30 16:15",
+        "fecha_hecho": "2026-11-30 16:00",
+        "fecha_hecho_es_publicacion": false,
+        "tipo_nota": "hecho",
+        "categoria": "corte_luz",
+        "gravedad": "amplio",
+        "lugar_texto": "12 y 529",
+        "precision": "esquina",
+        "lat": -34.90267,
+        "lon": -57.9774
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.95725,
+          -34.938965
+        ]
+      },
+      "properties": {
+        "id": "138301",
+        "url": "https://www.0221.com.ar/policiales/motochorros-atacaron-un-joven-la-plata-le-robaron-la-moto-y-dispararon-cinco-veces-n138301",
+        "fecha_pub": "2026-11-30 17:03",
+        "fecha_hecho": "2026-12-06 17:00",
+        "fecha_hecho_es_publicacion": false,
+        "tipo_nota": "opinion_politica",
+        "categoria": "robo",
+        "gravedad": "motochorro",
+        "lugar_texto": "62 entre 24 y 25",
+        "precision": "cuadra",
+        "lat": -34.938965,
+        "lon": -57.95725
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.969765,
+          -34.946585
+        ]
+      },
+      "properties": {
+        "id": "138317",
+        "url": "https://www.0221.com.ar/policiales/un-auto-choco-un-colectivo-la-linea-202-berisso-y-un-hombre-73-anos-resulto-herido-n138317",
+        "fecha_pub": "2026-11-30 18:36",
+        "fecha_hecho": "2026-11-30 18:00",
+        "fecha_hecho_es_publicacion": false,
+        "tipo_nota": "hecho",
+        "categoria": "accidente_vial",
+        "gravedad": "heridos",
+        "lugar_texto": "60 y 134",
+        "precision": "esquina",
+        "lat": -34.946585,
+        "lon": -57.969765
+      }
     }
   ]
 }

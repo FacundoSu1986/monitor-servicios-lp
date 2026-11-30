@@ -14881,6 +14881,219 @@
         "n_notas": 1,
         "confianza": "media"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id_evento": "e138264",
+        "categoria": "accidente_vial",
+        "gravedad": "heridos",
+        "fecha_hecho": "2026-11-30 09:34",
+        "lugar_texto": "91 entre 122 bis y 123",
+        "precision": "cuadra",
+        "lat": null,
+        "lon": null,
+        "lat_aprox": null,
+        "lon_aprox": null,
+        "urls": [
+          "https://www.0221.com.ar/policiales/un-conductor-alcoholizado-atropello-berisso-una-joven-y-su-bebe-un-mes-n138264"
+        ],
+        "ids_notas": [
+          "138264"
+        ],
+        "tipos_nota": [
+          "hecho"
+        ],
+        "n_notas": 1,
+        "confianza": "media"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id_evento": "e138278",
+        "categoria": "accidente_vial",
+        "gravedad": "heridos",
+        "fecha_hecho": "2026-11-30 13:21",
+        "lugar_texto": "Berisso",
+        "precision": "localidad",
+        "lat": null,
+        "lon": null,
+        "lat_aprox": -34.873,
+        "lon_aprox": -57.886,
+        "urls": [
+          "https://www.0221.com.ar/policiales/dos-hombres-intentaron-asesinar-tiros-un-joven-berisso-y-los-detuvieron-un-fuerte-choque-n138278"
+        ],
+        "ids_notas": [
+          "138278"
+        ],
+        "tipos_nota": [
+          "hecho"
+        ],
+        "n_notas": 1,
+        "confianza": "baja"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.9774,
+          -34.90267
+        ]
+      },
+      "properties": {
+        "id_evento": "e138304",
+        "categoria": "corte_luz",
+        "gravedad": "amplio",
+        "fecha_hecho": "2026-11-30 16:00",
+        "lugar_texto": "12 y 529",
+        "precision": "esquina",
+        "lat": -34.90267,
+        "lon": -57.9774,
+        "lat_aprox": null,
+        "lon_aprox": null,
+        "urls": [
+          "https://www.0221.com.ar/la-plata/un-corte-luz-afecta-vecinos-tolosa-medio-una-jornada-intenso-calor-la-plata-n138304"
+        ],
+        "ids_notas": [
+          "138304"
+        ],
+        "tipos_nota": [
+          "hecho"
+        ],
+        "n_notas": 1,
+        "confianza": "media"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.969765,
+          -34.946585
+        ]
+      },
+      "properties": {
+        "id_evento": "e138317",
+        "categoria": "accidente_vial",
+        "gravedad": "heridos",
+        "fecha_hecho": "2026-11-30 18:00",
+        "lugar_texto": "60 y 134",
+        "precision": "esquina",
+        "lat": -34.946585,
+        "lon": -57.969765,
+        "lat_aprox": null,
+        "lon_aprox": null,
+        "urls": [
+          "https://www.0221.com.ar/policiales/un-auto-choco-un-colectivo-la-linea-202-berisso-y-un-hombre-73-anos-resulto-herido-n138317"
+        ],
+        "ids_notas": [
+          "138317"
+        ],
+        "tipos_nota": [
+          "hecho"
+        ],
+        "n_notas": 1,
+        "confianza": "media"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.930228,
+          -34.920862
+        ]
+      },
+      "properties": {
+        "id_evento": "e138275",
+        "categoria": "robo",
+        "gravedad": "arma_o_entradera",
+        "fecha_hecho": "2026-12-05 10:00",
+        "lugar_texto": "2 entre 65 y 66",
+        "precision": "cuadra",
+        "lat": -34.920862,
+        "lon": -57.930228,
+        "lat_aprox": null,
+        "lon_aprox": null,
+        "urls": [
+          "https://www.0221.com.ar/policiales/video-motochorros-le-dispararon-la-plata-dos-hermanos-medio-un-violento-robo-n138275"
+        ],
+        "ids_notas": [
+          "138275"
+        ],
+        "tipos_nota": [
+          "hecho"
+        ],
+        "n_notas": 1,
+        "confianza": "media"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id_evento": "e138272",
+        "categoria": "accidente_vial",
+        "gravedad": "danos",
+        "fecha_hecho": "2026-12-06 10:00",
+        "lugar_texto": "Ruta 2 km 45",
+        "precision": "cuadra",
+        "lat": null,
+        "lon": null,
+        "lat_aprox": null,
+        "lon_aprox": null,
+        "urls": [
+          "https://www.0221.com.ar/policiales/circulaba-gran-velocidad-la-ruta-2-volco-y-el-test-alcoholemia-revelo-que-iba-borracho-n138272"
+        ],
+        "ids_notas": [
+          "138272"
+        ],
+        "tipos_nota": [
+          "hecho"
+        ],
+        "n_notas": 1,
+        "confianza": "media"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.95725,
+          -34.938965
+        ]
+      },
+      "properties": {
+        "id_evento": "e138301",
+        "categoria": "robo",
+        "gravedad": "motochorro",
+        "fecha_hecho": "2026-12-06 17:00",
+        "lugar_texto": "62 entre 24 y 25",
+        "precision": "cuadra",
+        "lat": -34.938965,
+        "lon": -57.95725,
+        "lat_aprox": null,
+        "lon_aprox": null,
+        "urls": [
+          "https://www.0221.com.ar/policiales/motochorros-atacaron-un-joven-la-plata-le-robaron-la-moto-y-dispararon-cinco-veces-n138301"
+        ],
+        "ids_notas": [
+          "138301"
+        ],
+        "tipos_nota": [
+          "opinion_politica"
+        ],
+        "n_notas": 1,
+        "confianza": "media"
+      }
     }
   ]
 }
