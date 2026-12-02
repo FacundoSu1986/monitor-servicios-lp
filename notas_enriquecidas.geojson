@@ -11323,6 +11323,168 @@
         "lat": -34.946585,
         "lon": -57.969765
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "138308",
+        "url": "https://www.0221.com.ar/policiales/el-dramatico-relato-la-hermana-del-policia-baleado-punta-lara-medio-una-noche-terror-n138308",
+        "fecha_pub": "2026-11-30 19:32",
+        "fecha_hecho": "2026-11-30 03:00",
+        "fecha_hecho_es_publicacion": false,
+        "tipo_nota": "hecho",
+        "categoria": "homicidio_balacera",
+        "gravedad": "fatal",
+        "lugar_texto": "Punta Lara",
+        "precision": "localidad",
+        "lat": null,
+        "lon": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "138331",
+        "url": "https://www.0221.com.ar/la-plata/el-tren-roca-circula-servicio-limitado-una-colision-una-persona-n138331",
+        "fecha_pub": "2026-12-01 09:03",
+        "fecha_hecho": "2026-12-01 09:00",
+        "fecha_hecho_es_publicacion": false,
+        "tipo_nota": "hecho",
+        "categoria": "accidente_vial",
+        "gravedad": "danos",
+        "lugar_texto": "",
+        "precision": "sin_lugar",
+        "lat": null,
+        "lon": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.06664,
+          -35.00083
+        ]
+      },
+      "properties": {
+        "id": "138376",
+        "url": "https://www.0221.com.ar/policiales/un-hombre-murio-la-plata-ser-arrollado-un-camion-e-investigan-como-fue-el-accidente-n138376",
+        "fecha_pub": "2026-12-01 16:31",
+        "fecha_hecho": "2026-12-01 16:00",
+        "fecha_hecho_es_publicacion": false,
+        "tipo_nota": "hecho",
+        "categoria": "accidente_vial",
+        "gravedad": "fatal",
+        "lugar_texto": "208 y 38",
+        "precision": "esquina",
+        "lat": -35.00083,
+        "lon": -58.06664
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.89707,
+          -34.95966
+        ]
+      },
+      "properties": {
+        "id": "138368",
+        "url": "https://www.0221.com.ar/la-plata/mato-una-mujer-y-su-hija-un-accidente-transito-la-plata-pero-recibio-una-pena-condicional-n138368",
+        "fecha_pub": "2026-12-01 17:47",
+        "fecha_hecho": "2026-12-02 17:00",
+        "fecha_hecho_es_publicacion": false,
+        "tipo_nota": "seguimiento_judicial",
+        "categoria": "accidente_vial",
+        "gravedad": "fatal",
+        "lugar_texto": "11 y 609",
+        "precision": "esquina",
+        "lat": -34.95966,
+        "lon": -57.89707
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "138371",
+        "url": "https://www.0221.com.ar/policiales/el-conductor-que-atropello-una-joven-y-su-bebe-berisso-mientras-manejaba-alcoholizado-seguira-libre-n138371",
+        "fecha_pub": "2026-12-01 19:28",
+        "fecha_hecho": "2026-12-01 19:28",
+        "fecha_hecho_es_publicacion": true,
+        "tipo_nota": "hecho",
+        "categoria": "accidente_vial",
+        "gravedad": "heridos",
+        "lugar_texto": "91 entre 122 bis y 123",
+        "precision": "cuadra",
+        "lat": null,
+        "lon": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.960808,
+          -34.917673
+        ]
+      },
+      "properties": {
+        "id": "138383",
+        "url": "https://www.0221.com.ar/la-plata/edelap-anuncio-cortes-luz-este-miercoles-distintos-barrios-la-plata-n138383",
+        "fecha_pub": "2026-12-01 19:54",
+        "fecha_hecho": "2026-12-02 19:00",
+        "fecha_hecho_es_publicacion": false,
+        "tipo_nota": "anuncio",
+        "categoria": "corte_luz",
+        "gravedad": "amplio",
+        "lugar_texto": "45 entre 13 y 14",
+        "precision": "cuadra",
+        "lat": -34.917673,
+        "lon": -57.960808
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "138389",
+        "url": "https://www.0221.com.ar/la-plata/lanzan-un-alerta-amarillo-fuertes-vientos-la-plata-y-se-esperan-rafagas-casi-70-kmh-n138389",
+        "fecha_pub": "2026-12-01 19:56",
+        "fecha_hecho": "2026-12-01 03:00",
+        "fecha_hecho_es_publicacion": false,
+        "tipo_nota": "hecho",
+        "categoria": "temporal_inundacion",
+        "gravedad": "baja",
+        "lugar_texto": "60 y 69",
+        "precision": "esquina",
+        "lat": null,
+        "lon": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "138393",
+        "url": "https://www.0221.com.ar/la-plata/un-filipino-sintomas-malaria-murio-la-plata-y-otro-esta-grave-llegar-barco-camerun-n138393",
+        "fecha_pub": "2026-12-01 21:55",
+        "fecha_hecho": "2026-12-01 21:55",
+        "fecha_hecho_es_publicacion": true,
+        "tipo_nota": "hecho",
+        "categoria": "otro",
+        "gravedad": "alta",
+        "lugar_texto": "",
+        "precision": "sin_lugar",
+        "lat": null,
+        "lon": null
+      }
     }
   ]
 }
