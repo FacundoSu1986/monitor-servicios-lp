@@ -14917,6 +14917,33 @@
       "type": "Feature",
       "geometry": null,
       "properties": {
+        "id_evento": "e138410",
+        "categoria": "robo",
+        "gravedad": "arma_o_entradera",
+        "fecha_hecho": "2026-11-30 12:00",
+        "lugar_texto": "Altos de San Lorenzo",
+        "precision": "localidad",
+        "lat": null,
+        "lon": null,
+        "lat_aprox": -34.965,
+        "lon_aprox": -57.93,
+        "urls": [
+          "https://www.0221.com.ar/policiales/allanaron-una-casa-altos-san-lorenzo-un-robo-y-encontraron-droga-fraccionada-n138410"
+        ],
+        "ids_notas": [
+          "138410"
+        ],
+        "tipos_nota": [
+          "hecho"
+        ],
+        "n_notas": 1,
+        "confianza": "baja"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
         "id_evento": "e138278",
         "categoria": "accidente_vial",
         "gravedad": "heridos",
@@ -14998,6 +15025,39 @@
         ],
         "ids_notas": [
           "138317"
+        ],
+        "tipos_nota": [
+          "hecho"
+        ],
+        "n_notas": 1,
+        "confianza": "media"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.938178,
+          -34.93193
+        ]
+      },
+      "properties": {
+        "id_evento": "e138440",
+        "categoria": "otro",
+        "gravedad": "media",
+        "fecha_hecho": "2026-11-30 18:00",
+        "lugar_texto": "12 entre 67 y 68",
+        "precision": "cuadra",
+        "lat": -34.93193,
+        "lon": -57.938178,
+        "lat_aprox": null,
+        "lon_aprox": null,
+        "urls": [
+          "https://www.0221.com.ar/policiales/denuncian-que-una-alumna-una-escuela-la-plata-habria-herido-una-maestra-un-vidrio-n138440"
+        ],
+        "ids_notas": [
+          "138440"
         ],
         "tipos_nota": [
           "hecho"
@@ -15122,6 +15182,95 @@
     },
     {
       "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id_evento": "e138433",
+        "categoria": "robo",
+        "gravedad": "fatal",
+        "fecha_hecho": "2026-12-02 03:00",
+        "lugar_texto": "City Bell",
+        "precision": "localidad",
+        "lat": null,
+        "lon": null,
+        "lat_aprox": -34.863,
+        "lon_aprox": -58.047,
+        "urls": [
+          "https://www.0221.com.ar/policiales/abatieron-tigre-un-joven-que-robo-un-auto-la-plata-y-escapo-toda-velocidad-la-autopista-n138428",
+          "https://www.0221.com.ar/policiales/el-ladron-que-robo-un-auto-la-plata-y-murio-abatido-la-panamericana-era-expiloto-del-tc-mouras-n138433"
+        ],
+        "ids_notas": [
+          "138428",
+          "138433"
+        ],
+        "tipos_nota": [
+          "hecho"
+        ],
+        "n_notas": 2,
+        "confianza": "media"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.920475,
+          -34.926367
+        ]
+      },
+      "properties": {
+        "id_evento": "e138400",
+        "categoria": "homicidio_balacera",
+        "gravedad": "fatal",
+        "fecha_hecho": "2026-12-02 09:42",
+        "lugar_texto": "1 y 73",
+        "precision": "esquina",
+        "lat": -34.926367,
+        "lon": -57.920475,
+        "lat_aprox": null,
+        "lon_aprox": null,
+        "urls": [
+          "https://www.0221.com.ar/policiales/persecucion-tiroteo-y-dos-detenidos-un-robo-mano-armada-la-plata-n138400"
+        ],
+        "ids_notas": [
+          "138400"
+        ],
+        "tipos_nota": [
+          "hecho"
+        ],
+        "n_notas": 1,
+        "confianza": "media"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id_evento": "e138422",
+        "categoria": "otro",
+        "gravedad": "alta",
+        "fecha_hecho": "2026-12-02 11:45",
+        "lugar_texto": "Ensenada",
+        "precision": "localidad",
+        "lat": null,
+        "lon": null,
+        "lat_aprox": -34.795,
+        "lon_aprox": -57.946,
+        "urls": [
+          "https://www.0221.com.ar/la-plata/los-estudios-confirmaron-el-contagio-malaria-del-marinero-que-murio-la-plata-n138422"
+        ],
+        "ids_notas": [
+          "138422"
+        ],
+        "tipos_nota": [
+          "hecho"
+        ],
+        "n_notas": 1,
+        "confianza": "baja"
+      }
+    },
+    {
+      "type": "Feature",
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -15155,6 +15304,33 @@
     },
     {
       "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id_evento": "e138449",
+        "categoria": "robo",
+        "gravedad": "hurto",
+        "fecha_hecho": "2026-12-02 18:58",
+        "lugar_texto": "Diagonal 73",
+        "precision": "cuadra",
+        "lat": null,
+        "lon": null,
+        "lat_aprox": null,
+        "lon_aprox": null,
+        "urls": [
+          "https://www.0221.com.ar/policiales/video-robo-una-figura-ganesha-una-tienda-energetica-la-plata-y-quedo-escrachado-las-camaras-n138449"
+        ],
+        "ids_notas": [
+          "138449"
+        ],
+        "tipos_nota": [
+          "hecho"
+        ],
+        "n_notas": 1,
+        "confianza": "media"
+      }
+    },
+    {
+      "type": "Feature",
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -15181,6 +15357,33 @@
         ],
         "tipos_nota": [
           "anuncio"
+        ],
+        "n_notas": 1,
+        "confianza": "media"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id_evento": "e138452",
+        "categoria": "otro",
+        "gravedad": "alta",
+        "fecha_hecho": "2026-12-02 19:14",
+        "lugar_texto": "28 y 29",
+        "precision": "esquina",
+        "lat": null,
+        "lon": null,
+        "lat_aprox": null,
+        "lon_aprox": null,
+        "urls": [
+          "https://www.0221.com.ar/la-plata/identificaron-al-marinero-filipino-que-murio-malaria-la-plata-llegar-un-buque-africa-n138452"
+        ],
+        "ids_notas": [
+          "138452"
+        ],
+        "tipos_nota": [
+          "hecho"
         ],
         "n_notas": 1,
         "confianza": "media"

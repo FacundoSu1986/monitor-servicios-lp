@@ -11485,6 +11485,162 @@
         "lat": null,
         "lon": null
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.920475,
+          -34.926367
+        ]
+      },
+      "properties": {
+        "id": "138400",
+        "url": "https://www.0221.com.ar/policiales/persecucion-tiroteo-y-dos-detenidos-un-robo-mano-armada-la-plata-n138400",
+        "fecha_pub": "2026-12-02 09:42",
+        "fecha_hecho": "2026-12-02 09:42",
+        "fecha_hecho_es_publicacion": true,
+        "tipo_nota": "hecho",
+        "categoria": "homicidio_balacera",
+        "gravedad": "fatal",
+        "lugar_texto": "1 y 73",
+        "precision": "esquina",
+        "lat": -34.926367,
+        "lon": -57.920475
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "138422",
+        "url": "https://www.0221.com.ar/la-plata/los-estudios-confirmaron-el-contagio-malaria-del-marinero-que-murio-la-plata-n138422",
+        "fecha_pub": "2026-12-02 11:45",
+        "fecha_hecho": "2026-12-02 11:45",
+        "fecha_hecho_es_publicacion": true,
+        "tipo_nota": "hecho",
+        "categoria": "otro",
+        "gravedad": "alta",
+        "lugar_texto": "Ensenada",
+        "precision": "localidad",
+        "lat": null,
+        "lon": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "138410",
+        "url": "https://www.0221.com.ar/policiales/allanaron-una-casa-altos-san-lorenzo-un-robo-y-encontraron-droga-fraccionada-n138410",
+        "fecha_pub": "2026-12-02 12:01",
+        "fecha_hecho": "2026-11-30 12:00",
+        "fecha_hecho_es_publicacion": false,
+        "tipo_nota": "hecho",
+        "categoria": "robo",
+        "gravedad": "arma_o_entradera",
+        "lugar_texto": "Altos de San Lorenzo",
+        "precision": "localidad",
+        "lat": null,
+        "lon": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "138428",
+        "url": "https://www.0221.com.ar/policiales/abatieron-tigre-un-joven-que-robo-un-auto-la-plata-y-escapo-toda-velocidad-la-autopista-n138428",
+        "fecha_pub": "2026-12-02 15:36",
+        "fecha_hecho": "2026-12-02 15:00",
+        "fecha_hecho_es_publicacion": false,
+        "tipo_nota": "hecho",
+        "categoria": "robo",
+        "gravedad": "fatal",
+        "lugar_texto": "City Bell",
+        "precision": "localidad",
+        "lat": null,
+        "lon": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "138433",
+        "url": "https://www.0221.com.ar/policiales/el-ladron-que-robo-un-auto-la-plata-y-murio-abatido-la-panamericana-era-expiloto-del-tc-mouras-n138433",
+        "fecha_pub": "2026-12-02 16:00",
+        "fecha_hecho": "2026-12-02 03:00",
+        "fecha_hecho_es_publicacion": false,
+        "tipo_nota": "hecho",
+        "categoria": "robo",
+        "gravedad": "fatal",
+        "lugar_texto": "City Bell",
+        "precision": "localidad",
+        "lat": null,
+        "lon": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.938178,
+          -34.93193
+        ]
+      },
+      "properties": {
+        "id": "138440",
+        "url": "https://www.0221.com.ar/policiales/denuncian-que-una-alumna-una-escuela-la-plata-habria-herido-una-maestra-un-vidrio-n138440",
+        "fecha_pub": "2026-12-02 18:23",
+        "fecha_hecho": "2026-11-30 18:00",
+        "fecha_hecho_es_publicacion": false,
+        "tipo_nota": "hecho",
+        "categoria": "otro",
+        "gravedad": "media",
+        "lugar_texto": "12 entre 67 y 68",
+        "precision": "cuadra",
+        "lat": -34.93193,
+        "lon": -57.938178
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "138449",
+        "url": "https://www.0221.com.ar/policiales/video-robo-una-figura-ganesha-una-tienda-energetica-la-plata-y-quedo-escrachado-las-camaras-n138449",
+        "fecha_pub": "2026-12-02 18:58",
+        "fecha_hecho": "2026-12-02 18:58",
+        "fecha_hecho_es_publicacion": true,
+        "tipo_nota": "hecho",
+        "categoria": "robo",
+        "gravedad": "hurto",
+        "lugar_texto": "Diagonal 73",
+        "precision": "cuadra",
+        "lat": null,
+        "lon": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "138452",
+        "url": "https://www.0221.com.ar/la-plata/identificaron-al-marinero-filipino-que-murio-malaria-la-plata-llegar-un-buque-africa-n138452",
+        "fecha_pub": "2026-12-02 19:14",
+        "fecha_hecho": "2026-12-02 19:14",
+        "fecha_hecho_es_publicacion": true,
+        "tipo_nota": "hecho",
+        "categoria": "otro",
+        "gravedad": "alta",
+        "lugar_texto": "28 y 29",
+        "precision": "esquina",
+        "lat": null,
+        "lon": null
+      }
     }
   ]
 }
