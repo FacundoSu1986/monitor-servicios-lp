@@ -14888,35 +14888,6 @@
       "type": "Feature",
       "geometry": null,
       "properties": {
-        "id_evento": "e138264",
-        "categoria": "accidente_vial",
-        "gravedad": "heridos",
-        "fecha_hecho": "2026-11-30 09:34",
-        "lugar_texto": "91 entre 122 bis y 123",
-        "precision": "cuadra",
-        "lat": null,
-        "lon": null,
-        "lat_aprox": null,
-        "lon_aprox": null,
-        "urls": [
-          "https://www.0221.com.ar/policiales/un-conductor-alcoholizado-atropello-berisso-una-joven-y-su-bebe-un-mes-n138264",
-          "https://www.0221.com.ar/policiales/el-conductor-que-atropello-una-joven-y-su-bebe-berisso-mientras-manejaba-alcoholizado-seguira-libre-n138371"
-        ],
-        "ids_notas": [
-          "138264",
-          "138371"
-        ],
-        "tipos_nota": [
-          "hecho"
-        ],
-        "n_notas": 2,
-        "confianza": "alta"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": null,
-      "properties": {
         "id_evento": "e138410",
         "categoria": "robo",
         "gravedad": "arma_o_entradera",
@@ -15381,6 +15352,104 @@
         ],
         "ids_notas": [
           "138452"
+        ],
+        "tipos_nota": [
+          "hecho"
+        ],
+        "n_notas": 1,
+        "confianza": "media"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.99941,
+          -34.97554
+        ]
+      },
+      "properties": {
+        "id_evento": "e138466",
+        "categoria": "robo",
+        "gravedad": "hurto",
+        "fecha_hecho": "2026-12-03 09:47",
+        "lugar_texto": "61 y 164",
+        "precision": "esquina",
+        "lat": -34.97554,
+        "lon": -57.99941,
+        "lat_aprox": null,
+        "lon_aprox": null,
+        "urls": [
+          "https://www.0221.com.ar/policiales/dos-delincuentes-atacaron-una-picana-un-vecino-la-plata-un-feroz-robo-n138466"
+        ],
+        "ids_notas": [
+          "138466"
+        ],
+        "tipos_nota": [
+          "hecho"
+        ],
+        "n_notas": 1,
+        "confianza": "media"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id_evento": "e138264",
+        "categoria": "accidente_vial",
+        "gravedad": "heridos",
+        "fecha_hecho": "2026-12-03 13:00",
+        "lugar_texto": "91 entre 122 bis y 123",
+        "precision": "cuadra",
+        "lat": null,
+        "lon": null,
+        "lat_aprox": null,
+        "lon_aprox": null,
+        "urls": [
+          "https://www.0221.com.ar/policiales/un-conductor-alcoholizado-atropello-berisso-una-joven-y-su-bebe-un-mes-n138264",
+          "https://www.0221.com.ar/policiales/el-conductor-que-atropello-una-joven-y-su-bebe-berisso-mientras-manejaba-alcoholizado-seguira-libre-n138371",
+          "https://www.0221.com.ar/berisso/la-mama-la-bebe-atropellada-berisso-un-conductor-borracho-conto-como-paso-todo-n138475"
+        ],
+        "ids_notas": [
+          "138264",
+          "138371",
+          "138475"
+        ],
+        "tipos_nota": [
+          "anuncio",
+          "hecho"
+        ],
+        "n_notas": 3,
+        "confianza": "alta"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.96679,
+          -34.88262
+        ]
+      },
+      "properties": {
+        "id_evento": "e138494",
+        "categoria": "robo",
+        "gravedad": "fatal",
+        "fecha_hecho": "2026-12-03 14:00",
+        "lugar_texto": "119 bis entre 523 y 524",
+        "precision": "cuadra",
+        "lat": -34.88262,
+        "lon": -57.96679,
+        "lat_aprox": null,
+        "lon_aprox": null,
+        "urls": [
+          "https://www.0221.com.ar/policiales/un-motociclista-la-plata-asesino-un-joven-18-anos-un-presunto-intento-robo-n138494"
+        ],
+        "ids_notas": [
+          "138494"
         ],
         "tipos_nota": [
           "hecho"

@@ -11641,6 +11641,72 @@
         "lat": null,
         "lon": null
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.99941,
+          -34.97554
+        ]
+      },
+      "properties": {
+        "id": "138466",
+        "url": "https://www.0221.com.ar/policiales/dos-delincuentes-atacaron-una-picana-un-vecino-la-plata-un-feroz-robo-n138466",
+        "fecha_pub": "2026-12-03 09:47",
+        "fecha_hecho": "2026-12-03 09:47",
+        "fecha_hecho_es_publicacion": true,
+        "tipo_nota": "hecho",
+        "categoria": "robo",
+        "gravedad": "hurto",
+        "lugar_texto": "61 y 164",
+        "precision": "esquina",
+        "lat": -34.97554,
+        "lon": -57.99941
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "138475",
+        "url": "https://www.0221.com.ar/berisso/la-mama-la-bebe-atropellada-berisso-un-conductor-borracho-conto-como-paso-todo-n138475",
+        "fecha_pub": "2026-12-03 13:02",
+        "fecha_hecho": "2026-12-03 13:00",
+        "fecha_hecho_es_publicacion": false,
+        "tipo_nota": "anuncio",
+        "categoria": "accidente_vial",
+        "gravedad": "heridos",
+        "lugar_texto": "91 entre 122 bis y 123",
+        "precision": "cuadra",
+        "lat": null,
+        "lon": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.96679,
+          -34.88262
+        ]
+      },
+      "properties": {
+        "id": "138494",
+        "url": "https://www.0221.com.ar/policiales/un-motociclista-la-plata-asesino-un-joven-18-anos-un-presunto-intento-robo-n138494",
+        "fecha_pub": "2026-12-03 14:15",
+        "fecha_hecho": "2026-12-03 14:00",
+        "fecha_hecho_es_publicacion": false,
+        "tipo_nota": "hecho",
+        "categoria": "robo",
+        "gravedad": "fatal",
+        "lugar_texto": "119 bis entre 523 y 524",
+        "precision": "cuadra",
+        "lat": -34.88262,
+        "lon": -57.96679
+      }
     }
   ]
 }
