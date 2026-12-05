@@ -15335,6 +15335,43 @@
     },
     {
       "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.96679,
+          -34.88262
+        ]
+      },
+      "properties": {
+        "id_evento": "e138568",
+        "categoria": "robo",
+        "gravedad": "fatal",
+        "fecha_hecho": "2026-12-02 19:00",
+        "lugar_texto": "119 bis entre 523 y 524",
+        "precision": "cuadra",
+        "lat": -34.88262,
+        "lon": -57.96679,
+        "lat_aprox": null,
+        "lon_aprox": null,
+        "urls": [
+          "https://www.0221.com.ar/policiales/un-motociclista-la-plata-asesino-un-joven-18-anos-un-presunto-intento-robo-n138494",
+          "https://www.0221.com.ar/policiales/video-una-camara-tolosa-capto-la-rafaga-tiros-que-termino-un-muerto-un-intento-robo-n138568",
+          "https://www.0221.com.ar/la-plata/intento-robo-y-muerte-tolosa-cambiaron-la-caratula-y-ordenaron-detener-al-imputado-n138570"
+        ],
+        "ids_notas": [
+          "138494",
+          "138568",
+          "138570"
+        ],
+        "tipos_nota": [
+          "hecho"
+        ],
+        "n_notas": 3,
+        "confianza": "alta"
+      }
+    },
+    {
+      "type": "Feature",
       "geometry": null,
       "properties": {
         "id_evento": "e138452",
@@ -15352,6 +15389,39 @@
         ],
         "ids_notas": [
           "138452"
+        ],
+        "tipos_nota": [
+          "hecho"
+        ],
+        "n_notas": 1,
+        "confianza": "media"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.012115,
+          -34.8787
+        ]
+      },
+      "properties": {
+        "id_evento": "e138516",
+        "categoria": "robo",
+        "gravedad": "arma_o_entradera",
+        "fecha_hecho": "2026-12-02 20:00",
+        "lugar_texto": "13 entre 498 y 499",
+        "precision": "cuadra",
+        "lat": -34.8787,
+        "lon": -58.012115,
+        "lat_aprox": null,
+        "lon_aprox": null,
+        "urls": [
+          "https://www.0221.com.ar/policiales/video-gritos-y-amenazas-un-cuchillo-una-cafeteria-la-plata-un-brutal-robo-n138516"
+        ],
+        "ids_notas": [
+          "138516"
         ],
         "tipos_nota": [
           "hecho"
@@ -15430,26 +15500,158 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -57.96679,
-          -34.88262
+          -57.964015,
+          -34.918653
         ]
       },
       "properties": {
-        "id_evento": "e138494",
-        "categoria": "robo",
-        "gravedad": "fatal",
-        "fecha_hecho": "2026-12-03 14:00",
-        "lugar_texto": "119 bis entre 523 y 524",
+        "id_evento": "e138502",
+        "categoria": "accidente_vial",
+        "gravedad": "heridos",
+        "fecha_hecho": "2026-12-03 19:00",
+        "lugar_texto": "44 entre 15 y 16",
         "precision": "cuadra",
-        "lat": -34.88262,
-        "lon": -57.96679,
+        "lat": -34.918653,
+        "lon": -57.964015,
         "lat_aprox": null,
         "lon_aprox": null,
         "urls": [
-          "https://www.0221.com.ar/policiales/un-motociclista-la-plata-asesino-un-joven-18-anos-un-presunto-intento-robo-n138494"
+          "https://www.0221.com.ar/policiales/detuvieron-al-conductor-que-atropello-un-ciclista-melchor-romero-y-estuvo-profugo-12-dias-n138502"
         ],
         "ids_notas": [
-          "138494"
+          "138502"
+        ],
+        "tipos_nota": [
+          "hecho"
+        ],
+        "n_notas": 1,
+        "confianza": "media"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.953715,
+          -34.909267
+        ]
+      },
+      "properties": {
+        "id_evento": "e138534",
+        "categoria": "accidente_vial",
+        "gravedad": "fatal",
+        "fecha_hecho": "2026-12-04 11:00",
+        "lugar_texto": "44 entre 5 y 6",
+        "precision": "cuadra",
+        "lat": -34.909267,
+        "lon": -57.953715,
+        "lat_aprox": null,
+        "lon_aprox": null,
+        "urls": [
+          "https://www.0221.com.ar/la-plata/perdio-el-control-la-moto-plena-avenida-44-choco-contra-el-cordon-y-termino-gravemente-herido-n138534"
+        ],
+        "ids_notas": [
+          "138534"
+        ],
+        "tipos_nota": [
+          "hecho"
+        ],
+        "n_notas": 1,
+        "confianza": "media"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.9975,
+          -34.971845
+        ]
+      },
+      "properties": {
+        "id_evento": "e138538",
+        "categoria": "accidente_vial",
+        "gravedad": "fatal",
+        "fecha_hecho": "2026-12-04 11:52",
+        "lugar_texto": "60 entre 155 y 167",
+        "precision": "cuadra",
+        "lat": -34.971845,
+        "lon": -57.9975,
+        "lat_aprox": null,
+        "lon_aprox": null,
+        "urls": [
+          "https://www.0221.com.ar/la-plata/la-esquina-los-vuelcos-vecinos-los-hornos-piden-controles-frenar-una-ola-accidentes-transito-n138538"
+        ],
+        "ids_notas": [
+          "138538"
+        ],
+        "tipos_nota": [
+          "opinion_politica"
+        ],
+        "n_notas": 1,
+        "confianza": "media"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.09542,
+          -34.895115
+        ]
+      },
+      "properties": {
+        "id_evento": "e138551",
+        "categoria": "incendio",
+        "gravedad": "media",
+        "fecha_hecho": "2026-12-04 16:00",
+        "lugar_texto": "442 entre 140 y 141",
+        "precision": "cuadra",
+        "lat": -34.895115,
+        "lon": -58.09542,
+        "lat_aprox": null,
+        "lon_aprox": null,
+        "urls": [
+          "https://www.0221.com.ar/la-plata/se-incendio-una-vivienda-la-plata-y-una-mujer-tuvo-que-ser-trasladada-el-same-n138551"
+        ],
+        "ids_notas": [
+          "138551"
+        ],
+        "tipos_nota": [
+          "hecho"
+        ],
+        "n_notas": 1,
+        "confianza": "media"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.048698,
+          -34.950617
+        ]
+      },
+      "properties": {
+        "id_evento": "e138554",
+        "categoria": "robo",
+        "gravedad": "hurto",
+        "fecha_hecho": "2026-12-04 17:33",
+        "lugar_texto": "520 entre 170 y 171",
+        "precision": "cuadra",
+        "lat": -34.950617,
+        "lon": -58.048698,
+        "lat_aprox": null,
+        "lon_aprox": null,
+        "urls": [
+          "https://www.0221.com.ar/policiales/rompieron-el-vidrio-una-camioneta-la-plata-y-robaron-un-maletin-10-millones-n138554"
+        ],
+        "ids_notas": [
+          "138554"
         ],
         "tipos_nota": [
           "hecho"

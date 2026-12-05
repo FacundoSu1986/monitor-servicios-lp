@@ -11707,6 +11707,198 @@
         "lat": -34.88262,
         "lon": -57.96679
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.964015,
+          -34.918653
+        ]
+      },
+      "properties": {
+        "id": "138502",
+        "url": "https://www.0221.com.ar/policiales/detuvieron-al-conductor-que-atropello-un-ciclista-melchor-romero-y-estuvo-profugo-12-dias-n138502",
+        "fecha_pub": "2026-12-03 19:12",
+        "fecha_hecho": "2026-12-03 19:00",
+        "fecha_hecho_es_publicacion": false,
+        "tipo_nota": "hecho",
+        "categoria": "accidente_vial",
+        "gravedad": "heridos",
+        "lugar_texto": "44 entre 15 y 16",
+        "precision": "cuadra",
+        "lat": -34.918653,
+        "lon": -57.964015
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.012115,
+          -34.8787
+        ]
+      },
+      "properties": {
+        "id": "138516",
+        "url": "https://www.0221.com.ar/policiales/video-gritos-y-amenazas-un-cuchillo-una-cafeteria-la-plata-un-brutal-robo-n138516",
+        "fecha_pub": "2026-12-03 20:19",
+        "fecha_hecho": "2026-12-02 20:00",
+        "fecha_hecho_es_publicacion": false,
+        "tipo_nota": "hecho",
+        "categoria": "robo",
+        "gravedad": "arma_o_entradera",
+        "lugar_texto": "13 entre 498 y 499",
+        "precision": "cuadra",
+        "lat": -34.8787,
+        "lon": -58.012115
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.953715,
+          -34.909267
+        ]
+      },
+      "properties": {
+        "id": "138534",
+        "url": "https://www.0221.com.ar/la-plata/perdio-el-control-la-moto-plena-avenida-44-choco-contra-el-cordon-y-termino-gravemente-herido-n138534",
+        "fecha_pub": "2026-12-04 11:07",
+        "fecha_hecho": "2026-12-04 11:00",
+        "fecha_hecho_es_publicacion": false,
+        "tipo_nota": "hecho",
+        "categoria": "accidente_vial",
+        "gravedad": "fatal",
+        "lugar_texto": "44 entre 5 y 6",
+        "precision": "cuadra",
+        "lat": -34.909267,
+        "lon": -57.953715
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.9975,
+          -34.971845
+        ]
+      },
+      "properties": {
+        "id": "138538",
+        "url": "https://www.0221.com.ar/la-plata/la-esquina-los-vuelcos-vecinos-los-hornos-piden-controles-frenar-una-ola-accidentes-transito-n138538",
+        "fecha_pub": "2026-12-04 11:52",
+        "fecha_hecho": "2026-12-04 11:52",
+        "fecha_hecho_es_publicacion": true,
+        "tipo_nota": "opinion_politica",
+        "categoria": "accidente_vial",
+        "gravedad": "fatal",
+        "lugar_texto": "60 entre 155 y 167",
+        "precision": "cuadra",
+        "lat": -34.971845,
+        "lon": -57.9975
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.09542,
+          -34.895115
+        ]
+      },
+      "properties": {
+        "id": "138551",
+        "url": "https://www.0221.com.ar/la-plata/se-incendio-una-vivienda-la-plata-y-una-mujer-tuvo-que-ser-trasladada-el-same-n138551",
+        "fecha_pub": "2026-12-04 16:32",
+        "fecha_hecho": "2026-12-04 16:00",
+        "fecha_hecho_es_publicacion": false,
+        "tipo_nota": "hecho",
+        "categoria": "incendio",
+        "gravedad": "media",
+        "lugar_texto": "442 entre 140 y 141",
+        "precision": "cuadra",
+        "lat": -34.895115,
+        "lon": -58.09542
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.048698,
+          -34.950617
+        ]
+      },
+      "properties": {
+        "id": "138554",
+        "url": "https://www.0221.com.ar/policiales/rompieron-el-vidrio-una-camioneta-la-plata-y-robaron-un-maletin-10-millones-n138554",
+        "fecha_pub": "2026-12-04 17:33",
+        "fecha_hecho": "2026-12-04 17:33",
+        "fecha_hecho_es_publicacion": true,
+        "tipo_nota": "hecho",
+        "categoria": "robo",
+        "gravedad": "hurto",
+        "lugar_texto": "520 entre 170 y 171",
+        "precision": "cuadra",
+        "lat": -34.950617,
+        "lon": -58.048698
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.96679,
+          -34.88262
+        ]
+      },
+      "properties": {
+        "id": "138568",
+        "url": "https://www.0221.com.ar/policiales/video-una-camara-tolosa-capto-la-rafaga-tiros-que-termino-un-muerto-un-intento-robo-n138568",
+        "fecha_pub": "2026-12-04 19:02",
+        "fecha_hecho": "2026-12-02 19:00",
+        "fecha_hecho_es_publicacion": false,
+        "tipo_nota": "hecho",
+        "categoria": "robo",
+        "gravedad": "fatal",
+        "lugar_texto": "119 bis entre 523 y 524",
+        "precision": "cuadra",
+        "lat": -34.88262,
+        "lon": -57.96679
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.96679,
+          -34.88262
+        ]
+      },
+      "properties": {
+        "id": "138570",
+        "url": "https://www.0221.com.ar/la-plata/intento-robo-y-muerte-tolosa-cambiaron-la-caratula-y-ordenaron-detener-al-imputado-n138570",
+        "fecha_pub": "2026-12-04 19:56",
+        "fecha_hecho": "2026-12-04 19:56",
+        "fecha_hecho_es_publicacion": true,
+        "tipo_nota": "hecho",
+        "categoria": "robo",
+        "gravedad": "fatal",
+        "lugar_texto": "119 bis entre 523 y 524",
+        "precision": "cuadra",
+        "lat": -34.88262,
+        "lon": -57.96679
+      }
     }
   ]
 }
