@@ -15695,6 +15695,72 @@
     },
     {
       "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.038505,
+          -34.941375
+        ]
+      },
+      "properties": {
+        "id_evento": "e138582",
+        "categoria": "accidente_vial",
+        "gravedad": "heridos",
+        "fecha_hecho": "2026-12-05 11:00",
+        "lugar_texto": "520 entre 161 y 162",
+        "precision": "cuadra",
+        "lat": -34.941375,
+        "lon": -58.038505,
+        "lat_aprox": null,
+        "lon_aprox": null,
+        "urls": [
+          "https://www.0221.com.ar/policiales/un-auto-choco-contra-un-camion-melchor-romero-y-el-conductor-quedo-atrapado-n138582"
+        ],
+        "ids_notas": [
+          "138582"
+        ],
+        "tipos_nota": [
+          "hecho"
+        ],
+        "n_notas": 1,
+        "confianza": "media"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.0179,
+          -34.875
+        ]
+      },
+      "properties": {
+        "id_evento": "e138587",
+        "categoria": "accidente_vial",
+        "gravedad": "fatal",
+        "fecha_hecho": "2026-12-05 13:00",
+        "lugar_texto": "12 entre 492 y 493",
+        "precision": "cuadra",
+        "lat": -34.875,
+        "lon": -58.0179,
+        "lat_aprox": null,
+        "lon_aprox": null,
+        "urls": [
+          "https://www.0221.com.ar/policiales/un-camion-atropello-y-mato-un-vecina-villa-castells-conocida-alimentar-perros-y-gatos-del-barrio-n138587"
+        ],
+        "ids_notas": [
+          "138587"
+        ],
+        "tipos_nota": [
+          "hecho"
+        ],
+        "n_notas": 1,
+        "confianza": "media"
+      }
+    },
+    {
+      "type": "Feature",
       "geometry": null,
       "properties": {
         "id_evento": "e138272",
