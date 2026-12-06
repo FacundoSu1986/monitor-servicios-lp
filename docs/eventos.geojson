@@ -15788,6 +15788,39 @@
     },
     {
       "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.08149,
+          -34.88292
+        ]
+      },
+      "properties": {
+        "id_evento": "e138611",
+        "categoria": "robo",
+        "gravedad": "arma_o_entradera",
+        "fecha_hecho": "2026-12-05 22:00",
+        "lugar_texto": "449 y 29",
+        "precision": "esquina",
+        "lat": -34.88292,
+        "lon": -58.08149,
+        "lat_aprox": null,
+        "lon_aprox": null,
+        "urls": [
+          "https://www.0221.com.ar/policiales/intentaron-robar-una-casa-city-bell-sono-la-alarma-vecinal-y-la-policia-detuvo-uno-los-ladrones-n138611"
+        ],
+        "ids_notas": [
+          "138611"
+        ],
+        "tipos_nota": [
+          "hecho"
+        ],
+        "n_notas": 1,
+        "confianza": "media"
+      }
+    },
+    {
+      "type": "Feature",
       "geometry": null,
       "properties": {
         "id_evento": "e138272",
@@ -15811,6 +15844,33 @@
         ],
         "n_notas": 1,
         "confianza": "media"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id_evento": "e138613",
+        "categoria": "accidente_vial",
+        "gravedad": "heridos",
+        "fecha_hecho": "2026-12-06 12:00",
+        "lugar_texto": "Barrio Aeropuerto",
+        "precision": "barrio",
+        "lat": null,
+        "lon": null,
+        "lat_aprox": -34.9604,
+        "lon_aprox": -57.8991,
+        "urls": [
+          "https://www.0221.com.ar/policiales/un-joven-fracturado-y-un-nene-golpeado-la-plata-un-fuerte-choque-un-auto-y-una-moto-n138613"
+        ],
+        "ids_notas": [
+          "138613"
+        ],
+        "tipos_nota": [
+          "hecho"
+        ],
+        "n_notas": 1,
+        "confianza": "baja"
       }
     },
     {

@@ -11965,6 +11965,48 @@
         "lat": null,
         "lon": null
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.08149,
+          -34.88292
+        ]
+      },
+      "properties": {
+        "id": "138611",
+        "url": "https://www.0221.com.ar/policiales/intentaron-robar-una-casa-city-bell-sono-la-alarma-vecinal-y-la-policia-detuvo-uno-los-ladrones-n138611",
+        "fecha_pub": "2026-12-06 10:43",
+        "fecha_hecho": "2026-12-05 22:00",
+        "fecha_hecho_es_publicacion": false,
+        "tipo_nota": "hecho",
+        "categoria": "robo",
+        "gravedad": "arma_o_entradera",
+        "lugar_texto": "449 y 29",
+        "precision": "esquina",
+        "lat": -34.88292,
+        "lon": -58.08149
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "138613",
+        "url": "https://www.0221.com.ar/policiales/un-joven-fracturado-y-un-nene-golpeado-la-plata-un-fuerte-choque-un-auto-y-una-moto-n138613",
+        "fecha_pub": "2026-12-06 12:41",
+        "fecha_hecho": "2026-12-06 12:00",
+        "fecha_hecho_es_publicacion": false,
+        "tipo_nota": "hecho",
+        "categoria": "accidente_vial",
+        "gravedad": "heridos",
+        "lugar_texto": "Barrio Aeropuerto",
+        "precision": "barrio",
+        "lat": null,
+        "lon": null
+      }
     }
   ]
 }
