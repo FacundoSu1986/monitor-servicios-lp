@@ -15763,6 +15763,33 @@
       "type": "Feature",
       "geometry": null,
       "properties": {
+        "id_evento": "e138606",
+        "categoria": "accidente_vial",
+        "gravedad": "heridos",
+        "fecha_hecho": "2026-12-05 21:00",
+        "lugar_texto": "",
+        "precision": "sin_lugar",
+        "lat": null,
+        "lon": null,
+        "lat_aprox": null,
+        "lon_aprox": null,
+        "urls": [
+          "https://www.0221.com.ar/la-plata/un-choque-multiple-la-autopista-la-plata-buenos-aires-termino-seis-heridos-y-dos-vehiculos-incendiados-n138606"
+        ],
+        "ids_notas": [
+          "138606"
+        ],
+        "tipos_nota": [
+          "hecho"
+        ],
+        "n_notas": 1,
+        "confianza": "baja"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
         "id_evento": "e138272",
         "categoria": "accidente_vial",
         "gravedad": "danos",

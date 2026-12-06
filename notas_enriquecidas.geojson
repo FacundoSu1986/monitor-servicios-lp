@@ -11947,6 +11947,24 @@
         "lat": -34.875,
         "lon": -58.0179
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "138606",
+        "url": "https://www.0221.com.ar/la-plata/un-choque-multiple-la-autopista-la-plata-buenos-aires-termino-seis-heridos-y-dos-vehiculos-incendiados-n138606",
+        "fecha_pub": "2026-12-05 21:03",
+        "fecha_hecho": "2026-12-05 21:00",
+        "fecha_hecho_es_publicacion": false,
+        "tipo_nota": "hecho",
+        "categoria": "accidente_vial",
+        "gravedad": "heridos",
+        "lugar_texto": "",
+        "precision": "sin_lugar",
+        "lat": null,
+        "lon": null
+      }
     }
   ]
 }
