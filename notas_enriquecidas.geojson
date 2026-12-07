@@ -12115,6 +12115,84 @@
         "lat": null,
         "lon": null
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "138650",
+        "url": "https://www.0221.com.ar/la-plata/buscan-un-hombre-que-causo-un-fuerte-accidente-transito-la-ruta-36-y-huyo-del-lugar-n138650",
+        "fecha_pub": "2026-12-07 12:14",
+        "fecha_hecho": "2026-12-06 22:00",
+        "fecha_hecho_es_publicacion": false,
+        "tipo_nota": "hecho",
+        "categoria": "accidente_vial",
+        "gravedad": "danos",
+        "lugar_texto": "Ruta 36 km 71",
+        "precision": "cuadra",
+        "lat": null,
+        "lon": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "138655",
+        "url": "https://www.0221.com.ar/policiales/video-asi-fue-el-violento-choque-la-ruta-2-que-derribo-una-garita-y-atropello-un-joven-n138655",
+        "fecha_pub": "2026-12-07 15:43",
+        "fecha_hecho": "2026-12-07 15:43",
+        "fecha_hecho_es_publicacion": true,
+        "tipo_nota": "hecho",
+        "categoria": "accidente_vial",
+        "gravedad": "heridos",
+        "lugar_texto": "Ruta 2 km 43",
+        "precision": "cuadra",
+        "lat": null,
+        "lon": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.95882,
+          -34.8894
+        ]
+      },
+      "properties": {
+        "id": "138658",
+        "url": "https://www.0221.com.ar/policiales/una-camioneta-volco-chocar-un-auto-tolosa-y-dos-mujeres-sufrieron-lesiones-n138658",
+        "fecha_pub": "2026-12-07 16:30",
+        "fecha_hecho": "2026-12-07 16:00",
+        "fecha_hecho_es_publicacion": false,
+        "tipo_nota": "hecho",
+        "categoria": "accidente_vial",
+        "gravedad": "heridos",
+        "lugar_texto": "531 y 119",
+        "precision": "esquina",
+        "lat": -34.8894,
+        "lon": -57.95882
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "138665",
+        "url": "https://www.0221.com.ar/policiales/el-conductor-que-choco-contra-una-garita-ruta-2-y-casi-mata-un-joven-manejaba-borracho-n138665",
+        "fecha_pub": "2026-12-07 17:40",
+        "fecha_hecho": "2026-12-07 17:40",
+        "fecha_hecho_es_publicacion": true,
+        "tipo_nota": "hecho",
+        "categoria": "accidente_vial",
+        "gravedad": "heridos",
+        "lugar_texto": "Ruta 2 km 43",
+        "precision": "cuadra",
+        "lat": null,
+        "lon": null
+      }
     }
   ]
 }
