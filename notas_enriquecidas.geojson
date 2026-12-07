@@ -12007,6 +12007,114 @@
         "lat": null,
         "lon": null
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.01146,
+          -34.9224
+        ]
+      },
+      "properties": {
+        "id": "138621",
+        "url": "https://www.0221.com.ar/policiales/una-persecucion-policial-mas-20-cuadras-la-plata-termino-un-motociclista-detenido-n138621",
+        "fecha_pub": "2026-12-06 16:01",
+        "fecha_hecho": "2026-12-06 16:00",
+        "fecha_hecho_es_publicacion": false,
+        "tipo_nota": "hecho",
+        "categoria": "otro",
+        "gravedad": "baja",
+        "lugar_texto": "138 y 523",
+        "precision": "esquina",
+        "lat": -34.9224,
+        "lon": -58.01146
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.955505,
+          -34.961395
+        ]
+      },
+      "properties": {
+        "id": "138629",
+        "url": "https://www.0221.com.ar/policiales/robo-placas-distintas-tumbas-del-cementerio-la-plata-y-cayo-once-piezas-bronce-y-cobre-n138629",
+        "fecha_pub": "2026-12-06 18:01",
+        "fecha_hecho": "2026-12-06 18:01",
+        "fecha_hecho_es_publicacion": true,
+        "tipo_nota": "hecho",
+        "categoria": "robo",
+        "gravedad": "hurto",
+        "lugar_texto": "75 entre 136 y 137",
+        "precision": "cuadra",
+        "lat": -34.961395,
+        "lon": -57.955505
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "138632",
+        "url": "https://www.0221.com.ar/la-plata/anuncian-tormentas-la-plata-y-ya-rige-un-alerta-amarillo-la-noche-este-domingo-n138632",
+        "fecha_pub": "2026-12-06 18:48",
+        "fecha_hecho": "2026-12-05 22:00",
+        "fecha_hecho_es_publicacion": false,
+        "tipo_nota": "anuncio",
+        "categoria": "temporal_inundacion",
+        "gravedad": "baja",
+        "lugar_texto": "18 y 31",
+        "precision": "esquina",
+        "lat": null,
+        "lon": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.99184,
+          -34.97604
+        ]
+      },
+      "properties": {
+        "id": "138631",
+        "url": "https://www.0221.com.ar/policiales/un-motociclista-salio-despedido-chocar-un-auto-la-plata-y-sufrio-fracturas-expuestas-n138631",
+        "fecha_pub": "2026-12-06 19:14",
+        "fecha_hecho": "2026-12-06 19:00",
+        "fecha_hecho_es_publicacion": false,
+        "tipo_nota": "hecho",
+        "categoria": "accidente_vial",
+        "gravedad": "heridos",
+        "lugar_texto": "161 y 65",
+        "precision": "esquina",
+        "lat": -34.97604,
+        "lon": -57.99184
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "138637",
+        "url": "https://www.0221.com.ar/policiales/un-auto-choco-contra-una-garita-la-ruta-2-y-atropello-un-joven-que-esperaba-el-micro-n138637",
+        "fecha_pub": "2026-12-06 20:29",
+        "fecha_hecho": "2026-12-06 20:29",
+        "fecha_hecho_es_publicacion": true,
+        "tipo_nota": "hecho",
+        "categoria": "accidente_vial",
+        "gravedad": "heridos",
+        "lugar_texto": "Ruta 2 km 43",
+        "precision": "cuadra",
+        "lat": null,
+        "lon": null
+      }
     }
   ]
 }
