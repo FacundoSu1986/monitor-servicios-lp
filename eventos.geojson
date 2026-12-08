@@ -16036,37 +16036,6 @@
       "type": "Feature",
       "geometry": null,
       "properties": {
-        "id_evento": "e138637",
-        "categoria": "accidente_vial",
-        "gravedad": "heridos",
-        "fecha_hecho": "2026-12-06 20:29",
-        "lugar_texto": "Ruta 2 km 43",
-        "precision": "cuadra",
-        "lat": null,
-        "lon": null,
-        "lat_aprox": null,
-        "lon_aprox": null,
-        "urls": [
-          "https://www.0221.com.ar/policiales/un-auto-choco-contra-una-garita-la-ruta-2-y-atropello-un-joven-que-esperaba-el-micro-n138637",
-          "https://www.0221.com.ar/policiales/video-asi-fue-el-violento-choque-la-ruta-2-que-derribo-una-garita-y-atropello-un-joven-n138655",
-          "https://www.0221.com.ar/policiales/el-conductor-que-choco-contra-una-garita-ruta-2-y-casi-mata-un-joven-manejaba-borracho-n138665"
-        ],
-        "ids_notas": [
-          "138637",
-          "138655",
-          "138665"
-        ],
-        "tipos_nota": [
-          "hecho"
-        ],
-        "n_notas": 3,
-        "confianza": "alta"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": null,
-      "properties": {
         "id_evento": "e138650",
         "categoria": "accidente_vial",
         "gravedad": "danos",
@@ -16088,6 +16057,72 @@
         ],
         "n_notas": 1,
         "confianza": "media"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.0295,
+          -34.90195
+        ]
+      },
+      "properties": {
+        "id_evento": "e138678",
+        "categoria": "accidente_vial",
+        "gravedad": "heridos",
+        "fecha_hecho": "2026-12-07 10:00",
+        "lugar_texto": "133 y 501",
+        "precision": "esquina",
+        "lat": -34.90195,
+        "lon": -58.0295,
+        "lat_aprox": null,
+        "lon_aprox": null,
+        "urls": [
+          "https://www.0221.com.ar/policiales/chocaron-un-auto-y-una-moto-gorina-y-dos-personas-terminaron-el-hospital-n138678"
+        ],
+        "ids_notas": [
+          "138678"
+        ],
+        "tipos_nota": [
+          "hecho"
+        ],
+        "n_notas": 1,
+        "confianza": "media"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id_evento": "e138637",
+        "categoria": "accidente_vial",
+        "gravedad": "heridos",
+        "fecha_hecho": "2026-12-07 11:00",
+        "lugar_texto": "Ruta 2 km 43",
+        "precision": "cuadra",
+        "lat": null,
+        "lon": null,
+        "lat_aprox": null,
+        "lon_aprox": null,
+        "urls": [
+          "https://www.0221.com.ar/policiales/un-auto-choco-contra-una-garita-la-ruta-2-y-atropello-un-joven-que-esperaba-el-micro-n138637",
+          "https://www.0221.com.ar/policiales/video-asi-fue-el-violento-choque-la-ruta-2-que-derribo-una-garita-y-atropello-un-joven-n138655",
+          "https://www.0221.com.ar/policiales/el-conductor-que-choco-contra-una-garita-ruta-2-y-casi-mata-un-joven-manejaba-borracho-n138665",
+          "https://www.0221.com.ar/policiales/el-conductor-que-choco-contra-una-parada-ruta-2-e-hirio-un-hombre-fue-inhabilitado-manejar-n138680"
+        ],
+        "ids_notas": [
+          "138637",
+          "138655",
+          "138665",
+          "138680"
+        ],
+        "tipos_nota": [
+          "hecho"
+        ],
+        "n_notas": 4,
+        "confianza": "alta"
       }
     },
     {
@@ -16121,6 +16156,93 @@
         ],
         "n_notas": 1,
         "confianza": "media"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id_evento": "e138677",
+        "categoria": "robo",
+        "gravedad": "arma_o_entradera",
+        "fecha_hecho": "2026-12-08 03:00",
+        "lugar_texto": "Abasto",
+        "precision": "localidad",
+        "lat": null,
+        "lon": null,
+        "lat_aprox": -35.011,
+        "lon_aprox": -58.001,
+        "urls": [
+          "https://www.0221.com.ar/policiales/violento-asalto-un-matrimonio-jubilados-abasto-les-pegaron-los-quemaron-y-les-robaron-n138677"
+        ],
+        "ids_notas": [
+          "138677"
+        ],
+        "tipos_nota": [
+          "hecho"
+        ],
+        "n_notas": 1,
+        "confianza": "baja"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.9504,
+          -34.91432
+        ]
+      },
+      "properties": {
+        "id_evento": "e138679",
+        "categoria": "robo",
+        "gravedad": "hurto",
+        "fecha_hecho": "2026-12-08 09:00",
+        "lugar_texto": "7 y 49",
+        "precision": "esquina",
+        "lat": -34.91432,
+        "lon": -57.9504,
+        "lat_aprox": null,
+        "lon_aprox": null,
+        "urls": [
+          "https://www.0221.com.ar/policiales/video-una-violenta-pelea-un-presunto-robo-7-y-49-termino-un-hombre-herido-un-botellazo-n138679"
+        ],
+        "ids_notas": [
+          "138679"
+        ],
+        "tipos_nota": [
+          "hecho"
+        ],
+        "n_notas": 1,
+        "confianza": "media"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id_evento": "e138701",
+        "categoria": "temporal_inundacion",
+        "gravedad": "baja",
+        "fecha_hecho": "2026-12-08 17:00",
+        "lugar_texto": "Berisso",
+        "precision": "localidad",
+        "lat": null,
+        "lon": null,
+        "lat_aprox": -34.873,
+        "lon_aprox": -57.886,
+        "urls": [
+          "https://www.0221.com.ar/la-plata/emiten-un-alerta-amarillo-tormentas-fuertes-la-plata-y-casi-toda-la-provincia-n138701"
+        ],
+        "ids_notas": [
+          "138701"
+        ],
+        "tipos_nota": [
+          "hecho"
+        ],
+        "n_notas": 1,
+        "confianza": "baja"
       }
     }
   ]
