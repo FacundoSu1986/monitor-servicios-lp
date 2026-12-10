@@ -12295,6 +12295,156 @@
         "lat": null,
         "lon": null
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "138703",
+        "url": "https://www.0221.com.ar/la-plata/video-despidieron-el-cementerio-la-plata-al-joven-muerto-un-intento-robo-tolosa-n138703",
+        "fecha_pub": "2026-12-08 18:45",
+        "fecha_hecho": "2026-12-07 22:00",
+        "fecha_hecho_es_publicacion": false,
+        "tipo_nota": "hecho",
+        "categoria": "robo",
+        "gravedad": "fatal",
+        "lugar_texto": "Tolosa",
+        "precision": "localidad",
+        "lat": null,
+        "lon": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.960808,
+          -34.917673
+        ]
+      },
+      "properties": {
+        "id": "138705",
+        "url": "https://www.0221.com.ar/la-plata/edelap-anuncio-posibles-cortes-luz-obras-la-red-algunas-zonas-la-plata-n138705",
+        "fecha_pub": "2026-12-08 19:30",
+        "fecha_hecho": "2026-12-09 19:00",
+        "fecha_hecho_es_publicacion": false,
+        "tipo_nota": "anuncio",
+        "categoria": "corte_luz",
+        "gravedad": "amplio",
+        "lugar_texto": "45 entre 13 y 14",
+        "precision": "cuadra",
+        "lat": -34.917673,
+        "lon": -57.960808
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "138708",
+        "url": "https://www.0221.com.ar/provincia/habilitaron-la-doble-mano-la-ruta-11-un-tramo-alto-transito-la-plata-costa-atlantica-n138708",
+        "fecha_pub": "2026-12-09 07:41",
+        "fecha_hecho": "2026-12-09 07:41",
+        "fecha_hecho_es_publicacion": true,
+        "tipo_nota": "hecho",
+        "categoria": "otro",
+        "gravedad": "baja",
+        "lugar_texto": "Ruta 11",
+        "precision": "cuadra",
+        "lat": null,
+        "lon": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "138716",
+        "url": "https://www.0221.com.ar/policiales/video-un-conductor-choco-toda-velocidad-la-megatoma-los-hornos-y-dejo-el-auto-abandonado-n138716",
+        "fecha_pub": "2026-12-09 10:07",
+        "fecha_hecho": "2026-12-09 10:07",
+        "fecha_hecho_es_publicacion": true,
+        "tipo_nota": "opinion_politica",
+        "categoria": "accidente_vial",
+        "gravedad": "danos",
+        "lugar_texto": "149 y 77",
+        "precision": "esquina",
+        "lat": null,
+        "lon": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.96679,
+          -34.88262
+        ]
+      },
+      "properties": {
+        "id": "138755",
+        "url": "https://www.0221.com.ar/la-plata/el-acusado-matar-un-joven-tolosa-un-intento-robo-seguira-detenido-y-cambio-defensa-n138755",
+        "fecha_pub": "2026-12-09 19:13",
+        "fecha_hecho": "2026-12-09 19:13",
+        "fecha_hecho_es_publicacion": true,
+        "tipo_nota": "hecho",
+        "categoria": "robo",
+        "gravedad": "fatal",
+        "lugar_texto": "119 bis entre 523 y 524",
+        "precision": "cuadra",
+        "lat": -34.88262,
+        "lon": -57.96679
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.09312,
+          -34.88827
+        ]
+      },
+      "properties": {
+        "id": "138757",
+        "url": "https://www.0221.com.ar/la-plata/un-incendio-destruyo-una-casa-city-bell-y-una-mujer-cuatro-hijos-necesita-ayuda-empezar-nuevo-n138757",
+        "fecha_pub": "2026-12-09 19:38",
+        "fecha_hecho": "2026-12-09 19:00",
+        "fecha_hecho_es_publicacion": false,
+        "tipo_nota": "hecho",
+        "categoria": "incendio",
+        "gravedad": "media",
+        "lugar_texto": "135 entre 442 y 443",
+        "precision": "cuadra",
+        "lat": -34.88827,
+        "lon": -58.09312
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.96614,
+          -34.9298
+        ]
+      },
+      "properties": {
+        "id": "138748",
+        "url": "https://www.0221.com.ar/provincia/la-provincia-licito-una-obra-ampliar-la-red-agua-potable-y-mejorar-la-presion-la-plata-n138748",
+        "fecha_pub": "2026-12-09 20:31",
+        "fecha_hecho": "2026-12-09 20:31",
+        "fecha_hecho_es_publicacion": true,
+        "tipo_nota": "hecho",
+        "categoria": "corte_agua",
+        "gravedad": "amplio",
+        "lugar_texto": "50 y 23",
+        "precision": "esquina",
+        "lat": -34.9298,
+        "lon": -57.96614
+      }
     }
   ]
 }
