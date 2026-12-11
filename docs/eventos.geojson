@@ -16303,6 +16303,33 @@
       "type": "Feature",
       "geometry": null,
       "properties": {
+        "id_evento": "e138769",
+        "categoria": "corte_luz",
+        "gravedad": "amplio",
+        "fecha_hecho": "2026-12-09 09:00",
+        "lugar_texto": "Camino Centenario",
+        "precision": "cuadra",
+        "lat": null,
+        "lon": null,
+        "lat_aprox": null,
+        "lon_aprox": null,
+        "urls": [
+          "https://www.0221.com.ar/la-plata/edelap-informo-como-avanzan-las-tareas-restituir-el-servicio-las-zonas-afectadas-el-temporal-n138769"
+        ],
+        "ids_notas": [
+          "138769"
+        ],
+        "tipos_nota": [
+          "hecho"
+        ],
+        "n_notas": 1,
+        "confianza": "media"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
         "id_evento": "e138716",
         "categoria": "accidente_vial",
         "gravedad": "danos",
@@ -16450,6 +16477,105 @@
         ],
         "ids_notas": [
           "138748"
+        ],
+        "tipos_nota": [
+          "hecho"
+        ],
+        "n_notas": 1,
+        "confianza": "media"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.94855,
+          -34.89708
+        ]
+      },
+      "properties": {
+        "id_evento": "e138770",
+        "categoria": "robo",
+        "gravedad": "hurto",
+        "fecha_hecho": "2026-12-10 10:12",
+        "lugar_texto": "40 y 119",
+        "precision": "esquina",
+        "lat": -34.89708,
+        "lon": -57.94855,
+        "lat_aprox": null,
+        "lon_aprox": null,
+        "urls": [
+          "https://www.0221.com.ar/policiales/atacaron-golpes-un-vecino-la-plata-robarle-y-termino-internado-serias-heridas-n138770"
+        ],
+        "ids_notas": [
+          "138770"
+        ],
+        "tipos_nota": [
+          "hecho"
+        ],
+        "n_notas": 1,
+        "confianza": "media"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.02043,
+          -34.89106
+        ]
+      },
+      "properties": {
+        "id_evento": "e138768",
+        "categoria": "robo",
+        "gravedad": "hurto",
+        "fecha_hecho": "2026-12-10 10:51",
+        "lugar_texto": "24 y 501",
+        "precision": "esquina",
+        "lat": -34.89106,
+        "lon": -58.02043,
+        "lat_aprox": null,
+        "lon_aprox": null,
+        "urls": [
+          "https://www.0221.com.ar/policiales/dos-ladrones-atacaron-un-palo-una-joven-gonnet-robarle-y-abandonaron-herida-n138768"
+        ],
+        "ids_notas": [
+          "138768"
+        ],
+        "tipos_nota": [
+          "hecho"
+        ],
+        "n_notas": 1,
+        "confianza": "media"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.89028,
+          -34.87648
+        ]
+      },
+      "properties": {
+        "id_evento": "e138806",
+        "categoria": "accidente_vial",
+        "gravedad": "heridos",
+        "fecha_hecho": "2026-12-10 19:12",
+        "lugar_texto": "10 y 159",
+        "precision": "esquina",
+        "lat": -34.87648,
+        "lon": -57.89028,
+        "lat_aprox": null,
+        "lon_aprox": null,
+        "urls": [
+          "https://www.0221.com.ar/policiales/una-mujer-volco-berisso-chocar-contra-un-auto-estacionado-y-resulto-herida-n138806"
+        ],
+        "ids_notas": [
+          "138806"
         ],
         "tipos_nota": [
           "hecho"
