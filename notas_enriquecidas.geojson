@@ -12535,6 +12535,138 @@
         "lat": -34.87648,
         "lon": -57.89028
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "138823",
+        "url": "https://www.0221.com.ar/policiales/ladrones-golpearon-y-maniataron-dos-jubilados-abasto-y-les-robaron-sus-ahorros-n138823",
+        "fecha_pub": "2026-12-11 09:11",
+        "fecha_hecho": "2026-12-11 09:11",
+        "fecha_hecho_es_publicacion": true,
+        "tipo_nota": "hecho",
+        "categoria": "robo",
+        "gravedad": "hurto",
+        "lugar_texto": "Abasto",
+        "precision": "localidad",
+        "lat": null,
+        "lon": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.98265,
+          -34.939475
+        ]
+      },
+      "properties": {
+        "id": "138825",
+        "url": "https://www.0221.com.ar/policiales/un-ladron-termino-detenido-la-plata-porque-uso-la-tarjeta-robada-una-carniceria-n138825",
+        "fecha_pub": "2026-12-11 09:47",
+        "fecha_hecho": "2026-12-09 09:00",
+        "fecha_hecho_es_publicacion": false,
+        "tipo_nota": "hecho",
+        "categoria": "robo",
+        "gravedad": "hurto",
+        "lugar_texto": "46 entre 135 y 136",
+        "precision": "cuadra",
+        "lat": -34.939475,
+        "lon": -57.98265
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.892815,
+          -34.955745
+        ]
+      },
+      "properties": {
+        "id": "138832",
+        "url": "https://www.0221.com.ar/policiales/video-un-motociclista-atropello-una-mujer-que-bajaba-del-micro-la-plata-y-escapo-corriendo-n138832",
+        "fecha_pub": "2026-12-11 10:55",
+        "fecha_hecho": "2026-12-10 10:00",
+        "fecha_hecho_es_publicacion": false,
+        "tipo_nota": "hecho",
+        "categoria": "accidente_vial",
+        "gravedad": "heridos",
+        "lugar_texto": "609 entre 6 y 6 bis",
+        "precision": "cuadra",
+        "lat": -34.955745,
+        "lon": -57.892815
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.912165,
+          -34.92045
+        ]
+      },
+      "properties": {
+        "id": "138828",
+        "url": "https://www.0221.com.ar/policiales/video-tres-ladrones-robaron-una-moto-una-casa-villa-elvira-mientras-la-familia-dormia-n138828",
+        "fecha_pub": "2026-12-11 11:54",
+        "fecha_hecho": "2026-12-10 11:00",
+        "fecha_hecho_es_publicacion": false,
+        "tipo_nota": "hecho",
+        "categoria": "robo",
+        "gravedad": "hurto",
+        "lugar_texto": "121 y 74",
+        "precision": "esquina",
+        "lat": -34.92045,
+        "lon": -57.912165
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.940107,
+          -34.918565
+        ]
+      },
+      "properties": {
+        "id": "138841",
+        "url": "https://www.0221.com.ar/policiales/video-dejo-la-bicicleta-atada-la-plata-los-dos-minutos-se-la-robaron-y-ahora-ofrece-recompensa-n138841",
+        "fecha_pub": "2026-12-11 13:46",
+        "fecha_hecho": "2026-12-09 13:00",
+        "fecha_hecho_es_publicacion": false,
+        "tipo_nota": "hecho",
+        "categoria": "robo",
+        "gravedad": "hurto",
+        "lugar_texto": "5 entre 59 y 60",
+        "precision": "cuadra",
+        "lat": -34.918565,
+        "lon": -57.940107
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "138848",
+        "url": "https://www.0221.com.ar/la-plata/prorrogaron-la-exencion-impositiva-el-frigorifico-gorina-que-se-incendio-hace-casi-2-anos-n138848",
+        "fecha_pub": "2026-12-11 17:13",
+        "fecha_hecho": "2026-12-11 17:00",
+        "fecha_hecho_es_publicacion": false,
+        "tipo_nota": "hecho",
+        "categoria": "incendio",
+        "gravedad": "baja",
+        "lugar_texto": "Gorina",
+        "precision": "localidad",
+        "lat": null,
+        "lon": null
+      }
     }
   ]
 }
