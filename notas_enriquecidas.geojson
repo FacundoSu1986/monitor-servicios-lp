@@ -12667,6 +12667,126 @@
         "lat": null,
         "lon": null
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "138874",
+        "url": "https://www.0221.com.ar/policiales/un-incendio-arraso-varias-casas-la-megatoma-los-hornos-y-genero-alarma-n138874",
+        "fecha_pub": "2026-12-12 11:05",
+        "fecha_hecho": "2026-12-12 11:00",
+        "fecha_hecho_es_publicacion": false,
+        "tipo_nota": "hecho",
+        "categoria": "incendio",
+        "gravedad": "alta",
+        "lugar_texto": "151 y 81",
+        "precision": "esquina",
+        "lat": null,
+        "lon": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "138875",
+        "url": "https://www.0221.com.ar/deportes/asi-sera-el-operativo-transito-la-plata-la-final-del-torneo-clausura-river-y-rosario-central-n138875",
+        "fecha_pub": "2026-12-12 12:11",
+        "fecha_hecho": "2026-12-12 12:00",
+        "fecha_hecho_es_publicacion": false,
+        "tipo_nota": "anuncio",
+        "categoria": "corte_calle_piquete",
+        "gravedad": "puntual",
+        "lugar_texto": "Ruta 9",
+        "precision": "cuadra",
+        "lat": null,
+        "lon": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.93395,
+          -34.92145
+        ]
+      },
+      "properties": {
+        "id": "138884",
+        "url": "https://www.0221.com.ar/policiales/la-policia-secuestro-cerca-150-envoltorios-cocaina-y-detuvo-tres-personas-la-plata-n138884",
+        "fecha_pub": "2026-12-12 14:01",
+        "fecha_hecho": "2026-12-12 14:01",
+        "fecha_hecho_es_publicacion": true,
+        "tipo_nota": "hecho",
+        "categoria": "otro",
+        "gravedad": "baja",
+        "lugar_texto": "4 y 64",
+        "precision": "esquina",
+        "lat": -34.92145,
+        "lon": -57.93395
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "138894",
+        "url": "https://www.0221.com.ar/policiales/detuvieron-siete-hombres-abasto-y-recuperaron-un-trailer-pedido-secuestro-hace-30-anos-n138894",
+        "fecha_pub": "2026-12-12 16:13",
+        "fecha_hecho": "2026-12-12 16:00",
+        "fecha_hecho_es_publicacion": false,
+        "tipo_nota": "hecho",
+        "categoria": "robo",
+        "gravedad": "hurto",
+        "lugar_texto": "520 y 216",
+        "precision": "esquina",
+        "lat": null,
+        "lon": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.978713,
+          -34.910252
+        ]
+      },
+      "properties": {
+        "id": "138892",
+        "url": "https://www.0221.com.ar/la-plata/se-rompio-un-cano-absa-y-falta-agua-un-amplio-sector-la-plata-la-explicacion-la-empresa-n138892",
+        "fecha_pub": "2026-12-12 16:35",
+        "fecha_hecho": "2026-12-12 16:00",
+        "fecha_hecho_es_publicacion": false,
+        "tipo_nota": "hecho",
+        "categoria": "corte_agua",
+        "gravedad": "puntual",
+        "lugar_texto": "17 entre 32 y 33",
+        "precision": "cuadra",
+        "lat": -34.910252,
+        "lon": -57.978713
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "138908",
+        "url": "https://www.0221.com.ar/policiales/volco-una-camioneta-la-ruta-2-la-altura-la-plata-y-un-hombre-fue-hospitalizado-los-golpes-n138908",
+        "fecha_pub": "2026-12-12 20:47",
+        "fecha_hecho": "2026-12-12 20:00",
+        "fecha_hecho_es_publicacion": false,
+        "tipo_nota": "hecho",
+        "categoria": "accidente_vial",
+        "gravedad": "heridos",
+        "lugar_texto": "Ruta 2 km 58",
+        "precision": "cuadra",
+        "lat": null,
+        "lon": null
+      }
     }
   ]
 }
