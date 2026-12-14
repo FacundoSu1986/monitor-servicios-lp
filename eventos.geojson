@@ -16772,6 +16772,39 @@
     },
     {
       "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.95928,
+          -34.89928
+        ]
+      },
+      "properties": {
+        "id_evento": "e138723",
+        "categoria": "accidente_vial",
+        "gravedad": "fatal",
+        "fecha_hecho": "2026-12-12 09:00",
+        "lugar_texto": "2 y 36",
+        "precision": "esquina",
+        "lat": -34.89928,
+        "lon": -57.95928,
+        "lat_aprox": null,
+        "lon_aprox": null,
+        "urls": [
+          "https://www.0221.com.ar/la-plata/la-conclusion-del-grupo-la-plata-que-investiga-ovnis-hace-42-anos-los-platos-voladores-murieron-n138723"
+        ],
+        "ids_notas": [
+          "138723"
+        ],
+        "tipos_nota": [
+          "seguimiento_judicial"
+        ],
+        "n_notas": 1,
+        "confianza": "media"
+      }
+    },
+    {
+      "type": "Feature",
       "geometry": null,
       "properties": {
         "id_evento": "e138874",
@@ -16939,6 +16972,132 @@
         ],
         "tipos_nota": [
           "hecho"
+        ],
+        "n_notas": 1,
+        "confianza": "media"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id_evento": "e138937",
+        "categoria": "accidente_vial",
+        "gravedad": "danos",
+        "fecha_hecho": "2026-12-13 03:00",
+        "lugar_texto": "Diagonal 95",
+        "precision": "cuadra",
+        "lat": null,
+        "lon": null,
+        "lat_aprox": null,
+        "lon_aprox": null,
+        "urls": [
+          "https://www.0221.com.ar/policiales/video-choco-tres-vehiculos-estacionados-la-plata-escapo-y-los-vecinos-buscan-identificarlo-n138937"
+        ],
+        "ids_notas": [
+          "138937"
+        ],
+        "tipos_nota": [
+          "hecho"
+        ],
+        "n_notas": 1,
+        "confianza": "media"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.967195,
+          -34.88484
+        ]
+      },
+      "properties": {
+        "id_evento": "e138907",
+        "categoria": "robo",
+        "gravedad": "hurto",
+        "fecha_hecho": "2026-12-13 07:55",
+        "lugar_texto": "118 entre 524 y 525",
+        "precision": "cuadra",
+        "lat": -34.88484,
+        "lon": -57.967195,
+        "lat_aprox": null,
+        "lon_aprox": null,
+        "urls": [
+          "https://www.0221.com.ar/la-plata/robaron-la-bicicleta-un-chico-autismo-tolosa-y-su-mama-pide-ayuda-recuperarla-n138907"
+        ],
+        "ids_notas": [
+          "138907"
+        ],
+        "tipos_nota": [
+          "hecho"
+        ],
+        "n_notas": 1,
+        "confianza": "media"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.953735,
+          -34.915265
+        ]
+      },
+      "properties": {
+        "id_evento": "e138915",
+        "categoria": "robo",
+        "gravedad": "hurto",
+        "fecha_hecho": "2026-12-13 10:22",
+        "lugar_texto": "9 entre 47 y 48",
+        "precision": "cuadra",
+        "lat": -34.915265,
+        "lon": -57.953735,
+        "lat_aprox": null,
+        "lon_aprox": null,
+        "urls": [
+          "https://www.0221.com.ar/policiales/atacaron-una-jubilada-su-casa-la-plata-le-robaron-millones-y-le-dejaron-una-advertencia-antes-huir-n138915"
+        ],
+        "ids_notas": [
+          "138915"
+        ],
+        "tipos_nota": [
+          "hecho"
+        ],
+        "n_notas": 1,
+        "confianza": "media"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.96078,
+          -34.94401
+        ]
+      },
+      "properties": {
+        "id_evento": "e138920",
+        "categoria": "robo",
+        "gravedad": "hurto",
+        "fecha_hecho": "2026-12-13 11:33",
+        "lugar_texto": "29 y 63",
+        "precision": "esquina",
+        "lat": -34.94401,
+        "lon": -57.96078,
+        "lat_aprox": null,
+        "lon_aprox": null,
+        "urls": [
+          "https://www.0221.com.ar/la-plata/construian-un-muneco-fin-ano-la-plata-se-lo-robaron-y-ahora-piden-que-lo-devuelvan-n138920"
+        ],
+        "ids_notas": [
+          "138920"
+        ],
+        "tipos_nota": [
+          "opinion_politica"
         ],
         "n_notas": 1,
         "confianza": "media"
