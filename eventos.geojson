@@ -16805,6 +16805,39 @@
     },
     {
       "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.95575,
+          -34.8848
+        ]
+      },
+      "properties": {
+        "id_evento": "e138946",
+        "categoria": "robo",
+        "gravedad": "hurto",
+        "fecha_hecho": "2026-12-12 09:00",
+        "lugar_texto": "123 y 530",
+        "precision": "esquina",
+        "lat": -34.8848,
+        "lon": -57.95575,
+        "lat_aprox": null,
+        "lon_aprox": null,
+        "urls": [
+          "https://www.0221.com.ar/policiales/video-robaron-una-escuela-ensenada-salieron-el-techo-y-los-siguieron-las-camaras-detenerlos-n138946"
+        ],
+        "ids_notas": [
+          "138946"
+        ],
+        "tipos_nota": [
+          "hecho"
+        ],
+        "n_notas": 1,
+        "confianza": "media"
+      }
+    },
+    {
+      "type": "Feature",
       "geometry": null,
       "properties": {
         "id_evento": "e138874",
@@ -17075,6 +17108,39 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -57.93922,
+          -34.9244
+        ]
+      },
+      "properties": {
+        "id_evento": "e138953",
+        "categoria": "robo",
+        "gravedad": "hurto",
+        "fecha_hecho": "2026-12-13 11:00",
+        "lugar_texto": "8 y 63",
+        "precision": "esquina",
+        "lat": -34.9244,
+        "lon": -57.93922,
+        "lat_aprox": null,
+        "lon_aprox": null,
+        "urls": [
+          "https://www.0221.com.ar/policiales/le-quebraron-el-maxilar-un-vecino-la-plata-medio-un-feroz-robo-n138953"
+        ],
+        "ids_notas": [
+          "138953"
+        ],
+        "tipos_nota": [
+          "hecho"
+        ],
+        "n_notas": 1,
+        "confianza": "media"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -57.96078,
           -34.94401
         ]
@@ -17098,6 +17164,99 @@
         ],
         "tipos_nota": [
           "opinion_politica"
+        ],
+        "n_notas": 1,
+        "confianza": "media"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.1033,
+          -34.97943
+        ]
+      },
+      "properties": {
+        "id_evento": "e138952",
+        "categoria": "corte_luz",
+        "gravedad": "amplio",
+        "fecha_hecho": "2026-12-14 09:00",
+        "lugar_texto": "509 y 212",
+        "precision": "esquina",
+        "lat": -34.97943,
+        "lon": -58.1033,
+        "lat_aprox": null,
+        "lon_aprox": null,
+        "urls": [
+          "https://www.0221.com.ar/la-plata/edelap-anuncio-cortes-luz-dos-zonas-la-plata-y-ensenada-obras-la-red-n138952"
+        ],
+        "ids_notas": [
+          "138952"
+        ],
+        "tipos_nota": [
+          "anuncio"
+        ],
+        "n_notas": 1,
+        "confianza": "media"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id_evento": "e138984",
+        "categoria": "corte_luz",
+        "gravedad": "puntual",
+        "fecha_hecho": "2026-12-15 18:00",
+        "lugar_texto": "Casco urbano",
+        "precision": "barrio",
+        "lat": null,
+        "lon": null,
+        "lat_aprox": -34.921,
+        "lon_aprox": -57.954,
+        "urls": [
+          "https://www.0221.com.ar/la-plata/edelap-anuncio-tareas-mantenimiento-y-podria-haber-cortes-luz-distintas-zonas-la-plata-n138984"
+        ],
+        "ids_notas": [
+          "138984"
+        ],
+        "tipos_nota": [
+          "anuncio"
+        ],
+        "n_notas": 1,
+        "confianza": "baja"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.0062,
+          -34.91945
+        ]
+      },
+      "properties": {
+        "id_evento": "e138957",
+        "categoria": "homicidio_balacera",
+        "gravedad": "fatal",
+        "fecha_hecho": "2026-12-20 12:00",
+        "lugar_texto": "134 y 524",
+        "precision": "esquina",
+        "lat": -34.91945,
+        "lon": -58.0062,
+        "lat_aprox": null,
+        "lon_aprox": null,
+        "urls": [
+          "https://www.0221.com.ar/policiales/balearon-un-repartidor-san-carlos-pero-todavia-se-investiga-que-fue-lo-que-paso-n138957"
+        ],
+        "ids_notas": [
+          "138957"
+        ],
+        "tipos_nota": [
+          "hecho"
         ],
         "n_notas": 1,
         "confianza": "media"

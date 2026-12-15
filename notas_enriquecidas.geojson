@@ -12901,6 +12901,120 @@
         "lat": null,
         "lon": null
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.95575,
+          -34.8848
+        ]
+      },
+      "properties": {
+        "id": "138946",
+        "url": "https://www.0221.com.ar/policiales/video-robaron-una-escuela-ensenada-salieron-el-techo-y-los-siguieron-las-camaras-detenerlos-n138946",
+        "fecha_pub": "2026-12-14 09:45",
+        "fecha_hecho": "2026-12-12 09:00",
+        "fecha_hecho_es_publicacion": false,
+        "tipo_nota": "hecho",
+        "categoria": "robo",
+        "gravedad": "hurto",
+        "lugar_texto": "123 y 530",
+        "precision": "esquina",
+        "lat": -34.8848,
+        "lon": -57.95575
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.1033,
+          -34.97943
+        ]
+      },
+      "properties": {
+        "id": "138952",
+        "url": "https://www.0221.com.ar/la-plata/edelap-anuncio-cortes-luz-dos-zonas-la-plata-y-ensenada-obras-la-red-n138952",
+        "fecha_pub": "2026-12-14 10:31",
+        "fecha_hecho": "2026-12-14 09:00",
+        "fecha_hecho_es_publicacion": false,
+        "tipo_nota": "anuncio",
+        "categoria": "corte_luz",
+        "gravedad": "amplio",
+        "lugar_texto": "509 y 212",
+        "precision": "esquina",
+        "lat": -34.97943,
+        "lon": -58.1033
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.93922,
+          -34.9244
+        ]
+      },
+      "properties": {
+        "id": "138953",
+        "url": "https://www.0221.com.ar/policiales/le-quebraron-el-maxilar-un-vecino-la-plata-medio-un-feroz-robo-n138953",
+        "fecha_pub": "2026-12-14 11:19",
+        "fecha_hecho": "2026-12-13 11:00",
+        "fecha_hecho_es_publicacion": false,
+        "tipo_nota": "hecho",
+        "categoria": "robo",
+        "gravedad": "hurto",
+        "lugar_texto": "8 y 63",
+        "precision": "esquina",
+        "lat": -34.9244,
+        "lon": -57.93922
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.0062,
+          -34.91945
+        ]
+      },
+      "properties": {
+        "id": "138957",
+        "url": "https://www.0221.com.ar/policiales/balearon-un-repartidor-san-carlos-pero-todavia-se-investiga-que-fue-lo-que-paso-n138957",
+        "fecha_pub": "2026-12-14 12:42",
+        "fecha_hecho": "2026-12-20 12:00",
+        "fecha_hecho_es_publicacion": false,
+        "tipo_nota": "hecho",
+        "categoria": "homicidio_balacera",
+        "gravedad": "fatal",
+        "lugar_texto": "134 y 524",
+        "precision": "esquina",
+        "lat": -34.91945,
+        "lon": -58.0062
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "138984",
+        "url": "https://www.0221.com.ar/la-plata/edelap-anuncio-tareas-mantenimiento-y-podria-haber-cortes-luz-distintas-zonas-la-plata-n138984",
+        "fecha_pub": "2026-12-14 18:40",
+        "fecha_hecho": "2026-12-15 18:00",
+        "fecha_hecho_es_publicacion": false,
+        "tipo_nota": "anuncio",
+        "categoria": "corte_luz",
+        "gravedad": "puntual",
+        "lugar_texto": "Casco urbano",
+        "precision": "barrio",
+        "lat": null,
+        "lon": null
+      }
     }
   ]
 }
