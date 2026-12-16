@@ -13159,6 +13159,102 @@
         "lat": null,
         "lon": null
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "139019",
+        "url": "https://www.0221.com.ar/la-plata/la-banda-del-79-quedo-un-paso-del-juicio-oral-la-plata-una-seguidilla-entraderas-n139019",
+        "fecha_pub": "2026-12-16 07:16",
+        "fecha_hecho": "2026-12-16 07:16",
+        "fecha_hecho_es_publicacion": true,
+        "tipo_nota": "seguimiento_judicial",
+        "categoria": "robo",
+        "gravedad": "arma_o_entradera",
+        "lugar_texto": "Casco urbano",
+        "precision": "barrio",
+        "lat": null,
+        "lon": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.95365,
+          -34.90177
+        ]
+      },
+      "properties": {
+        "id": "139072",
+        "url": "https://www.0221.com.ar/la-plata/se-rompio-un-cano-agua-la-plata-provoco-un-enorme-pozo-y-ya-causo-al-menos-seis-accidentes-transito-n139072",
+        "fecha_pub": "2026-12-16 11:44",
+        "fecha_hecho": "2026-12-15 11:00",
+        "fecha_hecho_es_publicacion": false,
+        "tipo_nota": "hecho",
+        "categoria": "accidente_vial",
+        "gravedad": "danos",
+        "lugar_texto": "1 y 40",
+        "precision": "esquina",
+        "lat": -34.90177,
+        "lon": -57.95365
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "139078",
+        "url": "https://www.0221.com.ar/policiales/la-banda-del-79-va-juicio-la-plata-entraderas-cometidas-gonnet-city-bell-y-el-casco-urbano-n139078",
+        "fecha_pub": "2026-12-16 13:28",
+        "fecha_hecho": "2026-12-16 13:28",
+        "fecha_hecho_es_publicacion": true,
+        "tipo_nota": "seguimiento_judicial",
+        "categoria": "robo",
+        "gravedad": "arma_o_entradera",
+        "lugar_texto": "Gonnet",
+        "precision": "localidad",
+        "lat": null,
+        "lon": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "139068",
+        "url": "https://www.0221.com.ar/policiales/delincuentes-envenenaron-cuatro-mascotas-una-casa-la-plata-y-dos-ellas-murieron-n139068",
+        "fecha_pub": "2026-12-16 13:43",
+        "fecha_hecho": "2026-12-16 13:43",
+        "fecha_hecho_es_publicacion": true,
+        "tipo_nota": "hecho",
+        "categoria": "robo",
+        "gravedad": "fatal",
+        "lugar_texto": "90 y 238",
+        "precision": "esquina",
+        "lat": null,
+        "lon": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "139089",
+        "url": "https://www.0221.com.ar/policiales/liberaron-al-acusado-la-muerte-un-joven-tolosa-un-intento-robo-n139089",
+        "fecha_pub": "2026-12-16 15:43",
+        "fecha_hecho": "2026-12-16 15:43",
+        "fecha_hecho_es_publicacion": true,
+        "tipo_nota": "hecho",
+        "categoria": "robo",
+        "gravedad": "fatal",
+        "lugar_texto": "Tolosa",
+        "precision": "localidad",
+        "lat": null,
+        "lon": null
+      }
     }
   ]
 }
