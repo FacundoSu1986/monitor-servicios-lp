@@ -17171,6 +17171,33 @@
     },
     {
       "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id_evento": "e138991",
+        "categoria": "robo",
+        "gravedad": "motochorro",
+        "fecha_hecho": "2026-12-13 20:00",
+        "lugar_texto": "Ruta 215",
+        "precision": "cuadra",
+        "lat": null,
+        "lon": null,
+        "lat_aprox": null,
+        "lon_aprox": null,
+        "urls": [
+          "https://www.0221.com.ar/policiales/video-un-joven-ahuyento-dos-motochorros-un-acceso-la-plata-y-evito-que-le-robaran-una-joven-n138991"
+        ],
+        "ids_notas": [
+          "138991"
+        ],
+        "tipos_nota": [
+          "hecho"
+        ],
+        "n_notas": 1,
+        "confianza": "media"
+      }
+    },
+    {
+      "type": "Feature",
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -17197,6 +17224,120 @@
         ],
         "tipos_nota": [
           "anuncio"
+        ],
+        "n_notas": 1,
+        "confianza": "media"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id_evento": "e139031",
+        "categoria": "accidente_vial",
+        "gravedad": "heridos",
+        "fecha_hecho": "2026-12-14 22:00",
+        "lugar_texto": "Ruta 118 km 136",
+        "precision": "cuadra",
+        "lat": null,
+        "lon": null,
+        "lat_aprox": null,
+        "lon_aprox": null,
+        "urls": [
+          "https://www.0221.com.ar/la-plata/un-reconocido-meteorologo-que-trabaja-la-plata-sufrio-un-brutal-accidente-vial-sobrevivi-milagro-n139031"
+        ],
+        "ids_notas": [
+          "139031"
+        ],
+        "tipos_nota": [
+          "hecho"
+        ],
+        "n_notas": 1,
+        "confianza": "media"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id_evento": "e138997",
+        "categoria": "robo",
+        "gravedad": "arma_o_entradera",
+        "fecha_hecho": "2026-12-15 03:00",
+        "lugar_texto": "Ruta 36",
+        "precision": "cuadra",
+        "lat": null,
+        "lon": null,
+        "lat_aprox": null,
+        "lon_aprox": null,
+        "urls": [
+          "https://www.0221.com.ar/policiales/golpe-comando-un-barrio-cerrado-la-plata-ladrones-redujeron-al-sereno-y-le-robaron-un-hombre-n138997"
+        ],
+        "ids_notas": [
+          "138997"
+        ],
+        "tipos_nota": [
+          "hecho"
+        ],
+        "n_notas": 1,
+        "confianza": "media"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id_evento": "e139001",
+        "categoria": "incendio",
+        "gravedad": "alta",
+        "fecha_hecho": "2026-12-15 03:00",
+        "lugar_texto": "Villa Elisa",
+        "precision": "localidad",
+        "lat": null,
+        "lon": null,
+        "lat_aprox": -34.853,
+        "lon_aprox": -58.079,
+        "urls": [
+          "https://www.0221.com.ar/policiales/un-incendio-una-las-torres-villa-elisa-genero-momentos-tension-esta-madrugada-n139001"
+        ],
+        "ids_notas": [
+          "139001"
+        ],
+        "tipos_nota": [
+          "hecho"
+        ],
+        "n_notas": 1,
+        "confianza": "baja"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.98872,
+          -34.89601
+        ]
+      },
+      "properties": {
+        "id_evento": "e139021",
+        "categoria": "accidente_vial",
+        "gravedad": "fatal",
+        "fecha_hecho": "2026-12-15 13:00",
+        "lugar_texto": "13 y 520",
+        "precision": "esquina",
+        "lat": -34.89601,
+        "lon": -57.98872,
+        "lat_aprox": null,
+        "lon_aprox": null,
+        "urls": [
+          "https://www.0221.com.ar/policiales/una-mujer-murio-la-plata-al-ser-atropellada-un-camion-n139021"
+        ],
+        "ids_notas": [
+          "139021"
+        ],
+        "tipos_nota": [
+          "hecho"
         ],
         "n_notas": 1,
         "confianza": "media"
@@ -17254,6 +17395,72 @@
         ],
         "ids_notas": [
           "138957"
+        ],
+        "tipos_nota": [
+          "hecho"
+        ],
+        "n_notas": 1,
+        "confianza": "media"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.008,
+          -34.889285
+        ]
+      },
+      "properties": {
+        "id_evento": "e138980",
+        "categoria": "robo",
+        "gravedad": "motochorro",
+        "fecha_hecho": "2026-12-20 18:00",
+        "lugar_texto": "507 entre 17 y 18",
+        "precision": "cuadra",
+        "lat": -34.889285,
+        "lon": -58.008,
+        "lat_aprox": null,
+        "lon_aprox": null,
+        "urls": [
+          "https://www.0221.com.ar/policiales/video-motochorros-asaltaron-un-adolescente-gonnet-y-le-robaron-la-bicicleta-y-el-celular-segundos-n138980"
+        ],
+        "ids_notas": [
+          "138980"
+        ],
+        "tipos_nota": [
+          "hecho"
+        ],
+        "n_notas": 1,
+        "confianza": "media"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.04411,
+          -34.97462
+        ]
+      },
+      "properties": {
+        "id_evento": "e138982",
+        "categoria": "robo",
+        "gravedad": "hurto",
+        "fecha_hecho": "2026-12-20 18:00",
+        "lugar_texto": "35 y 183",
+        "precision": "esquina",
+        "lat": -34.97462,
+        "lon": -58.04411,
+        "lat_aprox": null,
+        "lon_aprox": null,
+        "urls": [
+          "https://www.0221.com.ar/la-plata/robaron-una-iglesia-la-plata-y-se-llevaron-equipos-sonido-muebles-y-electrodomesticos-n138982"
+        ],
+        "ids_notas": [
+          "138982"
         ],
         "tipos_nota": [
           "hecho"
