@@ -13255,6 +13255,30 @@
         "lat": null,
         "lon": null
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.99931,
+          -34.89833
+        ]
+      },
+      "properties": {
+        "id": "139092",
+        "url": "https://www.0221.com.ar/policiales/un-choque-un-auto-y-una-moto-gonnet-termino-un-hombre-hospitalizado-n139092",
+        "fecha_pub": "2026-12-16 16:34",
+        "fecha_hecho": "2026-12-16 16:00",
+        "fecha_hecho_es_publicacion": false,
+        "tipo_nota": "hecho",
+        "categoria": "accidente_vial",
+        "gravedad": "heridos",
+        "lugar_texto": "19 y 516",
+        "precision": "esquina",
+        "lat": -34.89833,
+        "lon": -57.99931
+      }
     }
   ]
 }
