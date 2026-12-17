@@ -13279,6 +13279,90 @@
         "lat": -34.89833,
         "lon": -57.99931
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "139125",
+        "url": "https://www.0221.com.ar/la-plata/tragedia-vial-camino-general-belgrano-un-motociclista-choco-un-camion-y-murio-n139125",
+        "fecha_pub": "2026-12-17 08:45",
+        "fecha_hecho": "2026-12-17 08:00",
+        "fecha_hecho_es_publicacion": false,
+        "tipo_nota": "hecho",
+        "categoria": "accidente_vial",
+        "gravedad": "fatal",
+        "lugar_texto": "Camino General Belgrano",
+        "precision": "cuadra",
+        "lat": null,
+        "lon": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.88302,
+          -34.93993
+        ]
+      },
+      "properties": {
+        "id": "139119",
+        "url": "https://www.0221.com.ar/policiales/tiene-19-anos-dos-motochorros-le-dispararon-robarle-la-moto-y-termino-internado-n139119",
+        "fecha_pub": "2026-12-17 09:13",
+        "fecha_hecho": "2026-12-14 09:00",
+        "fecha_hecho_es_publicacion": false,
+        "tipo_nota": "hecho",
+        "categoria": "robo",
+        "gravedad": "arma_o_entradera",
+        "lugar_texto": "122 y 604",
+        "precision": "esquina",
+        "lat": -34.93993,
+        "lon": -57.88302
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.902545,
+          -34.942105
+        ]
+      },
+      "properties": {
+        "id": "139120",
+        "url": "https://www.0221.com.ar/policiales/conmocion-villa-elvira-una-vieja-disputa-vecinal-termino-disparos-y-un-joven-herido-n139120",
+        "fecha_pub": "2026-12-17 09:47",
+        "fecha_hecho": "2026-12-17 09:47",
+        "fecha_hecho_es_publicacion": true,
+        "tipo_nota": "hecho",
+        "categoria": "homicidio_balacera",
+        "gravedad": "fatal",
+        "lugar_texto": "3 entre 93 y 94",
+        "precision": "cuadra",
+        "lat": -34.942105,
+        "lon": -57.902545
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "139139",
+        "url": "https://www.0221.com.ar/la-plata/identificaron-la-motociclista-que-murio-la-plata-chocar-un-camion-n139139",
+        "fecha_pub": "2026-12-17 11:14",
+        "fecha_hecho": "2026-12-17 11:00",
+        "fecha_hecho_es_publicacion": false,
+        "tipo_nota": "hecho",
+        "categoria": "homicidio_balacera",
+        "gravedad": "fatal",
+        "lugar_texto": "Camino General Belgrano",
+        "precision": "cuadra",
+        "lat": null,
+        "lon": null
+      }
     }
   ]
 }
