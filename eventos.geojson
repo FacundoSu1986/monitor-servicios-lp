@@ -17666,6 +17666,33 @@
     },
     {
       "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id_evento": "e139175",
+        "categoria": "corte_agua",
+        "gravedad": "puntual",
+        "fecha_hecho": "2026-12-17 20:32",
+        "lugar_texto": "",
+        "precision": "sin_lugar",
+        "lat": null,
+        "lon": null,
+        "lat_aprox": null,
+        "lon_aprox": null,
+        "urls": [
+          "https://www.0221.com.ar/la-plata/vecinos-parque-saavedra-denuncian-que-reciben-agua-marron-y-reclaman-soluciones-urgentes-absa-n139175"
+        ],
+        "ids_notas": [
+          "139175"
+        ],
+        "tipos_nota": [
+          "hecho"
+        ],
+        "n_notas": 1,
+        "confianza": "baja"
+      }
+    },
+    {
+      "type": "Feature",
       "geometry": {
         "type": "Point",
         "coordinates": [
