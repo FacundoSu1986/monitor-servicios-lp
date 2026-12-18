@@ -13381,6 +13381,54 @@
         "lat": null,
         "lon": null
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.93688,
+          -34.94304
+        ]
+      },
+      "properties": {
+        "id": "139141",
+        "url": "https://www.0221.com.ar/policiales/recorria-latinoamerica-moto-que-se-la-robaron-la-plata-y-ahora-ofrece-recompensa-recuperarla-n139141",
+        "fecha_pub": "2026-12-18 07:29",
+        "fecha_hecho": "2026-12-18 03:00",
+        "fecha_hecho_es_publicacion": false,
+        "tipo_nota": "hecho",
+        "categoria": "robo",
+        "gravedad": "hurto",
+        "lugar_texto": "74 entre 18 y 59",
+        "precision": "cuadra",
+        "lat": -34.94304,
+        "lon": -57.93688
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.95628,
+          -34.92694
+        ]
+      },
+      "properties": {
+        "id": "139188",
+        "url": "https://www.0221.com.ar/policiales/video-un-camion-choco-cuatro-autos-estacionados-la-plata-y-se-fugo-n139188",
+        "fecha_pub": "2026-12-18 11:05",
+        "fecha_hecho": "2026-12-14 11:00",
+        "fecha_hecho_es_publicacion": false,
+        "tipo_nota": "hecho",
+        "categoria": "accidente_vial",
+        "gravedad": "danos",
+        "lugar_texto": "17 entre 55 y 56",
+        "precision": "cuadra",
+        "lat": -34.92694,
+        "lon": -57.95628
+      }
     }
   ]
 }
