@@ -17857,6 +17857,66 @@
     },
     {
       "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.950452,
+          -34.889808
+        ]
+      },
+      "properties": {
+        "id_evento": "e139247",
+        "categoria": "robo",
+        "gravedad": "hurto",
+        "fecha_hecho": "2026-12-18 17:00",
+        "lugar_texto": "122 entre 35 y 35 bis",
+        "precision": "cuadra",
+        "lat": -34.889808,
+        "lon": -57.950452,
+        "lat_aprox": null,
+        "lon_aprox": null,
+        "urls": [
+          "https://www.0221.com.ar/policiales/video-robaron-una-moto-la-puerta-una-carniceria-la-plata-y-denuncian-que-son-delincuentes-conocidos-n139247"
+        ],
+        "ids_notas": [
+          "139247"
+        ],
+        "tipos_nota": [
+          "hecho"
+        ],
+        "n_notas": 1,
+        "confianza": "media"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id_evento": "e139254",
+        "categoria": "accidente_vial",
+        "gravedad": "fatal",
+        "fecha_hecho": "2026-12-18 22:00",
+        "lugar_texto": "Punta Lara",
+        "precision": "localidad",
+        "lat": null,
+        "lon": null,
+        "lat_aprox": -34.812,
+        "lon_aprox": -57.99,
+        "urls": [
+          "https://www.0221.com.ar/ensenada/murio-otra-victima-del-choque-el-que-fallecio-un-bebe-punta-lara-y-agravaron-la-imputacion-n139254"
+        ],
+        "ids_notas": [
+          "139254"
+        ],
+        "tipos_nota": [
+          "seguimiento_judicial"
+        ],
+        "n_notas": 1,
+        "confianza": "baja"
+      }
+    },
+    {
+      "type": "Feature",
       "geometry": null,
       "properties": {
         "id_evento": "e139004",
@@ -17880,6 +17940,33 @@
         ],
         "n_notas": 1,
         "confianza": "media"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id_evento": "e139251",
+        "categoria": "robo",
+        "gravedad": "hurto",
+        "fecha_hecho": "2026-12-19 17:37",
+        "lugar_texto": "",
+        "precision": "sin_lugar",
+        "lat": null,
+        "lon": null,
+        "lat_aprox": null,
+        "lon_aprox": null,
+        "urls": [
+          "https://www.0221.com.ar/policiales/se-hicieron-pasar-personal-ioma-y-estafaron-una-jubilada-la-plata-una-falsa-promocion-n139251"
+        ],
+        "ids_notas": [
+          "139251"
+        ],
+        "tipos_nota": [
+          "anuncio"
+        ],
+        "n_notas": 1,
+        "confianza": "baja"
       }
     },
     {

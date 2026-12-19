@@ -13555,6 +13555,66 @@
         "lat": -34.94061,
         "lon": -57.96536
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.950452,
+          -34.889808
+        ]
+      },
+      "properties": {
+        "id": "139247",
+        "url": "https://www.0221.com.ar/policiales/video-robaron-una-moto-la-puerta-una-carniceria-la-plata-y-denuncian-que-son-delincuentes-conocidos-n139247",
+        "fecha_pub": "2026-12-19 17:28",
+        "fecha_hecho": "2026-12-18 17:00",
+        "fecha_hecho_es_publicacion": false,
+        "tipo_nota": "hecho",
+        "categoria": "robo",
+        "gravedad": "hurto",
+        "lugar_texto": "122 entre 35 y 35 bis",
+        "precision": "cuadra",
+        "lat": -34.889808,
+        "lon": -57.950452
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "139251",
+        "url": "https://www.0221.com.ar/policiales/se-hicieron-pasar-personal-ioma-y-estafaron-una-jubilada-la-plata-una-falsa-promocion-n139251",
+        "fecha_pub": "2026-12-19 17:37",
+        "fecha_hecho": "2026-12-19 17:37",
+        "fecha_hecho_es_publicacion": true,
+        "tipo_nota": "anuncio",
+        "categoria": "robo",
+        "gravedad": "hurto",
+        "lugar_texto": "",
+        "precision": "sin_lugar",
+        "lat": null,
+        "lon": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "139254",
+        "url": "https://www.0221.com.ar/ensenada/murio-otra-victima-del-choque-el-que-fallecio-un-bebe-punta-lara-y-agravaron-la-imputacion-n139254",
+        "fecha_pub": "2026-12-19 18:50",
+        "fecha_hecho": "2026-12-18 22:00",
+        "fecha_hecho_es_publicacion": false,
+        "tipo_nota": "seguimiento_judicial",
+        "categoria": "accidente_vial",
+        "gravedad": "fatal",
+        "lugar_texto": "Punta Lara",
+        "precision": "localidad",
+        "lat": null,
+        "lon": null
+      }
     }
   ]
 }
