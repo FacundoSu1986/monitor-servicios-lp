@@ -13429,6 +13429,48 @@
         "lat": -34.92694,
         "lon": -57.95628
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.018975,
+          -34.949955
+        ]
+      },
+      "properties": {
+        "id": "139185",
+        "url": "https://www.0221.com.ar/policiales/tras-una-pelea-vecinas-balearon-una-casa-la-plata-mientras-la-familia-dormia-n139185",
+        "fecha_pub": "2026-12-18 13:11",
+        "fecha_hecho": "2026-12-16 13:00",
+        "fecha_hecho_es_publicacion": false,
+        "tipo_nota": "hecho",
+        "categoria": "homicidio_balacera",
+        "gravedad": "fatal",
+        "lugar_texto": "34 entre 157 y 158",
+        "precision": "cuadra",
+        "lat": -34.949955,
+        "lon": -58.018975
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "139184",
+        "url": "https://www.0221.com.ar/policiales/detuvieron-una-mujer-un-violento-robo-tolosa-es-acusada-haber-recibido-una-transferencia-n139184",
+        "fecha_pub": "2026-12-18 14:11",
+        "fecha_hecho": "2026-12-14 14:00",
+        "fecha_hecho_es_publicacion": false,
+        "tipo_nota": "hecho",
+        "categoria": "robo",
+        "gravedad": "arma_o_entradera",
+        "lugar_texto": "Tolosa",
+        "precision": "localidad",
+        "lat": null,
+        "lon": null
+      }
     }
   ]
 }
