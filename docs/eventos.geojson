@@ -17685,16 +17685,19 @@
         "lat_aprox": null,
         "lon_aprox": null,
         "urls": [
-          "https://www.0221.com.ar/la-plata/tragedia-vial-camino-general-belgrano-un-motociclista-choco-un-camion-y-murio-n139125"
+          "https://www.0221.com.ar/la-plata/tragedia-vial-camino-general-belgrano-un-motociclista-choco-un-camion-y-murio-n139125",
+          "https://www.0221.com.ar/la-plata/un-camion-patente-engancho-los-cables-la-plata-corto-uno-y-dejo-un-poste-luz-punto-caer-n139223"
         ],
         "ids_notas": [
-          "139125"
+          "139125",
+          "139223"
         ],
         "tipos_nota": [
-          "hecho"
+          "hecho",
+          "opinion_politica"
         ],
-        "n_notas": 1,
-        "confianza": "media"
+        "n_notas": 2,
+        "confianza": "alta"
       }
     },
     {
@@ -17805,10 +17808,72 @@
         "lat_aprox": null,
         "lon_aprox": null,
         "urls": [
-          "https://www.0221.com.ar/policiales/recorria-latinoamerica-moto-que-se-la-robaron-la-plata-y-ahora-ofrece-recompensa-recuperarla-n139141"
+          "https://www.0221.com.ar/policiales/recorria-latinoamerica-moto-que-se-la-robaron-la-plata-y-ahora-ofrece-recompensa-recuperarla-n139141",
+          "https://www.0221.com.ar/policiales/video-una-camara-la-plata-grabo-el-robo-la-moto-del-viajero-colombiano-que-quedo-varado-la-ciudad-n139230"
         ],
         "ids_notas": [
-          "139141"
+          "139141",
+          "139230"
+        ],
+        "tipos_nota": [
+          "hecho"
+        ],
+        "n_notas": 2,
+        "confianza": "alta"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.96536,
+          -34.94061
+        ]
+      },
+      "properties": {
+        "id_evento": "e139237",
+        "categoria": "homicidio_balacera",
+        "gravedad": "fatal",
+        "fecha_hecho": "2026-12-18 11:00",
+        "lugar_texto": "59 y 29",
+        "precision": "esquina",
+        "lat": -34.94061,
+        "lon": -57.96536,
+        "lat_aprox": null,
+        "lon_aprox": null,
+        "urls": [
+          "https://www.0221.com.ar/policiales/video-balearon-la-plata-un-repartidor-cuando-intentaron-robarle-la-moto-n139237"
+        ],
+        "ids_notas": [
+          "139237"
+        ],
+        "tipos_nota": [
+          "hecho"
+        ],
+        "n_notas": 1,
+        "confianza": "media"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id_evento": "e139004",
+        "categoria": "corte_calle_piquete",
+        "gravedad": "amplio",
+        "fecha_hecho": "2026-12-19 09:54",
+        "lugar_texto": "Avenida 7",
+        "precision": "cuadra",
+        "lat": null,
+        "lon": null,
+        "lat_aprox": null,
+        "lon_aprox": null,
+        "urls": [
+          "https://www.0221.com.ar/el-recuerdo-un-camarografo-la-plata-herido-la-legislatura-el-estallido-2001-n139004"
+        ],
+        "ids_notas": [
+          "139004"
         ],
         "tipos_nota": [
           "hecho"
