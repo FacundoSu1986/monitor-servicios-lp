@@ -17974,6 +17974,39 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -58.19318,
+          -34.800175
+        ]
+      },
+      "properties": {
+        "id_evento": "e139264",
+        "categoria": "accidente_vial",
+        "gravedad": "danos",
+        "fecha_hecho": "2026-12-20 11:00",
+        "lugar_texto": "44 y 131",
+        "precision": "esquina",
+        "lat": -34.800175,
+        "lon": -58.19318,
+        "lat_aprox": null,
+        "lon_aprox": null,
+        "urls": [
+          "https://www.0221.com.ar/la-plata/susto-el-cruce-dos-transitadas-avenidas-la-plata-un-choque-cadena-n139264"
+        ],
+        "ids_notas": [
+          "139264"
+        ],
+        "tipos_nota": [
+          "hecho"
+        ],
+        "n_notas": 1,
+        "confianza": "media"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -58.0062,
           -34.91945
         ]
