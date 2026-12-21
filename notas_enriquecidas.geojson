@@ -13639,6 +13639,66 @@
         "lat": -34.800175,
         "lon": -58.19318
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "139277",
+        "url": "https://www.0221.com.ar/ensenada/un-choque-diagonal-74-camino-punta-lara-dejo-heridos-y-uno-los-vehiculos-termino-los-pastizales-n139277",
+        "fecha_pub": "2026-12-20 16:11",
+        "fecha_hecho": "2026-12-20 16:00",
+        "fecha_hecho_es_publicacion": false,
+        "tipo_nota": "hecho",
+        "categoria": "accidente_vial",
+        "gravedad": "heridos",
+        "lugar_texto": "Diagonal 74",
+        "precision": "cuadra",
+        "lat": null,
+        "lon": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.959455,
+          -34.963625
+        ]
+      },
+      "properties": {
+        "id": "139279",
+        "url": "https://www.0221.com.ar/policiales/robaron-un-auto-frente-una-casa-los-hornos-lo-encontraron-diez-cuadras-y-detuvieron-dos-personas-n139279",
+        "fecha_pub": "2026-12-20 17:48",
+        "fecha_hecho": "2026-12-19 17:00",
+        "fecha_hecho_es_publicacion": false,
+        "tipo_nota": "hecho",
+        "categoria": "robo",
+        "gravedad": "hurto",
+        "lugar_texto": "74 entre 139 y 140",
+        "precision": "cuadra",
+        "lat": -34.963625,
+        "lon": -57.959455
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "139283",
+        "url": "https://www.0221.com.ar/la-plata/lanzan-un-alerta-amarillo-tormentas-fuertes-la-plata-la-noche-del-lunes-n139283",
+        "fecha_pub": "2026-12-20 18:29",
+        "fecha_hecho": "2026-12-19 22:00",
+        "fecha_hecho_es_publicacion": false,
+        "tipo_nota": "hecho",
+        "categoria": "temporal_inundacion",
+        "gravedad": "baja",
+        "lugar_texto": "21 y 29",
+        "precision": "esquina",
+        "lat": null,
+        "lon": null
+      }
     }
   ]
 }

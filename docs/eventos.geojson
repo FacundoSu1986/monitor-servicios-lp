@@ -17944,6 +17944,39 @@
     },
     {
       "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.959455,
+          -34.963625
+        ]
+      },
+      "properties": {
+        "id_evento": "e139279",
+        "categoria": "robo",
+        "gravedad": "hurto",
+        "fecha_hecho": "2026-12-19 17:00",
+        "lugar_texto": "74 entre 139 y 140",
+        "precision": "cuadra",
+        "lat": -34.963625,
+        "lon": -57.959455,
+        "lat_aprox": null,
+        "lon_aprox": null,
+        "urls": [
+          "https://www.0221.com.ar/policiales/robaron-un-auto-frente-una-casa-los-hornos-lo-encontraron-diez-cuadras-y-detuvieron-dos-personas-n139279"
+        ],
+        "ids_notas": [
+          "139279"
+        ],
+        "tipos_nota": [
+          "hecho"
+        ],
+        "n_notas": 1,
+        "confianza": "media"
+      }
+    },
+    {
+      "type": "Feature",
       "geometry": null,
       "properties": {
         "id_evento": "e139251",
@@ -17967,6 +18000,33 @@
         ],
         "n_notas": 1,
         "confianza": "baja"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id_evento": "e139283",
+        "categoria": "temporal_inundacion",
+        "gravedad": "baja",
+        "fecha_hecho": "2026-12-19 22:00",
+        "lugar_texto": "21 y 29",
+        "precision": "esquina",
+        "lat": null,
+        "lon": null,
+        "lat_aprox": null,
+        "lon_aprox": null,
+        "urls": [
+          "https://www.0221.com.ar/la-plata/lanzan-un-alerta-amarillo-tormentas-fuertes-la-plata-la-noche-del-lunes-n139283"
+        ],
+        "ids_notas": [
+          "139283"
+        ],
+        "tipos_nota": [
+          "hecho"
+        ],
+        "n_notas": 1,
+        "confianza": "media"
       }
     },
     {
@@ -18027,6 +18087,33 @@
         ],
         "ids_notas": [
           "138957"
+        ],
+        "tipos_nota": [
+          "hecho"
+        ],
+        "n_notas": 1,
+        "confianza": "media"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id_evento": "e139277",
+        "categoria": "accidente_vial",
+        "gravedad": "heridos",
+        "fecha_hecho": "2026-12-20 16:00",
+        "lugar_texto": "Diagonal 74",
+        "precision": "cuadra",
+        "lat": null,
+        "lon": null,
+        "lat_aprox": null,
+        "lon_aprox": null,
+        "urls": [
+          "https://www.0221.com.ar/ensenada/un-choque-diagonal-74-camino-punta-lara-dejo-heridos-y-uno-los-vehiculos-termino-los-pastizales-n139277"
+        ],
+        "ids_notas": [
+          "139277"
         ],
         "tipos_nota": [
           "hecho"
