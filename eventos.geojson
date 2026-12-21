@@ -18187,6 +18187,33 @@
         "n_notas": 1,
         "confianza": "media"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id_evento": "e139290",
+        "categoria": "temporal_inundacion",
+        "gravedad": "baja",
+        "fecha_hecho": "2026-12-21 08:00",
+        "lugar_texto": "40 y 70",
+        "precision": "esquina",
+        "lat": null,
+        "lon": null,
+        "lat_aprox": null,
+        "lon_aprox": null,
+        "urls": [
+          "https://www.0221.com.ar/la-plata/la-plata-empieza-la-semana-un-lunes-gris-y-alerta-amarillo-tormentas-fuertes-n139290"
+        ],
+        "ids_notas": [
+          "139290"
+        ],
+        "tipos_nota": [
+          "hecho"
+        ],
+        "n_notas": 1,
+        "confianza": "media"
+      }
     }
   ]
 }
