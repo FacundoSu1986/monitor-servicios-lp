@@ -18217,6 +18217,33 @@
     },
     {
       "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id_evento": "e139349",
+        "categoria": "robo",
+        "gravedad": "arma_o_entradera",
+        "fecha_hecho": "2026-12-22 09:00",
+        "lugar_texto": "Casco urbano",
+        "precision": "barrio",
+        "lat": null,
+        "lon": null,
+        "lat_aprox": -34.921,
+        "lon_aprox": -57.954,
+        "urls": [
+          "https://www.0221.com.ar/policiales/detuvieron-tres-sospechosos-el-violento-robo-la-plata-una-jueza-y-buscan-un-cuarto-hombre-n139349"
+        ],
+        "ids_notas": [
+          "139349"
+        ],
+        "tipos_nota": [
+          "seguimiento_judicial"
+        ],
+        "n_notas": 1,
+        "confianza": "baja"
+      }
+    },
+    {
+      "type": "Feature",
       "geometry": {
         "type": "Point",
         "coordinates": [
