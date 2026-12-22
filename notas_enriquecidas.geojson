@@ -13717,6 +13717,30 @@
         "lat": null,
         "lon": null
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.93625,
+          -34.95894
+        ]
+      },
+      "properties": {
+        "id": "139332",
+        "url": "https://www.0221.com.ar/la-plata/inseguridad-altos-san-lorenzo-vecinos-juntan-firmas-y-exigen-medidas-frenar-los-robos-n139332",
+        "fecha_pub": "2026-12-21 19:44",
+        "fecha_hecho": "2026-12-23 19:00",
+        "fecha_hecho_es_publicacion": false,
+        "tipo_nota": "hecho",
+        "categoria": "robo",
+        "gravedad": "arma_o_entradera",
+        "lugar_texto": "27 entre 83 y 84",
+        "precision": "cuadra",
+        "lat": -34.95894,
+        "lon": -57.93625
+      }
     }
   ]
 }

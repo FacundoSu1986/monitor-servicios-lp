@@ -18214,6 +18214,39 @@
         "n_notas": 1,
         "confianza": "media"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.93625,
+          -34.95894
+        ]
+      },
+      "properties": {
+        "id_evento": "e139332",
+        "categoria": "robo",
+        "gravedad": "arma_o_entradera",
+        "fecha_hecho": "2026-12-23 19:00",
+        "lugar_texto": "27 entre 83 y 84",
+        "precision": "cuadra",
+        "lat": -34.95894,
+        "lon": -57.93625,
+        "lat_aprox": null,
+        "lon_aprox": null,
+        "urls": [
+          "https://www.0221.com.ar/la-plata/inseguridad-altos-san-lorenzo-vecinos-juntan-firmas-y-exigen-medidas-frenar-los-robos-n139332"
+        ],
+        "ids_notas": [
+          "139332"
+        ],
+        "tipos_nota": [
+          "hecho"
+        ],
+        "n_notas": 1,
+        "confianza": "media"
+      }
     }
   ]
 }
