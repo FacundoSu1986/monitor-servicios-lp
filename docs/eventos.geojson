@@ -18244,6 +18244,33 @@
     },
     {
       "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id_evento": "e139409",
+        "categoria": "accidente_vial",
+        "gravedad": "danos",
+        "fecha_hecho": "2026-12-22 20:27",
+        "lugar_texto": "Ensenada",
+        "precision": "localidad",
+        "lat": null,
+        "lon": null,
+        "lat_aprox": -34.795,
+        "lon_aprox": -57.946,
+        "urls": [
+          "https://www.0221.com.ar/la-plata/un-periodista-deportivo-la-plata-sufrio-un-grave-accidente-y-necesita-ayuda-su-recuperacion-n139409"
+        ],
+        "ids_notas": [
+          "139409"
+        ],
+        "tipos_nota": [
+          "hecho"
+        ],
+        "n_notas": 1,
+        "confianza": "baja"
+      }
+    },
+    {
+      "type": "Feature",
       "geometry": {
         "type": "Point",
         "coordinates": [
