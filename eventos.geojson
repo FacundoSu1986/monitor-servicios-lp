@@ -18271,6 +18271,33 @@
     },
     {
       "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id_evento": "e139413",
+        "categoria": "incendio",
+        "gravedad": "alta",
+        "fecha_hecho": "2026-12-23 03:00",
+        "lugar_texto": "Villa Elisa",
+        "precision": "localidad",
+        "lat": null,
+        "lon": null,
+        "lat_aprox": -34.853,
+        "lon_aprox": -58.079,
+        "urls": [
+          "https://www.0221.com.ar/la-plata/murio-la-jubilada-herida-el-incendio-su-departamento-las-torres-villa-elisa-n139413"
+        ],
+        "ids_notas": [
+          "139413"
+        ],
+        "tipos_nota": [
+          "hecho"
+        ],
+        "n_notas": 1,
+        "confianza": "baja"
+      }
+    },
+    {
+      "type": "Feature",
       "geometry": {
         "type": "Point",
         "coordinates": [
