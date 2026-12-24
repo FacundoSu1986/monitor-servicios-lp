@@ -13903,6 +13903,72 @@
         "lat": null,
         "lon": null
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "139423",
+        "url": "https://www.0221.com.ar/la-plata/caso-bigotito-piden-juzgar-la-plata-los-hermanos-acusados-el-robo-un-ternero-n139423",
+        "fecha_pub": "2026-12-24 09:40",
+        "fecha_hecho": "2026-12-24 09:40",
+        "fecha_hecho_es_publicacion": true,
+        "tipo_nota": "seguimiento_judicial",
+        "categoria": "robo",
+        "gravedad": "hurto",
+        "lugar_texto": "",
+        "precision": "sin_lugar",
+        "lat": null,
+        "lon": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.985727,
+          -34.917812
+        ]
+      },
+      "properties": {
+        "id": "139473",
+        "url": "https://www.0221.com.ar/policiales/delincuentes-entraron-una-casa-la-plata-una-claraboya-ataron-la-familia-y-golpearon-un-jubilado-n139473",
+        "fecha_pub": "2026-12-24 10:13",
+        "fecha_hecho": "2026-12-24 10:13",
+        "fecha_hecho_es_publicacion": true,
+        "tipo_nota": "hecho",
+        "categoria": "robo",
+        "gravedad": "arma_o_entradera",
+        "lugar_texto": "33 entre 24 y 25",
+        "precision": "cuadra",
+        "lat": -34.917812,
+        "lon": -57.985727
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.95247,
+          -34.9162
+        ]
+      },
+      "properties": {
+        "id": "139479",
+        "url": "https://www.0221.com.ar/policiales/golpearon-al-dueno-una-carniceria-pleno-centro-la-plata-y-le-robaron-6-millones-n139479",
+        "fecha_pub": "2026-12-24 13:12",
+        "fecha_hecho": "2026-12-24 13:12",
+        "fecha_hecho_es_publicacion": true,
+        "tipo_nota": "hecho",
+        "categoria": "robo",
+        "gravedad": "motochorro",
+        "lugar_texto": "9 y 49",
+        "precision": "esquina",
+        "lat": -34.9162,
+        "lon": -57.95247
+      }
     }
   ]
 }
