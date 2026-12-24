@@ -18203,16 +18203,18 @@
         "lat_aprox": null,
         "lon_aprox": null,
         "urls": [
-          "https://www.0221.com.ar/la-plata/la-plata-empieza-la-semana-un-lunes-gris-y-alerta-amarillo-tormentas-fuertes-n139290"
+          "https://www.0221.com.ar/la-plata/la-plata-empieza-la-semana-un-lunes-gris-y-alerta-amarillo-tormentas-fuertes-n139290",
+          "https://www.0221.com.ar/la-plata/el-smn-emitio-un-alerta-amarillo-tormentas-la-plata-y-hay-preocupacion-las-lluvias-nochebuena-n139467"
         ],
         "ids_notas": [
-          "139290"
+          "139290",
+          "139467"
         ],
         "tipos_nota": [
           "hecho"
         ],
-        "n_notas": 1,
-        "confianza": "media"
+        "n_notas": 2,
+        "confianza": "alta"
       }
     },
     {
@@ -18301,6 +18303,72 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -57.983097,
+          -34.890867
+        ]
+      },
+      "properties": {
+        "id_evento": "e139452",
+        "categoria": "robo",
+        "gravedad": "hurto",
+        "fecha_hecho": "2026-12-23 03:00",
+        "lugar_texto": "520 entre 7 y 8",
+        "precision": "cuadra",
+        "lat": -34.890867,
+        "lon": -57.983097,
+        "lat_aprox": null,
+        "lon_aprox": null,
+        "urls": [
+          "https://www.0221.com.ar/policiales/robaron-dos-verdulerias-tolosa-menos-48-horas-y-crece-la-preocupacion-la-inseguridad-n139452"
+        ],
+        "ids_notas": [
+          "139452"
+        ],
+        "tipos_nota": [
+          "hecho"
+        ],
+        "n_notas": 1,
+        "confianza": "media"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.947315,
+          -34.89214
+        ]
+      },
+      "properties": {
+        "id_evento": "e139459",
+        "categoria": "robo",
+        "gravedad": "motochorro",
+        "fecha_hecho": "2026-12-23 17:00",
+        "lugar_texto": "38 y 122",
+        "precision": "esquina",
+        "lat": -34.89214,
+        "lon": -57.947315,
+        "lat_aprox": null,
+        "lon_aprox": null,
+        "urls": [
+          "https://www.0221.com.ar/policiales/tension-la-plata-un-jubilado-enfrento-tiros-los-delincuentes-que-intentaron-asaltarlo-n139459"
+        ],
+        "ids_notas": [
+          "139459"
+        ],
+        "tipos_nota": [
+          "anuncio"
+        ],
+        "n_notas": 1,
+        "confianza": "media"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -57.93625,
           -34.95894
         ]
@@ -18327,6 +18395,66 @@
         ],
         "n_notas": 1,
         "confianza": "media"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.957597,
+          -34.922605
+        ]
+      },
+      "properties": {
+        "id_evento": "e139463",
+        "categoria": "accidente_vial",
+        "gravedad": "danos",
+        "fecha_hecho": "2026-12-23 19:00",
+        "lugar_texto": "15 entre 50 y 51",
+        "precision": "cuadra",
+        "lat": -34.922605,
+        "lon": -57.957597,
+        "lat_aprox": null,
+        "lon_aprox": null,
+        "urls": [
+          "https://www.0221.com.ar/la-plata/video-un-micro-dano-un-auto-estacionado-la-plata-y-el-chofer-siguio-su-recorrido-parar-n139463"
+        ],
+        "ids_notas": [
+          "139463"
+        ],
+        "tipos_nota": [
+          "hecho"
+        ],
+        "n_notas": 1,
+        "confianza": "media"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id_evento": "e139470",
+        "categoria": "robo",
+        "gravedad": "hurto",
+        "fecha_hecho": "2026-12-27 03:00",
+        "lugar_texto": "Ensenada",
+        "precision": "localidad",
+        "lat": null,
+        "lon": null,
+        "lat_aprox": -34.795,
+        "lon_aprox": -57.946,
+        "urls": [
+          "https://www.0221.com.ar/policiales/video-un-adolescente-ataco-otro-ensenada-le-robo-el-celular-y-le-fracturo-el-craneo-n139470"
+        ],
+        "ids_notas": [
+          "139470"
+        ],
+        "tipos_nota": [
+          "hecho"
+        ],
+        "n_notas": 1,
+        "confianza": "baja"
       }
     }
   ]

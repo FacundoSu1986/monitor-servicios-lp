@@ -13795,6 +13795,114 @@
         "lat": null,
         "lon": null
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.947315,
+          -34.89214
+        ]
+      },
+      "properties": {
+        "id": "139459",
+        "url": "https://www.0221.com.ar/policiales/tension-la-plata-un-jubilado-enfrento-tiros-los-delincuentes-que-intentaron-asaltarlo-n139459",
+        "fecha_pub": "2026-12-23 17:15",
+        "fecha_hecho": "2026-12-23 17:00",
+        "fecha_hecho_es_publicacion": false,
+        "tipo_nota": "anuncio",
+        "categoria": "robo",
+        "gravedad": "motochorro",
+        "lugar_texto": "38 y 122",
+        "precision": "esquina",
+        "lat": -34.89214,
+        "lon": -57.947315
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.957597,
+          -34.922605
+        ]
+      },
+      "properties": {
+        "id": "139463",
+        "url": "https://www.0221.com.ar/la-plata/video-un-micro-dano-un-auto-estacionado-la-plata-y-el-chofer-siguio-su-recorrido-parar-n139463",
+        "fecha_pub": "2026-12-23 19:08",
+        "fecha_hecho": "2026-12-23 19:00",
+        "fecha_hecho_es_publicacion": false,
+        "tipo_nota": "hecho",
+        "categoria": "accidente_vial",
+        "gravedad": "danos",
+        "lugar_texto": "15 entre 50 y 51",
+        "precision": "cuadra",
+        "lat": -34.922605,
+        "lon": -57.957597
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.983097,
+          -34.890867
+        ]
+      },
+      "properties": {
+        "id": "139452",
+        "url": "https://www.0221.com.ar/policiales/robaron-dos-verdulerias-tolosa-menos-48-horas-y-crece-la-preocupacion-la-inseguridad-n139452",
+        "fecha_pub": "2026-12-23 19:47",
+        "fecha_hecho": "2026-12-23 03:00",
+        "fecha_hecho_es_publicacion": false,
+        "tipo_nota": "hecho",
+        "categoria": "robo",
+        "gravedad": "hurto",
+        "lugar_texto": "520 entre 7 y 8",
+        "precision": "cuadra",
+        "lat": -34.890867,
+        "lon": -57.983097
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "139467",
+        "url": "https://www.0221.com.ar/la-plata/el-smn-emitio-un-alerta-amarillo-tormentas-la-plata-y-hay-preocupacion-las-lluvias-nochebuena-n139467",
+        "fecha_pub": "2026-12-23 20:06",
+        "fecha_hecho": "2026-12-23 03:00",
+        "fecha_hecho_es_publicacion": false,
+        "tipo_nota": "hecho",
+        "categoria": "temporal_inundacion",
+        "gravedad": "baja",
+        "lugar_texto": "40 y 70",
+        "precision": "esquina",
+        "lat": null,
+        "lon": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "139470",
+        "url": "https://www.0221.com.ar/policiales/video-un-adolescente-ataco-otro-ensenada-le-robo-el-celular-y-le-fracturo-el-craneo-n139470",
+        "fecha_pub": "2026-12-23 20:43",
+        "fecha_hecho": "2026-12-27 03:00",
+        "fecha_hecho_es_publicacion": false,
+        "tipo_nota": "hecho",
+        "categoria": "robo",
+        "gravedad": "hurto",
+        "lugar_texto": "Ensenada",
+        "precision": "localidad",
+        "lat": null,
+        "lon": null
+      }
     }
   ]
 }
