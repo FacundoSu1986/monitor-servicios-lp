@@ -18432,6 +18432,39 @@
     },
     {
       "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.97267,
+          -34.9699
+        ]
+      },
+      "properties": {
+        "id_evento": "e139489",
+        "categoria": "incendio",
+        "gravedad": "alta",
+        "fecha_hecho": "2026-12-23 22:00",
+        "lugar_texto": "149 y 71",
+        "precision": "esquina",
+        "lat": -34.9699,
+        "lon": -57.97267,
+        "lat_aprox": null,
+        "lon_aprox": null,
+        "urls": [
+          "https://www.0221.com.ar/policiales/video-un-impactante-incendio-los-hornos-no-termino-tragedia-milagro-n139489"
+        ],
+        "ids_notas": [
+          "139489"
+        ],
+        "tipos_nota": [
+          "hecho"
+        ],
+        "n_notas": 1,
+        "confianza": "media"
+      }
+    },
+    {
+      "type": "Feature",
       "geometry": null,
       "properties": {
         "id_evento": "e139423",
@@ -18502,7 +18535,7 @@
       "properties": {
         "id_evento": "e139479",
         "categoria": "robo",
-        "gravedad": "motochorro",
+        "gravedad": "arma_o_entradera",
         "fecha_hecho": "2026-12-24 13:12",
         "lugar_texto": "9 y 49",
         "precision": "esquina",
@@ -18511,10 +18544,39 @@
         "lat_aprox": null,
         "lon_aprox": null,
         "urls": [
-          "https://www.0221.com.ar/policiales/golpearon-al-dueno-una-carniceria-pleno-centro-la-plata-y-le-robaron-6-millones-n139479"
+          "https://www.0221.com.ar/policiales/golpearon-al-dueno-una-carniceria-pleno-centro-la-plata-y-le-robaron-6-millones-n139479",
+          "https://www.0221.com.ar/policiales/video-los-instantes-previos-al-robo-al-carnicero-la-plata-que-termino-un-detenido-una-persecucion-n139488"
         ],
         "ids_notas": [
-          "139479"
+          "139479",
+          "139488"
+        ],
+        "tipos_nota": [
+          "hecho"
+        ],
+        "n_notas": 2,
+        "confianza": "alta"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id_evento": "e139498",
+        "categoria": "temporal_inundacion",
+        "gravedad": "baja",
+        "fecha_hecho": "2026-12-25 18:00",
+        "lugar_texto": "40 y 70",
+        "precision": "esquina",
+        "lat": null,
+        "lon": null,
+        "lat_aprox": null,
+        "lon_aprox": null,
+        "urls": [
+          "https://www.0221.com.ar/la-plata/lanzan-un-alerta-amarillo-la-plata-y-la-region-fuertes-tormentas-y-posible-caida-granizo-n139498"
+        ],
+        "ids_notas": [
+          "139498"
         ],
         "tipos_nota": [
           "hecho"

@@ -13969,6 +13969,72 @@
         "lat": -34.9162,
         "lon": -57.95247
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.95247,
+          -34.9162
+        ]
+      },
+      "properties": {
+        "id": "139488",
+        "url": "https://www.0221.com.ar/policiales/video-los-instantes-previos-al-robo-al-carnicero-la-plata-que-termino-un-detenido-una-persecucion-n139488",
+        "fecha_pub": "2026-12-24 15:02",
+        "fecha_hecho": "2026-12-24 15:02",
+        "fecha_hecho_es_publicacion": true,
+        "tipo_nota": "hecho",
+        "categoria": "robo",
+        "gravedad": "arma_o_entradera",
+        "lugar_texto": "9 y 49",
+        "precision": "esquina",
+        "lat": -34.9162,
+        "lon": -57.95247
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.97267,
+          -34.9699
+        ]
+      },
+      "properties": {
+        "id": "139489",
+        "url": "https://www.0221.com.ar/policiales/video-un-impactante-incendio-los-hornos-no-termino-tragedia-milagro-n139489",
+        "fecha_pub": "2026-12-24 15:53",
+        "fecha_hecho": "2026-12-23 22:00",
+        "fecha_hecho_es_publicacion": false,
+        "tipo_nota": "hecho",
+        "categoria": "incendio",
+        "gravedad": "alta",
+        "lugar_texto": "149 y 71",
+        "precision": "esquina",
+        "lat": -34.9699,
+        "lon": -57.97267
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "139498",
+        "url": "https://www.0221.com.ar/la-plata/lanzan-un-alerta-amarillo-la-plata-y-la-region-fuertes-tormentas-y-posible-caida-granizo-n139498",
+        "fecha_pub": "2026-12-24 18:44",
+        "fecha_hecho": "2026-12-25 18:00",
+        "fecha_hecho_es_publicacion": false,
+        "tipo_nota": "hecho",
+        "categoria": "temporal_inundacion",
+        "gravedad": "baja",
+        "lugar_texto": "40 y 70",
+        "precision": "esquina",
+        "lat": null,
+        "lon": null
+      }
     }
   ]
 }
