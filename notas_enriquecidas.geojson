@@ -14035,6 +14035,96 @@
         "lat": null,
         "lon": null
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.93688,
+          -34.94304
+        ]
+      },
+      "properties": {
+        "id": "139485",
+        "url": "https://www.0221.com.ar/la-plata/el-colombiano-que-viaja-sudamerica-y-sufrio-la-plata-el-robo-su-moto-pide-ayuda-seguir-su-viaje-n139485",
+        "fecha_pub": "2026-12-25 08:25",
+        "fecha_hecho": "2026-12-25 03:00",
+        "fecha_hecho_es_publicacion": false,
+        "tipo_nota": "hecho",
+        "categoria": "robo",
+        "gravedad": "hurto",
+        "lugar_texto": "74 entre 18 y 59",
+        "precision": "cuadra",
+        "lat": -34.94304,
+        "lon": -57.93688
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.00842,
+          -34.93655
+        ]
+      },
+      "properties": {
+        "id": "139500",
+        "url": "https://www.0221.com.ar/la-plata/navidad-fatal-la-plata-murio-un-motociclista-un-accidente-32-y-145-n139500",
+        "fecha_pub": "2026-12-25 08:58",
+        "fecha_hecho": "2026-12-25 03:00",
+        "fecha_hecho_es_publicacion": false,
+        "tipo_nota": "hecho",
+        "categoria": "accidente_vial",
+        "gravedad": "fatal",
+        "lugar_texto": "32 y 145",
+        "precision": "esquina",
+        "lat": -34.93655,
+        "lon": -58.00842
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "139506",
+        "url": "https://www.0221.com.ar/la-plata/rige-un-nuevo-alerta-amarillo-tormentas-fuertes-y-posible-caida-granizo-la-plata-a-que-hora-llovera-n139506",
+        "fecha_pub": "2026-12-25 11:07",
+        "fecha_hecho": "2026-12-25 11:00",
+        "fecha_hecho_es_publicacion": false,
+        "tipo_nota": "hecho",
+        "categoria": "temporal_inundacion",
+        "gravedad": "baja",
+        "lugar_texto": "",
+        "precision": "sin_lugar",
+        "lat": null,
+        "lon": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.02615,
+          -34.93013
+        ]
+      },
+      "properties": {
+        "id": "139514",
+        "url": "https://www.0221.com.ar/la-plata/un-motociclista-sufrio-un-derrame-cerebral-chocar-la-plata-y-quedo-estado-critico-n139514",
+        "fecha_pub": "2026-12-25 13:07",
+        "fecha_hecho": "2026-12-25 13:00",
+        "fecha_hecho_es_publicacion": false,
+        "tipo_nota": "hecho",
+        "categoria": "accidente_vial",
+        "gravedad": "heridos",
+        "lugar_texto": "520 y 149",
+        "precision": "esquina",
+        "lat": -34.93013,
+        "lon": -58.02615
+      }
     }
   ]
 }
