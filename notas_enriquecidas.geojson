@@ -14125,6 +14125,96 @@
         "lat": -34.93013,
         "lon": -58.02615
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.008927,
+          -34.93701
+        ]
+      },
+      "properties": {
+        "id": "139519",
+        "url": "https://www.0221.com.ar/policiales/quien-era-el-motociclista-que-murio-la-plata-un-accidente-transito-navidad-n139519",
+        "fecha_pub": "2026-12-25 15:54",
+        "fecha_hecho": "2026-12-25 03:00",
+        "fecha_hecho_es_publicacion": false,
+        "tipo_nota": "hecho",
+        "categoria": "accidente_vial",
+        "gravedad": "fatal",
+        "lugar_texto": "32 entre 145 y 146",
+        "precision": "cuadra",
+        "lat": -34.93701,
+        "lon": -58.008927
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.941945,
+          -34.952975
+        ]
+      },
+      "properties": {
+        "id": "139526",
+        "url": "https://www.0221.com.ar/policiales/video-se-preparaba-ir-la-cena-nochebuena-la-plata-y-menos-20-segundos-le-robaron-la-moto-n139526",
+        "fecha_pub": "2026-12-25 16:54",
+        "fecha_hecho": "2026-12-25 16:54",
+        "fecha_hecho_es_publicacion": true,
+        "tipo_nota": "hecho",
+        "categoria": "robo",
+        "gravedad": "hurto",
+        "lugar_texto": "26 entre 77 y 78",
+        "precision": "cuadra",
+        "lat": -34.952975,
+        "lon": -57.941945
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "139533",
+        "url": "https://www.0221.com.ar/la-plata/elevan-naranja-el-alerta-la-plata-y-la-region-fuertes-tormentas-y-rafagas-100-kmh-n139533",
+        "fecha_pub": "2026-12-25 18:37",
+        "fecha_hecho": "2026-12-25 18:00",
+        "fecha_hecho_es_publicacion": false,
+        "tipo_nota": "hecho",
+        "categoria": "temporal_inundacion",
+        "gravedad": "baja",
+        "lugar_texto": "70 y 180",
+        "precision": "esquina",
+        "lat": null,
+        "lon": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.99049,
+          -34.8091
+        ]
+      },
+      "properties": {
+        "id": "139530",
+        "url": "https://www.0221.com.ar/policiales/video-ataque-tiros-punta-lara-navidad-persecucion-y-cinco-detenidos-n139530",
+        "fecha_pub": "2026-12-25 20:39",
+        "fecha_hecho": "2026-12-25 20:00",
+        "fecha_hecho_es_publicacion": false,
+        "tipo_nota": "hecho",
+        "categoria": "otro",
+        "gravedad": "media",
+        "lugar_texto": "110 y 13",
+        "precision": "esquina",
+        "lat": -34.8091,
+        "lon": -57.99049
+      }
     }
   ]
 }

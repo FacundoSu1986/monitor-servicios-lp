@@ -18596,8 +18596,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -58.00842,
-          -34.93655
+          -58.008674,
+          -34.93678
         ]
       },
       "properties": {
@@ -18607,21 +18607,23 @@
         "fecha_hecho": "2026-12-25 03:00",
         "lugar_texto": "32 y 145",
         "precision": "esquina",
-        "lat": -34.93655,
-        "lon": -58.00842,
+        "lat": -34.93678,
+        "lon": -58.008674,
         "lat_aprox": null,
         "lon_aprox": null,
         "urls": [
-          "https://www.0221.com.ar/la-plata/navidad-fatal-la-plata-murio-un-motociclista-un-accidente-32-y-145-n139500"
+          "https://www.0221.com.ar/la-plata/navidad-fatal-la-plata-murio-un-motociclista-un-accidente-32-y-145-n139500",
+          "https://www.0221.com.ar/policiales/quien-era-el-motociclista-que-murio-la-plata-un-accidente-transito-navidad-n139519"
         ],
         "ids_notas": [
-          "139500"
+          "139500",
+          "139519"
         ],
         "tipos_nota": [
           "hecho"
         ],
-        "n_notas": 1,
-        "confianza": "media"
+        "n_notas": 2,
+        "confianza": "alta"
       }
     },
     {
@@ -18686,6 +18688,39 @@
     },
     {
       "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.941945,
+          -34.952975
+        ]
+      },
+      "properties": {
+        "id_evento": "e139526",
+        "categoria": "robo",
+        "gravedad": "hurto",
+        "fecha_hecho": "2026-12-25 16:54",
+        "lugar_texto": "26 entre 77 y 78",
+        "precision": "cuadra",
+        "lat": -34.952975,
+        "lon": -57.941945,
+        "lat_aprox": null,
+        "lon_aprox": null,
+        "urls": [
+          "https://www.0221.com.ar/policiales/video-se-preparaba-ir-la-cena-nochebuena-la-plata-y-menos-20-segundos-le-robaron-la-moto-n139526"
+        ],
+        "ids_notas": [
+          "139526"
+        ],
+        "tipos_nota": [
+          "hecho"
+        ],
+        "n_notas": 1,
+        "confianza": "media"
+      }
+    },
+    {
+      "type": "Feature",
       "geometry": null,
       "properties": {
         "id_evento": "e139498",
@@ -18703,6 +18738,66 @@
         ],
         "ids_notas": [
           "139498"
+        ],
+        "tipos_nota": [
+          "hecho"
+        ],
+        "n_notas": 1,
+        "confianza": "media"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id_evento": "e139533",
+        "categoria": "temporal_inundacion",
+        "gravedad": "baja",
+        "fecha_hecho": "2026-12-25 18:00",
+        "lugar_texto": "70 y 180",
+        "precision": "esquina",
+        "lat": null,
+        "lon": null,
+        "lat_aprox": null,
+        "lon_aprox": null,
+        "urls": [
+          "https://www.0221.com.ar/la-plata/elevan-naranja-el-alerta-la-plata-y-la-region-fuertes-tormentas-y-rafagas-100-kmh-n139533"
+        ],
+        "ids_notas": [
+          "139533"
+        ],
+        "tipos_nota": [
+          "hecho"
+        ],
+        "n_notas": 1,
+        "confianza": "media"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.99049,
+          -34.8091
+        ]
+      },
+      "properties": {
+        "id_evento": "e139530",
+        "categoria": "otro",
+        "gravedad": "media",
+        "fecha_hecho": "2026-12-25 20:00",
+        "lugar_texto": "110 y 13",
+        "precision": "esquina",
+        "lat": -34.8091,
+        "lon": -57.99049,
+        "lat_aprox": null,
+        "lon_aprox": null,
+        "urls": [
+          "https://www.0221.com.ar/policiales/video-ataque-tiros-punta-lara-navidad-persecucion-y-cinco-detenidos-n139530"
+        ],
+        "ids_notas": [
+          "139530"
         ],
         "tipos_nota": [
           "hecho"
