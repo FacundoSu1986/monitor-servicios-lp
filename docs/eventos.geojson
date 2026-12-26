@@ -18630,6 +18630,60 @@
       "type": "Feature",
       "geometry": null,
       "properties": {
+        "id_evento": "e139537",
+        "categoria": "accidente_vial",
+        "gravedad": "heridos",
+        "fecha_hecho": "2026-12-25 08:00",
+        "lugar_texto": "Ruta 36",
+        "precision": "cuadra",
+        "lat": null,
+        "lon": null,
+        "lat_aprox": null,
+        "lon_aprox": null,
+        "urls": [
+          "https://www.0221.com.ar/policiales/dos-camionetas-chocaron-la-ruta-36-la-plata-y-un-joven-25-anos-termino-el-hospital-n139537"
+        ],
+        "ids_notas": [
+          "139537"
+        ],
+        "tipos_nota": [
+          "hecho"
+        ],
+        "n_notas": 1,
+        "confianza": "media"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id_evento": "e139539",
+        "categoria": "accidente_vial",
+        "gravedad": "heridos",
+        "fecha_hecho": "2026-12-25 09:00",
+        "lugar_texto": "173 y 531 bis",
+        "precision": "esquina",
+        "lat": null,
+        "lon": null,
+        "lat_aprox": null,
+        "lon_aprox": null,
+        "urls": [
+          "https://www.0221.com.ar/policiales/volco-un-auto-melchor-romero-y-los-bomberos-montaron-un-operativo-rescatar-sus-ocupantes-n139539"
+        ],
+        "ids_notas": [
+          "139539"
+        ],
+        "tipos_nota": [
+          "hecho"
+        ],
+        "n_notas": 1,
+        "confianza": "media"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
         "id_evento": "e139506",
         "categoria": "temporal_inundacion",
         "gravedad": "baja",

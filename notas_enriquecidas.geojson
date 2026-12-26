@@ -14215,6 +14215,42 @@
         "lat": -34.8091,
         "lon": -57.99049
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "139537",
+        "url": "https://www.0221.com.ar/policiales/dos-camionetas-chocaron-la-ruta-36-la-plata-y-un-joven-25-anos-termino-el-hospital-n139537",
+        "fecha_pub": "2026-12-26 08:08",
+        "fecha_hecho": "2026-12-25 08:00",
+        "fecha_hecho_es_publicacion": false,
+        "tipo_nota": "hecho",
+        "categoria": "accidente_vial",
+        "gravedad": "heridos",
+        "lugar_texto": "Ruta 36",
+        "precision": "cuadra",
+        "lat": null,
+        "lon": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "139539",
+        "url": "https://www.0221.com.ar/policiales/volco-un-auto-melchor-romero-y-los-bomberos-montaron-un-operativo-rescatar-sus-ocupantes-n139539",
+        "fecha_pub": "2026-12-26 09:35",
+        "fecha_hecho": "2026-12-25 09:00",
+        "fecha_hecho_es_publicacion": false,
+        "tipo_nota": "hecho",
+        "categoria": "accidente_vial",
+        "gravedad": "heridos",
+        "lugar_texto": "173 y 531 bis",
+        "precision": "esquina",
+        "lat": null,
+        "lon": null
+      }
     }
   ]
 }
