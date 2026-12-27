@@ -18862,6 +18862,159 @@
     },
     {
       "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.13464,
+          -34.89215
+        ]
+      },
+      "properties": {
+        "id_evento": "e139552",
+        "categoria": "homicidio_balacera",
+        "gravedad": "fatal",
+        "fecha_hecho": "2026-12-26 03:00",
+        "lugar_texto": "413 entre 154 y 155",
+        "precision": "cuadra",
+        "lat": -34.89215,
+        "lon": -58.13464,
+        "lat_aprox": null,
+        "lon_aprox": null,
+        "urls": [
+          "https://www.0221.com.ar/policiales/video-asi-detuvieron-al-acusado-del-crimen-la-plata-el-que-murio-un-joven-21-anos-n139552"
+        ],
+        "ids_notas": [
+          "139552"
+        ],
+        "tipos_nota": [
+          "hecho"
+        ],
+        "n_notas": 1,
+        "confianza": "media"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.00578,
+          -34.93421
+        ]
+      },
+      "properties": {
+        "id_evento": "e139548",
+        "categoria": "accidente_vial",
+        "gravedad": "heridos",
+        "fecha_hecho": "2026-12-26 12:00",
+        "lugar_texto": "32 y 142 bis",
+        "precision": "esquina",
+        "lat": -34.93421,
+        "lon": -58.00578,
+        "lat_aprox": null,
+        "lon_aprox": null,
+        "urls": [
+          "https://www.0221.com.ar/policiales/un-hombre-perdio-el-control-del-auto-san-carlos-choco-contra-un-poste-y-volco-frente-un-supermercado-n139548"
+        ],
+        "ids_notas": [
+          "139548"
+        ],
+        "tipos_nota": [
+          "hecho"
+        ],
+        "n_notas": 1,
+        "confianza": "media"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id_evento": "e139554",
+        "categoria": "otro",
+        "gravedad": "baja",
+        "fecha_hecho": "2026-12-26 14:00",
+        "lugar_texto": "33 y 41",
+        "precision": "esquina",
+        "lat": null,
+        "lon": null,
+        "lat_aprox": null,
+        "lon_aprox": null,
+        "urls": [
+          "https://www.0221.com.ar/la-plata/la-ruta-2-registra-un-intenso-transito-la-costa-atlantica-la-previa-ano-nuevo-n139554"
+        ],
+        "ids_notas": [
+          "139554"
+        ],
+        "tipos_nota": [
+          "hecho"
+        ],
+        "n_notas": 1,
+        "confianza": "media"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.94041,
+          -34.95782
+        ]
+      },
+      "properties": {
+        "id_evento": "e139541",
+        "categoria": "robo",
+        "gravedad": "hurto",
+        "fecha_hecho": "2026-12-26 15:51",
+        "lugar_texto": "28 y 81",
+        "precision": "esquina",
+        "lat": -34.95782,
+        "lon": -57.94041,
+        "lat_aprox": null,
+        "lon_aprox": null,
+        "urls": [
+          "https://www.0221.com.ar/policiales/robo-un-motorhome-los-hornos-intento-escapar-la-policia-y-termino-una-zanja-n139541"
+        ],
+        "ids_notas": [
+          "139541"
+        ],
+        "tipos_nota": [
+          "hecho"
+        ],
+        "n_notas": 1,
+        "confianza": "media"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id_evento": "e139566",
+        "categoria": "robo",
+        "gravedad": "hurto",
+        "fecha_hecho": "2026-12-26 19:22",
+        "lugar_texto": "",
+        "precision": "sin_lugar",
+        "lat": null,
+        "lon": null,
+        "lat_aprox": null,
+        "lon_aprox": null,
+        "urls": [
+          "https://www.0221.com.ar/policiales/viajaron-la-plata-la-quimioterapia-su-hijo-y-un-uber-les-robo-la-cena-nochebuena-n139566"
+        ],
+        "ids_notas": [
+          "139566"
+        ],
+        "tipos_nota": [
+          "hecho"
+        ],
+        "n_notas": 1,
+        "confianza": "baja"
+      }
+    },
+    {
+      "type": "Feature",
       "geometry": null,
       "properties": {
         "id_evento": "e139470",

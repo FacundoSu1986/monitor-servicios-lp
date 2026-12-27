@@ -14251,6 +14251,114 @@
         "lat": null,
         "lon": null
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.00578,
+          -34.93421
+        ]
+      },
+      "properties": {
+        "id": "139548",
+        "url": "https://www.0221.com.ar/policiales/un-hombre-perdio-el-control-del-auto-san-carlos-choco-contra-un-poste-y-volco-frente-un-supermercado-n139548",
+        "fecha_pub": "2026-12-26 12:55",
+        "fecha_hecho": "2026-12-26 12:00",
+        "fecha_hecho_es_publicacion": false,
+        "tipo_nota": "hecho",
+        "categoria": "accidente_vial",
+        "gravedad": "heridos",
+        "lugar_texto": "32 y 142 bis",
+        "precision": "esquina",
+        "lat": -34.93421,
+        "lon": -58.00578
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "139554",
+        "url": "https://www.0221.com.ar/la-plata/la-ruta-2-registra-un-intenso-transito-la-costa-atlantica-la-previa-ano-nuevo-n139554",
+        "fecha_pub": "2026-12-26 14:37",
+        "fecha_hecho": "2026-12-26 14:00",
+        "fecha_hecho_es_publicacion": false,
+        "tipo_nota": "hecho",
+        "categoria": "otro",
+        "gravedad": "baja",
+        "lugar_texto": "33 y 41",
+        "precision": "esquina",
+        "lat": null,
+        "lon": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.13464,
+          -34.89215
+        ]
+      },
+      "properties": {
+        "id": "139552",
+        "url": "https://www.0221.com.ar/policiales/video-asi-detuvieron-al-acusado-del-crimen-la-plata-el-que-murio-un-joven-21-anos-n139552",
+        "fecha_pub": "2026-12-26 15:24",
+        "fecha_hecho": "2026-12-26 03:00",
+        "fecha_hecho_es_publicacion": false,
+        "tipo_nota": "hecho",
+        "categoria": "homicidio_balacera",
+        "gravedad": "fatal",
+        "lugar_texto": "413 entre 154 y 155",
+        "precision": "cuadra",
+        "lat": -34.89215,
+        "lon": -58.13464
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.94041,
+          -34.95782
+        ]
+      },
+      "properties": {
+        "id": "139541",
+        "url": "https://www.0221.com.ar/policiales/robo-un-motorhome-los-hornos-intento-escapar-la-policia-y-termino-una-zanja-n139541",
+        "fecha_pub": "2026-12-26 15:51",
+        "fecha_hecho": "2026-12-26 15:51",
+        "fecha_hecho_es_publicacion": true,
+        "tipo_nota": "hecho",
+        "categoria": "robo",
+        "gravedad": "hurto",
+        "lugar_texto": "28 y 81",
+        "precision": "esquina",
+        "lat": -34.95782,
+        "lon": -57.94041
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "139566",
+        "url": "https://www.0221.com.ar/policiales/viajaron-la-plata-la-quimioterapia-su-hijo-y-un-uber-les-robo-la-cena-nochebuena-n139566",
+        "fecha_pub": "2026-12-26 19:22",
+        "fecha_hecho": "2026-12-26 19:22",
+        "fecha_hecho_es_publicacion": true,
+        "tipo_nota": "hecho",
+        "categoria": "robo",
+        "gravedad": "hurto",
+        "lugar_texto": "",
+        "precision": "sin_lugar",
+        "lat": null,
+        "lon": null
+      }
     }
   ]
 }
