@@ -14346,10 +14346,46 @@
       "type": "Feature",
       "geometry": null,
       "properties": {
+        "id": "139562",
+        "url": "https://www.0221.com.ar/universidad/dolor-la-unlp-la-muerte-elba-boggiano-docente-y-directora-la-biblioteca-museo-exactas-n139562",
+        "fecha_pub": "2026-12-26 17:39",
+        "fecha_hecho": "2026-12-26 17:39",
+        "fecha_hecho_es_publicacion": true,
+        "tipo_nota": "hecho",
+        "categoria": "otro",
+        "gravedad": "alta",
+        "lugar_texto": "",
+        "precision": "sin_lugar",
+        "lat": null,
+        "lon": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
         "id": "139566",
         "url": "https://www.0221.com.ar/policiales/viajaron-la-plata-la-quimioterapia-su-hijo-y-un-uber-les-robo-la-cena-nochebuena-n139566",
         "fecha_pub": "2026-12-26 19:22",
         "fecha_hecho": "2026-12-26 19:22",
+        "fecha_hecho_es_publicacion": true,
+        "tipo_nota": "hecho",
+        "categoria": "robo",
+        "gravedad": "hurto",
+        "lugar_texto": "",
+        "precision": "sin_lugar",
+        "lat": null,
+        "lon": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "139570",
+        "url": "https://www.0221.com.ar/la-plata/tras-la-denuncia-robo-un-chofer-uber-la-plata-como-es-el-control-la-empresa-sus-choferes-n139570",
+        "fecha_pub": "2026-12-27 10:14",
+        "fecha_hecho": "2026-12-27 10:14",
         "fecha_hecho_es_publicacion": true,
         "tipo_nota": "hecho",
         "categoria": "robo",
