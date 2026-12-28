@@ -18958,6 +18958,39 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -57.91818,
+          -34.913745
+        ]
+      },
+      "properties": {
+        "id_evento": "e139583",
+        "categoria": "robo",
+        "gravedad": "hurto",
+        "fecha_hecho": "2026-12-26 14:00",
+        "lugar_texto": "122 entre 67 y 68",
+        "precision": "cuadra",
+        "lat": -34.913745,
+        "lon": -57.91818,
+        "lat_aprox": null,
+        "lon_aprox": null,
+        "urls": [
+          "https://www.0221.com.ar/policiales/bajo-del-auto-hacer-una-compra-la-plata-y-le-robaron-una-computadora-y-dos-celulares-n139583"
+        ],
+        "ids_notas": [
+          "139583"
+        ],
+        "tipos_nota": [
+          "hecho"
+        ],
+        "n_notas": 1,
+        "confianza": "media"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -57.94041,
           -34.95782
         ]
@@ -19042,6 +19075,39 @@
     },
     {
       "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.986537,
+          -34.90273
+        ]
+      },
+      "properties": {
+        "id_evento": "e139580",
+        "categoria": "homicidio_balacera",
+        "gravedad": "fatal",
+        "fecha_hecho": "2026-12-26 22:00",
+        "lugar_texto": "16 entre 524 y 525",
+        "precision": "cuadra",
+        "lat": -34.90273,
+        "lon": -57.986537,
+        "lat_aprox": null,
+        "lon_aprox": null,
+        "urls": [
+          "https://www.0221.com.ar/policiales/balearon-una-mujer-que-caminaba-la-plata-y-el-agresor-se-enfrento-tiros-la-policia-n139580"
+        ],
+        "ids_notas": [
+          "139580"
+        ],
+        "tipos_nota": [
+          "hecho"
+        ],
+        "n_notas": 1,
+        "confianza": "media"
+      }
+    },
+    {
+      "type": "Feature",
       "geometry": null,
       "properties": {
         "id_evento": "e139470",
@@ -19092,6 +19158,39 @@
         ],
         "n_notas": 1,
         "confianza": "baja"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.97859,
+          -34.893355
+        ]
+      },
+      "properties": {
+        "id_evento": "e139593",
+        "categoria": "robo",
+        "gravedad": "hurto",
+        "fecha_hecho": "2026-12-27 18:32",
+        "lugar_texto": "7 entre 523 y 524",
+        "precision": "cuadra",
+        "lat": -34.893355,
+        "lon": -57.97859,
+        "lat_aprox": null,
+        "lon_aprox": null,
+        "urls": [
+          "https://www.0221.com.ar/policiales/video-aprovecho-un-descuido-robo-una-mochila-tolosa-y-quedo-filmada-n139593"
+        ],
+        "ids_notas": [
+          "139593"
+        ],
+        "tipos_nota": [
+          "hecho"
+        ],
+        "n_notas": 1,
+        "confianza": "media"
       }
     }
   ]

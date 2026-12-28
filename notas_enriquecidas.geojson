@@ -14395,6 +14395,78 @@
         "lat": null,
         "lon": null
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.986537,
+          -34.90273
+        ]
+      },
+      "properties": {
+        "id": "139580",
+        "url": "https://www.0221.com.ar/policiales/balearon-una-mujer-que-caminaba-la-plata-y-el-agresor-se-enfrento-tiros-la-policia-n139580",
+        "fecha_pub": "2026-12-27 13:48",
+        "fecha_hecho": "2026-12-26 22:00",
+        "fecha_hecho_es_publicacion": false,
+        "tipo_nota": "hecho",
+        "categoria": "homicidio_balacera",
+        "gravedad": "fatal",
+        "lugar_texto": "16 entre 524 y 525",
+        "precision": "cuadra",
+        "lat": -34.90273,
+        "lon": -57.986537
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.91818,
+          -34.913745
+        ]
+      },
+      "properties": {
+        "id": "139583",
+        "url": "https://www.0221.com.ar/policiales/bajo-del-auto-hacer-una-compra-la-plata-y-le-robaron-una-computadora-y-dos-celulares-n139583",
+        "fecha_pub": "2026-12-27 14:44",
+        "fecha_hecho": "2026-12-26 14:00",
+        "fecha_hecho_es_publicacion": false,
+        "tipo_nota": "hecho",
+        "categoria": "robo",
+        "gravedad": "hurto",
+        "lugar_texto": "122 entre 67 y 68",
+        "precision": "cuadra",
+        "lat": -34.913745,
+        "lon": -57.91818
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.97859,
+          -34.893355
+        ]
+      },
+      "properties": {
+        "id": "139593",
+        "url": "https://www.0221.com.ar/policiales/video-aprovecho-un-descuido-robo-una-mochila-tolosa-y-quedo-filmada-n139593",
+        "fecha_pub": "2026-12-27 18:32",
+        "fecha_hecho": "2026-12-27 18:32",
+        "fecha_hecho_es_publicacion": true,
+        "tipo_nota": "hecho",
+        "categoria": "robo",
+        "gravedad": "hurto",
+        "lugar_texto": "7 entre 523 y 524",
+        "precision": "cuadra",
+        "lat": -34.893355,
+        "lon": -57.97859
+      }
     }
   ]
 }
