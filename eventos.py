@@ -127,7 +127,12 @@ def notas_desde_geojson(path: Path) -> list[dict]:
 
 
 def agrupar_eventos(notas: list[dict], radio_m: float = RADIO_M, ventana: timedelta = VENTANA) -> list[list[dict]]:
-    """Agrupación voraz: misma categoría, lugar compatible y menos de 48 h."""
+    """Agrupación voraz: misma categoría, lugar compatible y dentro de la ventana.
+
+    La ventana se mide desde la primera nota del grupo. Así se evita que una
+    cadena de notas cercanas termine agrupando un período total mayor al
+    permitido (por ejemplo, A-B a 47 h y B-C a otras 47 h).
+    """
     items: list[tuple[datetime, dict]] = []
     for n in notas:
         if not n.get("id"):
@@ -142,13 +147,15 @@ def agrupar_eventos(notas: list[dict], radio_m: float = RADIO_M, ventana: timede
     for dt, nota in items:
         asignado = False
         for grupo in grupos:
-            ref_dt, ref = grupo[0]
-            # comparar con todos los del grupo (no solo el primero) para el radio y la fecha
+            ref_dt, _ = grupo[0]
+            # El grupo está ordenado cronológicamente: la primera nota define
+            # el límite temporal total del evento. El lugar sí se compara con
+            # todas las notas para conservar la lógica de distancia existente.
             if any(
                 gnota.get("categoria") == nota.get("categoria")
-                and abs((gdt - dt).total_seconds()) <= ventana.total_seconds()
+                and (dt - ref_dt).total_seconds() <= ventana.total_seconds()
                 and mismo_lugar(gnota, nota, radio_m=radio_m)
-                for gdt, gnota in grupo
+                for _, gnota in grupo
             ):
                 grupo.append((dt, nota))
                 asignado = True
