@@ -14467,6 +14467,42 @@
         "lat": -34.893355,
         "lon": -57.97859
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "139612",
+        "url": "https://www.0221.com.ar/la-plata/la-condena-la-toretto-la-plata-el-atropello-walter-armand-se-podra-seguir-vivo-youtube-n139612",
+        "fecha_pub": "2026-12-28 09:28",
+        "fecha_hecho": "2026-12-28 03:00",
+        "fecha_hecho_es_publicacion": false,
+        "tipo_nota": "seguimiento_judicial",
+        "categoria": "accidente_vial",
+        "gravedad": "fatal",
+        "lugar_texto": "82 y 85",
+        "precision": "esquina",
+        "lat": null,
+        "lon": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "139644",
+        "url": "https://www.0221.com.ar/ensenada/robaron-800-metros-cable-diagonal-74-y-dejaron-oscuras-el-camino-punta-lara-n139644",
+        "fecha_pub": "2026-12-28 16:51",
+        "fecha_hecho": "2026-12-28 16:51",
+        "fecha_hecho_es_publicacion": true,
+        "tipo_nota": "hecho",
+        "categoria": "robo",
+        "gravedad": "hurto",
+        "lugar_texto": "Diagonal 74",
+        "precision": "cuadra",
+        "lat": null,
+        "lon": null
+      }
     }
   ]
 }
