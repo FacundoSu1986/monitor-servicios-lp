@@ -19246,6 +19246,39 @@
         "n_notas": 1,
         "confianza": "media"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.979062,
+          -34.906652
+        ]
+      },
+      "properties": {
+        "id_evento": "e139643",
+        "categoria": "homicidio_balacera",
+        "gravedad": "fatal",
+        "fecha_hecho": "2026-12-28 20:13",
+        "lugar_texto": "15 entre 530 y 531",
+        "precision": "cuadra",
+        "lat": -34.906652,
+        "lon": -57.979062,
+        "lat_aprox": null,
+        "lon_aprox": null,
+        "urls": [
+          "https://www.0221.com.ar/policiales/una-joven-tolosa-fue-baleada-medio-una-disputa-una-vivienda-y-hubo-un-tiroteo-la-policia-n139643"
+        ],
+        "ids_notas": [
+          "139643"
+        ],
+        "tipos_nota": [
+          "hecho"
+        ],
+        "n_notas": 1,
+        "confianza": "media"
+      }
     }
   ]
 }
