@@ -19279,6 +19279,33 @@
         "n_notas": 1,
         "confianza": "media"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id_evento": "e139657",
+        "categoria": "accidente_vial",
+        "gravedad": "danos",
+        "fecha_hecho": "2026-12-29 07:29",
+        "lugar_texto": "Tolosa",
+        "precision": "localidad",
+        "lat": null,
+        "lon": null,
+        "lat_aprox": -34.894,
+        "lon_aprox": -57.964,
+        "urls": [
+          "https://www.0221.com.ar/policiales/cayo-la-plata-un-hombre-que-fingia-accidentes-moto-extorsionar-mujeres-y-exigirles-dinero-n139657"
+        ],
+        "ids_notas": [
+          "139657"
+        ],
+        "tipos_nota": [
+          "hecho"
+        ],
+        "n_notas": 1,
+        "confianza": "baja"
+      }
     }
   ]
 }
