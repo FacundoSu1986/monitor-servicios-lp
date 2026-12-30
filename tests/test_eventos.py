@@ -63,6 +63,13 @@ class AgruparTests(unittest.TestCase):
         b = nota(id="11", fecha_hecho="2026-11-12 16:00", fecha_pub="2026-11-12 16:00")
         self.assertEqual(len(construir_eventos([a, b])), 2)
 
+    def test_no_encadena_grupo_mas_alla_de_48_horas(self):
+        a = nota(id="10", fecha_hecho="2026-11-10 12:00", fecha_pub="2026-11-10 12:00")
+        b = nota(id="11", fecha_hecho="2026-11-12 11:00", fecha_pub="2026-11-12 11:00")
+        c = nota(id="12", fecha_hecho="2026-11-14 10:00", fecha_pub="2026-11-14 10:00")
+        eventos = construir_eventos([a, b, c])
+        self.assertEqual([ev["n_notas"] for ev in eventos], [2, 1])
+
     def test_mismo_barrio_sin_coords(self):
         a = nota(id="10", precision="localidad", lugar_texto="Los Hornos", lat=None, lon=None, categoria="incendio")
         b = nota(id="11", precision="localidad", lugar_texto="Los Hornos", lat=None, lon=None,
