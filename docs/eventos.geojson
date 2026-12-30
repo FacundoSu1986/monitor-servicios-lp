@@ -19369,6 +19369,138 @@
     },
     {
       "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.9733,
+          -34.93635
+        ]
+      },
+      "properties": {
+        "id_evento": "e139732",
+        "categoria": "temporal_inundacion",
+        "gravedad": "baja",
+        "fecha_hecho": "2026-12-30 08:00",
+        "lugar_texto": "30 y 50",
+        "precision": "esquina",
+        "lat": -34.93635,
+        "lon": -57.9733,
+        "lat_aprox": null,
+        "lon_aprox": null,
+        "urls": [
+          "https://www.0221.com.ar/la-plata/miercoles-gris-la-plata-amenaza-tormentas-y-alerta-amarillo-vigente-viento-n139732"
+        ],
+        "ids_notas": [
+          "139732"
+        ],
+        "tipos_nota": [
+          "hecho"
+        ],
+        "n_notas": 1,
+        "confianza": "media"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.99525,
+          -34.88174
+        ]
+      },
+      "properties": {
+        "id_evento": "e139737",
+        "categoria": "robo",
+        "gravedad": "hurto",
+        "fecha_hecho": "2026-12-30 09:37",
+        "lugar_texto": "509 entre 7 y 8",
+        "precision": "cuadra",
+        "lat": -34.88174,
+        "lon": -57.99525,
+        "lat_aprox": null,
+        "lon_aprox": null,
+        "urls": [
+          "https://www.0221.com.ar/policiales/una-jubilada-86-ano-sufrio-un-robo-su-casa-ringuelet-y-paso-un-momento-terror-n139737"
+        ],
+        "ids_notas": [
+          "139737"
+        ],
+        "tipos_nota": [
+          "hecho"
+        ],
+        "n_notas": 1,
+        "confianza": "media"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.90722,
+          -34.99797
+        ]
+      },
+      "properties": {
+        "id_evento": "e139736",
+        "categoria": "accidente_vial",
+        "gravedad": "heridos",
+        "fecha_hecho": "2026-12-30 10:49",
+        "lugar_texto": "137 y 630",
+        "precision": "esquina",
+        "lat": -34.99797,
+        "lon": -57.90722,
+        "lat_aprox": null,
+        "lon_aprox": null,
+        "urls": [
+          "https://www.0221.com.ar/la-plata/una-mujer-sufrio-una-fracturas-un-accidente-transito-arana-y-busca-identificar-los-involucrados-n139736"
+        ],
+        "ids_notas": [
+          "139736"
+        ],
+        "tipos_nota": [
+          "hecho"
+        ],
+        "n_notas": 1,
+        "confianza": "media"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.00293,
+          -34.9372
+        ]
+      },
+      "properties": {
+        "id_evento": "e139767",
+        "categoria": "accidente_vial",
+        "gravedad": "fatal",
+        "fecha_hecho": "2026-12-30 13:00",
+        "lugar_texto": "143 y 35",
+        "precision": "esquina",
+        "lat": -34.9372,
+        "lon": -58.00293,
+        "lat_aprox": null,
+        "lon_aprox": null,
+        "urls": [
+          "https://www.0221.com.ar/la-plata/un-motociclista-murio-la-plata-caersele-un-poste-madera-encima-n139767"
+        ],
+        "ids_notas": [
+          "139767"
+        ],
+        "tipos_nota": [
+          "hecho"
+        ],
+        "n_notas": 1,
+        "confianza": "media"
+      }
+    },
+    {
+      "type": "Feature",
       "geometry": null,
       "properties": {
         "id_evento": "e139722",

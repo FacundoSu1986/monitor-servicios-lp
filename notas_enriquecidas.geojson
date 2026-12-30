@@ -14605,6 +14605,102 @@
         "lat": -34.904845,
         "lon": -57.953995
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.9733,
+          -34.93635
+        ]
+      },
+      "properties": {
+        "id": "139732",
+        "url": "https://www.0221.com.ar/la-plata/miercoles-gris-la-plata-amenaza-tormentas-y-alerta-amarillo-vigente-viento-n139732",
+        "fecha_pub": "2026-12-30 08:18",
+        "fecha_hecho": "2026-12-30 08:00",
+        "fecha_hecho_es_publicacion": false,
+        "tipo_nota": "hecho",
+        "categoria": "temporal_inundacion",
+        "gravedad": "baja",
+        "lugar_texto": "30 y 50",
+        "precision": "esquina",
+        "lat": -34.93635,
+        "lon": -57.9733
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.99525,
+          -34.88174
+        ]
+      },
+      "properties": {
+        "id": "139737",
+        "url": "https://www.0221.com.ar/policiales/una-jubilada-86-ano-sufrio-un-robo-su-casa-ringuelet-y-paso-un-momento-terror-n139737",
+        "fecha_pub": "2026-12-30 09:37",
+        "fecha_hecho": "2026-12-30 09:37",
+        "fecha_hecho_es_publicacion": true,
+        "tipo_nota": "hecho",
+        "categoria": "robo",
+        "gravedad": "hurto",
+        "lugar_texto": "509 entre 7 y 8",
+        "precision": "cuadra",
+        "lat": -34.88174,
+        "lon": -57.99525
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.90722,
+          -34.99797
+        ]
+      },
+      "properties": {
+        "id": "139736",
+        "url": "https://www.0221.com.ar/la-plata/una-mujer-sufrio-una-fracturas-un-accidente-transito-arana-y-busca-identificar-los-involucrados-n139736",
+        "fecha_pub": "2026-12-30 10:49",
+        "fecha_hecho": "2026-12-30 10:49",
+        "fecha_hecho_es_publicacion": true,
+        "tipo_nota": "hecho",
+        "categoria": "accidente_vial",
+        "gravedad": "heridos",
+        "lugar_texto": "137 y 630",
+        "precision": "esquina",
+        "lat": -34.99797,
+        "lon": -57.90722
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.00293,
+          -34.9372
+        ]
+      },
+      "properties": {
+        "id": "139767",
+        "url": "https://www.0221.com.ar/la-plata/un-motociclista-murio-la-plata-caersele-un-poste-madera-encima-n139767",
+        "fecha_pub": "2026-12-30 13:10",
+        "fecha_hecho": "2026-12-30 13:00",
+        "fecha_hecho_es_publicacion": false,
+        "tipo_nota": "hecho",
+        "categoria": "accidente_vial",
+        "gravedad": "fatal",
+        "lugar_texto": "143 y 35",
+        "precision": "esquina",
+        "lat": -34.9372,
+        "lon": -58.00293
+      }
     }
   ]
 }
