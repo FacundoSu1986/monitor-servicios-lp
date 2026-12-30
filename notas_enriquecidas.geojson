@@ -14545,6 +14545,66 @@
         "lat": null,
         "lon": null
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "139714",
+        "url": "https://www.0221.com.ar/ensenada/murio-el-papa-noel-ensenada-el-vecino-solidario-que-acompano-la-navidad-varias-generaciones-n139714",
+        "fecha_pub": "2026-12-29 18:05",
+        "fecha_hecho": "2026-12-29 18:05",
+        "fecha_hecho_es_publicacion": true,
+        "tipo_nota": "hecho",
+        "categoria": "otro",
+        "gravedad": "alta",
+        "lugar_texto": "Ensenada",
+        "precision": "localidad",
+        "lat": null,
+        "lon": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "139722",
+        "url": "https://www.0221.com.ar/la-plata/alerta-amarillo-la-plata-y-la-region-fuertes-tormentas-y-rafagas-viento-n139722",
+        "fecha_pub": "2026-12-29 19:03",
+        "fecha_hecho": "2026-12-30 19:00",
+        "fecha_hecho_es_publicacion": false,
+        "tipo_nota": "hecho",
+        "categoria": "temporal_inundacion",
+        "gravedad": "baja",
+        "lugar_texto": "10 y 15",
+        "precision": "esquina",
+        "lat": null,
+        "lon": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.953995,
+          -34.904845
+        ]
+      },
+      "properties": {
+        "id": "139719",
+        "url": "https://www.0221.com.ar/la-plata/se-incendio-un-geriatrico-la-plata-y-tuvieron-que-evacuar-mas-30-adultos-mayores-n139719",
+        "fecha_pub": "2026-12-29 19:27",
+        "fecha_hecho": "2026-12-29 19:00",
+        "fecha_hecho_es_publicacion": false,
+        "tipo_nota": "hecho",
+        "categoria": "incendio",
+        "gravedad": "alta",
+        "lugar_texto": "3 entre 41 y 42",
+        "precision": "cuadra",
+        "lat": -34.904845,
+        "lon": -57.953995
+      }
     }
   ]
 }

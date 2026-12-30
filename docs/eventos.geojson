@@ -19306,6 +19306,93 @@
         "n_notas": 1,
         "confianza": "baja"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id_evento": "e139714",
+        "categoria": "otro",
+        "gravedad": "alta",
+        "fecha_hecho": "2026-12-29 18:05",
+        "lugar_texto": "Ensenada",
+        "precision": "localidad",
+        "lat": null,
+        "lon": null,
+        "lat_aprox": -34.795,
+        "lon_aprox": -57.946,
+        "urls": [
+          "https://www.0221.com.ar/ensenada/murio-el-papa-noel-ensenada-el-vecino-solidario-que-acompano-la-navidad-varias-generaciones-n139714"
+        ],
+        "ids_notas": [
+          "139714"
+        ],
+        "tipos_nota": [
+          "hecho"
+        ],
+        "n_notas": 1,
+        "confianza": "baja"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.953995,
+          -34.904845
+        ]
+      },
+      "properties": {
+        "id_evento": "e139719",
+        "categoria": "incendio",
+        "gravedad": "alta",
+        "fecha_hecho": "2026-12-29 19:00",
+        "lugar_texto": "3 entre 41 y 42",
+        "precision": "cuadra",
+        "lat": -34.904845,
+        "lon": -57.953995,
+        "lat_aprox": null,
+        "lon_aprox": null,
+        "urls": [
+          "https://www.0221.com.ar/la-plata/se-incendio-un-geriatrico-la-plata-y-tuvieron-que-evacuar-mas-30-adultos-mayores-n139719"
+        ],
+        "ids_notas": [
+          "139719"
+        ],
+        "tipos_nota": [
+          "hecho"
+        ],
+        "n_notas": 1,
+        "confianza": "media"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id_evento": "e139722",
+        "categoria": "temporal_inundacion",
+        "gravedad": "baja",
+        "fecha_hecho": "2026-12-30 19:00",
+        "lugar_texto": "10 y 15",
+        "precision": "esquina",
+        "lat": null,
+        "lon": null,
+        "lat_aprox": null,
+        "lon_aprox": null,
+        "urls": [
+          "https://www.0221.com.ar/la-plata/alerta-amarillo-la-plata-y-la-region-fuertes-tormentas-y-rafagas-viento-n139722"
+        ],
+        "ids_notas": [
+          "139722"
+        ],
+        "tipos_nota": [
+          "hecho"
+        ],
+        "n_notas": 1,
+        "confianza": "media"
+      }
     }
   ]
 }
