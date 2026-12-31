@@ -14701,6 +14701,72 @@
         "lat": -34.9372,
         "lon": -58.00293
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "139773",
+        "url": "https://www.0221.com.ar/la-plata/rige-el-alerta-amarillo-vientos-la-plata-y-advierten-rafagas-70-kmh-n139773",
+        "fecha_pub": "2026-12-30 15:19",
+        "fecha_hecho": "2026-12-30 15:00",
+        "fecha_hecho_es_publicacion": false,
+        "tipo_nota": "hecho",
+        "categoria": "temporal_inundacion",
+        "gravedad": "baja",
+        "lugar_texto": "60 y 70",
+        "precision": "esquina",
+        "lat": null,
+        "lon": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.95311,
+          -34.923383
+        ]
+      },
+      "properties": {
+        "id": "139757",
+        "url": "https://www.0221.com.ar/policiales/video-robaron-tres-veces-un-edifico-del-centro-la-plata-y-los-vecinos-piden-mas-seguridad-n139757",
+        "fecha_pub": "2026-12-30 15:47",
+        "fecha_hecho": "2027-01-03 15:00",
+        "fecha_hecho_es_publicacion": false,
+        "tipo_nota": "opinion_politica",
+        "categoria": "robo",
+        "gravedad": "hurto",
+        "lugar_texto": "55 entre 13 y 14",
+        "precision": "cuadra",
+        "lat": -34.923383,
+        "lon": -57.95311
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.95813,
+          -34.958595
+        ]
+      },
+      "properties": {
+        "id": "139780",
+        "url": "https://www.0221.com.ar/policiales/robaron-placas-bronce-el-cementerio-la-plata-y-un-empleado-logro-retener-uno-los-ladrones-n139780",
+        "fecha_pub": "2026-12-30 17:45",
+        "fecha_hecho": "2026-12-30 17:00",
+        "fecha_hecho_es_publicacion": false,
+        "tipo_nota": "hecho",
+        "categoria": "robo",
+        "gravedad": "hurto",
+        "lugar_texto": "72 y 136",
+        "precision": "esquina",
+        "lat": -34.958595,
+        "lon": -57.95813
+      }
     }
   ]
 }

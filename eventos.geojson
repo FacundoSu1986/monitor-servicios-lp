@@ -19503,6 +19503,66 @@
       "type": "Feature",
       "geometry": null,
       "properties": {
+        "id_evento": "e139773",
+        "categoria": "temporal_inundacion",
+        "gravedad": "baja",
+        "fecha_hecho": "2026-12-30 15:00",
+        "lugar_texto": "60 y 70",
+        "precision": "esquina",
+        "lat": null,
+        "lon": null,
+        "lat_aprox": null,
+        "lon_aprox": null,
+        "urls": [
+          "https://www.0221.com.ar/la-plata/rige-el-alerta-amarillo-vientos-la-plata-y-advierten-rafagas-70-kmh-n139773"
+        ],
+        "ids_notas": [
+          "139773"
+        ],
+        "tipos_nota": [
+          "hecho"
+        ],
+        "n_notas": 1,
+        "confianza": "media"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.95813,
+          -34.958595
+        ]
+      },
+      "properties": {
+        "id_evento": "e139780",
+        "categoria": "robo",
+        "gravedad": "hurto",
+        "fecha_hecho": "2026-12-30 17:00",
+        "lugar_texto": "72 y 136",
+        "precision": "esquina",
+        "lat": -34.958595,
+        "lon": -57.95813,
+        "lat_aprox": null,
+        "lon_aprox": null,
+        "urls": [
+          "https://www.0221.com.ar/policiales/robaron-placas-bronce-el-cementerio-la-plata-y-un-empleado-logro-retener-uno-los-ladrones-n139780"
+        ],
+        "ids_notas": [
+          "139780"
+        ],
+        "tipos_nota": [
+          "hecho"
+        ],
+        "n_notas": 1,
+        "confianza": "media"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
         "id_evento": "e139722",
         "categoria": "temporal_inundacion",
         "gravedad": "baja",
@@ -19521,6 +19581,39 @@
         ],
         "tipos_nota": [
           "hecho"
+        ],
+        "n_notas": 1,
+        "confianza": "media"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.95311,
+          -34.923383
+        ]
+      },
+      "properties": {
+        "id_evento": "e139757",
+        "categoria": "robo",
+        "gravedad": "hurto",
+        "fecha_hecho": "2027-01-03 15:00",
+        "lugar_texto": "55 entre 13 y 14",
+        "precision": "cuadra",
+        "lat": -34.923383,
+        "lon": -57.95311,
+        "lat_aprox": null,
+        "lon_aprox": null,
+        "urls": [
+          "https://www.0221.com.ar/policiales/video-robaron-tres-veces-un-edifico-del-centro-la-plata-y-los-vecinos-piden-mas-seguridad-n139757"
+        ],
+        "ids_notas": [
+          "139757"
+        ],
+        "tipos_nota": [
+          "opinion_politica"
         ],
         "n_notas": 1,
         "confianza": "media"
