@@ -19591,6 +19591,66 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -57.9474,
+          -34.95887
+        ]
+      },
+      "properties": {
+        "id_evento": "e139800",
+        "categoria": "accidente_vial",
+        "gravedad": "danos",
+        "fecha_hecho": "2026-12-30 22:00",
+        "lugar_texto": "78 y 132",
+        "precision": "esquina",
+        "lat": -34.95887,
+        "lon": -57.9474,
+        "lat_aprox": null,
+        "lon_aprox": null,
+        "urls": [
+          "https://www.0221.com.ar/la-plata/un-patrullero-choco-contra-un-auto-la-plata-y-termino-el-patio-una-casa-n139800"
+        ],
+        "ids_notas": [
+          "139800"
+        ],
+        "tipos_nota": [
+          "hecho"
+        ],
+        "n_notas": 1,
+        "confianza": "media"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id_evento": "e139762",
+        "categoria": "accidente_vial",
+        "gravedad": "fatal",
+        "fecha_hecho": "2026-12-31 10:19",
+        "lugar_texto": "",
+        "precision": "sin_lugar",
+        "lat": null,
+        "lon": null,
+        "lat_aprox": null,
+        "lon_aprox": null,
+        "urls": [
+          "https://www.0221.com.ar/policiales/novedoso-desenlace-la-plata-un-accidente-transito-fatal-la-absolucion-del-acusado-n139762"
+        ],
+        "ids_notas": [
+          "139762"
+        ],
+        "tipos_nota": [
+          "seguimiento_judicial"
+        ],
+        "n_notas": 1,
+        "confianza": "baja"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -57.95311,
           -34.923383
         ]

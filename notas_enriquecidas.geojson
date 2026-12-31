@@ -14767,6 +14767,48 @@
         "lat": -34.958595,
         "lon": -57.95813
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.9474,
+          -34.95887
+        ]
+      },
+      "properties": {
+        "id": "139800",
+        "url": "https://www.0221.com.ar/la-plata/un-patrullero-choco-contra-un-auto-la-plata-y-termino-el-patio-una-casa-n139800",
+        "fecha_pub": "2026-12-31 09:26",
+        "fecha_hecho": "2026-12-30 22:00",
+        "fecha_hecho_es_publicacion": false,
+        "tipo_nota": "hecho",
+        "categoria": "accidente_vial",
+        "gravedad": "danos",
+        "lugar_texto": "78 y 132",
+        "precision": "esquina",
+        "lat": -34.95887,
+        "lon": -57.9474
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "139762",
+        "url": "https://www.0221.com.ar/policiales/novedoso-desenlace-la-plata-un-accidente-transito-fatal-la-absolucion-del-acusado-n139762",
+        "fecha_pub": "2026-12-31 10:19",
+        "fecha_hecho": "2026-12-31 10:19",
+        "fecha_hecho_es_publicacion": true,
+        "tipo_nota": "seguimiento_judicial",
+        "categoria": "accidente_vial",
+        "gravedad": "fatal",
+        "lugar_texto": "",
+        "precision": "sin_lugar",
+        "lat": null,
+        "lon": null
+      }
     }
   ]
 }
