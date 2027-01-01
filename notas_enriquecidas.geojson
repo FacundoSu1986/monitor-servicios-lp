@@ -14809,6 +14809,126 @@
         "lat": null,
         "lon": null
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.09001,
+          -34.85849
+        ]
+      },
+      "properties": {
+        "id": "139806",
+        "url": "https://www.0221.com.ar/policiales/choque-fatal-villa-elisa-casi-diez-anos-detienen-al-conductor-condenado-la-muerte-dos-jovenes-n139806",
+        "fecha_pub": "2026-12-31 15:25",
+        "fecha_hecho": "2026-12-31 15:25",
+        "fecha_hecho_es_publicacion": true,
+        "tipo_nota": "seguimiento_judicial",
+        "categoria": "accidente_vial",
+        "gravedad": "fatal",
+        "lugar_texto": "50 entre 12 y 15",
+        "precision": "cuadra",
+        "lat": -34.85849,
+        "lon": -58.09001
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.9638,
+          -34.91283
+        ]
+      },
+      "properties": {
+        "id": "139805",
+        "url": "https://www.0221.com.ar/la-plata/atropellada-un-juez-la-plata-lleva-casi-cuatro-anos-reclamando-justicia-el-fantasma-la-impunidad-n139805",
+        "fecha_pub": "2026-12-31 16:14",
+        "fecha_hecho": "2026-12-30 22:00",
+        "fecha_hecho_es_publicacion": false,
+        "tipo_nota": "seguimiento_judicial",
+        "categoria": "accidente_vial",
+        "gravedad": "heridos",
+        "lugar_texto": "12 y 41",
+        "precision": "esquina",
+        "lat": -34.91283,
+        "lon": -57.9638
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.9623,
+          -34.93609
+        ]
+      },
+      "properties": {
+        "id": "139813",
+        "url": "https://www.0221.com.ar/la-plata/robaron-uno-los-munecos-fin-ano-la-plata-y-ofrecen-1-millon-recuperarlo-n139813",
+        "fecha_pub": "2026-12-31 16:45",
+        "fecha_hecho": "2026-12-31 16:00",
+        "fecha_hecho_es_publicacion": false,
+        "tipo_nota": "hecho",
+        "categoria": "robo",
+        "gravedad": "hurto",
+        "lugar_texto": "25 y 58",
+        "precision": "esquina",
+        "lat": -34.93609,
+        "lon": -57.9623
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.923587,
+          -34.954437
+        ]
+      },
+      "properties": {
+        "id": "139817",
+        "url": "https://www.0221.com.ar/policiales/enganaron-un-policia-la-plata-lo-citaron-hacer-una-venta-casi-1-millon-y-le-robaron-todo-n139817",
+        "fecha_pub": "2026-12-31 18:09",
+        "fecha_hecho": "2026-12-24 18:00",
+        "fecha_hecho_es_publicacion": false,
+        "tipo_nota": "hecho",
+        "categoria": "robo",
+        "gravedad": "hurto",
+        "lugar_texto": "89 entre 18 y 19",
+        "precision": "cuadra",
+        "lat": -34.954437,
+        "lon": -57.923587
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.84764,
+          -34.99634
+        ]
+      },
+      "properties": {
+        "id": "139816",
+        "url": "https://www.0221.com.ar/policiales/misterio-ruta-11-un-hombre-que-choco-contra-un-arbol-y-fue-hallado-dos-punaladas-n139816",
+        "fecha_pub": "2026-12-31 18:21",
+        "fecha_hecho": "2026-12-31 18:00",
+        "fecha_hecho_es_publicacion": false,
+        "tipo_nota": "seguimiento_judicial",
+        "categoria": "accidente_vial",
+        "gravedad": "heridos",
+        "lugar_texto": "11 y 667",
+        "precision": "esquina",
+        "lat": -34.99634,
+        "lon": -57.84764
+      }
     }
   ]
 }
