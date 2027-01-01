@@ -19813,6 +19813,93 @@
     },
     {
       "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id_evento": "e139082",
+        "categoria": "accidente_vial",
+        "gravedad": "fatal",
+        "fecha_hecho": "2027-01-01 03:00",
+        "lugar_texto": "Berisso",
+        "precision": "localidad",
+        "lat": null,
+        "lon": null,
+        "lat_aprox": -34.873,
+        "lon_aprox": -57.886,
+        "urls": [
+          "https://www.0221.com.ar/la-plata/accidentes-transito-la-plata-y-la-region-un-muerto-cada-cinco-dias-y-una-avenida-tragica-2026-n139082"
+        ],
+        "ids_notas": [
+          "139082"
+        ],
+        "tipos_nota": [
+          "seguimiento_judicial"
+        ],
+        "n_notas": 1,
+        "confianza": "baja"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id_evento": "e139832",
+        "categoria": "accidente_vial",
+        "gravedad": "fatal",
+        "fecha_hecho": "2027-01-01 09:00",
+        "lugar_texto": "Ruta 2 km 48",
+        "precision": "cuadra",
+        "lat": null,
+        "lon": null,
+        "lat_aprox": null,
+        "lon_aprox": null,
+        "urls": [
+          "https://www.0221.com.ar/policiales/la-plata-ya-registra-dos-accidentes-transito-fatales-el-primer-dia-2027-n139832"
+        ],
+        "ids_notas": [
+          "139832"
+        ],
+        "tipos_nota": [
+          "hecho"
+        ],
+        "n_notas": 1,
+        "confianza": "media"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.98452,
+          -34.888942
+        ]
+      },
+      "properties": {
+        "id_evento": "e139831",
+        "categoria": "accidente_vial",
+        "gravedad": "fatal",
+        "fecha_hecho": "2027-01-01 12:00",
+        "lugar_texto": "7 entre 518 y 518 bis",
+        "precision": "cuadra",
+        "lat": -34.888942,
+        "lon": -57.98452,
+        "lat_aprox": null,
+        "lon_aprox": null,
+        "urls": [
+          "https://www.0221.com.ar/la-plata/un-hombre-murio-ringuelet-y-se-convirtio-la-primera-victima-un-accidente-transito-2027-n139831"
+        ],
+        "ids_notas": [
+          "139831"
+        ],
+        "tipos_nota": [
+          "hecho"
+        ],
+        "n_notas": 1,
+        "confianza": "media"
+      }
+    },
+    {
+      "type": "Feature",
       "geometry": {
         "type": "Point",
         "coordinates": [
