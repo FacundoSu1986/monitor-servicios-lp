@@ -19886,10 +19886,105 @@
         "lat_aprox": null,
         "lon_aprox": null,
         "urls": [
-          "https://www.0221.com.ar/la-plata/un-hombre-murio-ringuelet-y-se-convirtio-la-primera-victima-un-accidente-transito-2027-n139831"
+          "https://www.0221.com.ar/la-plata/un-hombre-murio-ringuelet-y-se-convirtio-la-primera-victima-un-accidente-transito-2027-n139831",
+          "https://www.0221.com.ar/deportes/la-desgarradora-despedida-san-lorenzo-villa-castells-y-la-liga-amateur-platense-facundo-poblete-n139847"
         ],
         "ids_notas": [
-          "139831"
+          "139831",
+          "139847"
+        ],
+        "tipos_nota": [
+          "hecho"
+        ],
+        "n_notas": 2,
+        "confianza": "alta"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id_evento": "e139837",
+        "categoria": "otro",
+        "gravedad": "media",
+        "fecha_hecho": "2027-01-01 14:00",
+        "lugar_texto": "",
+        "precision": "sin_lugar",
+        "lat": null,
+        "lon": null,
+        "lat_aprox": null,
+        "lon_aprox": null,
+        "urls": [
+          "https://www.0221.com.ar/la-plata/el-2027-arranco-la-plata-heridos-pirotecnia-u-otras-causas-vinculadas-los-festejos-fin-ano-n139837"
+        ],
+        "ids_notas": [
+          "139837"
+        ],
+        "tipos_nota": [
+          "hecho"
+        ],
+        "n_notas": 1,
+        "confianza": "baja"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.9968,
+          -34.877205
+        ]
+      },
+      "properties": {
+        "id_evento": "e139848",
+        "categoria": "accidente_vial",
+        "gravedad": "fatal",
+        "fecha_hecho": "2027-01-01 16:00",
+        "lugar_texto": "506 entre 5 y 6",
+        "precision": "cuadra",
+        "lat": -34.877205,
+        "lon": -57.9968,
+        "lat_aprox": null,
+        "lon_aprox": null,
+        "urls": [
+          "https://www.0221.com.ar/policiales/identificaron-al-motociclista-que-murio-ringuelet-y-es-un-querido-futbolista-la-liga-amateur-platense-n139848"
+        ],
+        "ids_notas": [
+          "139848"
+        ],
+        "tipos_nota": [
+          "hecho"
+        ],
+        "n_notas": 1,
+        "confianza": "media"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.95978,
+          -34.899735
+        ]
+      },
+      "properties": {
+        "id_evento": "e139851",
+        "categoria": "incendio",
+        "gravedad": "alta",
+        "fecha_hecho": "2027-01-01 19:11",
+        "lugar_texto": "36 entre 2 y 3",
+        "precision": "cuadra",
+        "lat": -34.899735,
+        "lon": -57.95978,
+        "lat_aprox": null,
+        "lon_aprox": null,
+        "urls": [
+          "https://www.0221.com.ar/la-plata/video-el-ano-nuevo-arranco-un-gran-susto-un-incendio-pleno-barrio-norte-la-plata-n139851"
+        ],
+        "ids_notas": [
+          "139851"
         ],
         "tipos_nota": [
           "hecho"

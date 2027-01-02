@@ -14989,6 +14989,96 @@
         "lat": null,
         "lon": null
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "139837",
+        "url": "https://www.0221.com.ar/la-plata/el-2027-arranco-la-plata-heridos-pirotecnia-u-otras-causas-vinculadas-los-festejos-fin-ano-n139837",
+        "fecha_pub": "2027-01-01 14:40",
+        "fecha_hecho": "2027-01-01 14:00",
+        "fecha_hecho_es_publicacion": false,
+        "tipo_nota": "hecho",
+        "categoria": "otro",
+        "gravedad": "media",
+        "lugar_texto": "",
+        "precision": "sin_lugar",
+        "lat": null,
+        "lon": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.9968,
+          -34.877205
+        ]
+      },
+      "properties": {
+        "id": "139848",
+        "url": "https://www.0221.com.ar/policiales/identificaron-al-motociclista-que-murio-ringuelet-y-es-un-querido-futbolista-la-liga-amateur-platense-n139848",
+        "fecha_pub": "2027-01-01 16:58",
+        "fecha_hecho": "2027-01-01 16:00",
+        "fecha_hecho_es_publicacion": false,
+        "tipo_nota": "hecho",
+        "categoria": "accidente_vial",
+        "gravedad": "fatal",
+        "lugar_texto": "506 entre 5 y 6",
+        "precision": "cuadra",
+        "lat": -34.877205,
+        "lon": -57.9968
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.98452,
+          -34.888942
+        ]
+      },
+      "properties": {
+        "id": "139847",
+        "url": "https://www.0221.com.ar/deportes/la-desgarradora-despedida-san-lorenzo-villa-castells-y-la-liga-amateur-platense-facundo-poblete-n139847",
+        "fecha_pub": "2027-01-01 17:13",
+        "fecha_hecho": "2027-01-01 17:00",
+        "fecha_hecho_es_publicacion": false,
+        "tipo_nota": "hecho",
+        "categoria": "accidente_vial",
+        "gravedad": "fatal",
+        "lugar_texto": "7 entre 518 y 518 bis",
+        "precision": "cuadra",
+        "lat": -34.888942,
+        "lon": -57.98452
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.95978,
+          -34.899735
+        ]
+      },
+      "properties": {
+        "id": "139851",
+        "url": "https://www.0221.com.ar/la-plata/video-el-ano-nuevo-arranco-un-gran-susto-un-incendio-pleno-barrio-norte-la-plata-n139851",
+        "fecha_pub": "2027-01-01 19:11",
+        "fecha_hecho": "2027-01-01 19:11",
+        "fecha_hecho_es_publicacion": true,
+        "tipo_nota": "hecho",
+        "categoria": "incendio",
+        "gravedad": "alta",
+        "lugar_texto": "36 entre 2 y 3",
+        "precision": "cuadra",
+        "lat": -34.899735,
+        "lon": -57.95978
+      }
     }
   ]
 }
